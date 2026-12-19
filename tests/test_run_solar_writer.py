@@ -6,6 +6,7 @@ from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+import time as real_time
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
@@ -323,7 +324,7 @@ class SolarWriterTests(unittest.TestCase):
 
     def test_review_does_not_start_after_shared_deadline(self):
         self.bundle(mode="diagnostic_only", review_guide=True)
-        clock = SimpleNamespace(now=0)
+        clock = SimpleNamespace(now=0, sleep=real_time.sleep)
         clock.monotonic = lambda: clock.now
 
         def after_logged(stdout):
@@ -489,7 +490,7 @@ class SolarWriterTests(unittest.TestCase):
 
     def test_elapsed_checks_can_exhaust_correction_budget_before_launch(self):
         self.bundle(mode="diagnostic_only")
-        clock = SimpleNamespace(now=100, monotonic=lambda: clock.now)
+        clock = SimpleNamespace(now=100, monotonic=lambda: clock.now, sleep=real_time.sleep)
 
         def after_logged(name):
             if name == "final-check.log":
@@ -571,7 +572,6 @@ class SolarWriterTests(unittest.TestCase):
         self.assertIn(images[0], json.loads((self.out / "generation.json").read_bytes())["image_sha256"])
 
     def test_writer_stops_after_first_provider_rate_limit_event(self):
-        self.source.mkdir()
         self.out.mkdir()
         event = {"type": "retry", "attempt": 1,
                  "error": {"type": "provider.rate-limit", "status": 429}}

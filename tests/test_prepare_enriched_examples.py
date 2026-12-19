@@ -212,7 +212,8 @@ class EnrichedExampleTests(unittest.TestCase):
             self.assertIn("report-facts/research-sections/supplementary_assessment.json", sections)
             self.assertEqual(pretty_manifest["research_sections"], sections)
             self.assertEqual((len(pretty_manifest["files"]), len(sections)), (223, 34))
-            self.assertEqual(len(required_images(pretty, pretty_manifest, ())[0]), 9)
+            self.assertEqual(len(required_images(pretty, pretty_manifest, ())[0]), 7)
+            self.assertEqual(len(required_images(pretty, pretty_manifest, (), include_all_supplements=True)[0]), 9)
             for out, manifest in ((compact, compact_manifest), (pretty, pretty_manifest)):
                 self.assert_task_course_outline(out, manifest)
                 self.assert_task_scope_notes(out, manifest)
@@ -618,7 +619,9 @@ verifyReaders(pretty, true);
             manifest = json.loads(manifest_path.read_bytes())
             images, diagnostic = required_images(out, manifest, ())
             self.assertFalse(diagnostic)
-            self.assertEqual(len(images), 9)
+            self.assertEqual(len(images), 7)
+            all_images = required_images(out, manifest, (), include_all_supplements=True)[0]
+            self.assertEqual(len(all_images), 9)
             research = json.loads((out / "report-facts/research-facts.json").read_bytes())
             self.assertEqual(len(research["sources"]), 18)
             for entry in research["sources"].values():
@@ -1290,7 +1293,7 @@ verifyReaders(pretty, true);
 
             captions = route["figure_captions"]
             self.assertEqual(len(captions), 9)
-            self.assertEqual({row["image"] for row in captions}, set(images))
+            self.assertEqual({row["image"] for row in captions}, set(all_images))
             self.assertEqual([row["alt"] for row in captions], ["게피티닙 표적 구조", "리네졸리드 표적 구조",
                              *(f"{step} 반응" for step in graph),
                              "G2 기하 그림 (CPK, 배좌 4)", "G2 기하 그림 (Stick, 배좌 4)"])

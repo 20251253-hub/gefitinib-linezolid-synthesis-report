@@ -33,7 +33,7 @@ Project setup references and prior observations describe tooling. Claims about t
 
 선택된 합성 경로가 있는 보고서는 다음 절 구성을 따른다. 선택된 경로가 없는 진단은 위의 진단 구성과 아래의 공통 형식·검증 규칙만 적용한다.
 
-결과는 표와 그림에 한 번씩 제시한다. 본문은 표의 값을 되풀이하지 않고 해석과 불확실성을 짧게 설명한다. 서론·본문·결론에서 같은 결과를 다시 언급할 때는 해당 단계의 문헌 선례가 기질과 어떻게 대응하는지, 해당 평가가 어떤 기준선과 비교했는지를 원래 기록과 일치시킨다. 검증된 해석 근거가 있는 단계의 결합 변화만 형성·이탈·유지된 구조로 구분해 간결하게 쓴다. 해석 근거가 없는 단계는 아래의 구조 기록 중심 구성으로 작성한다. 무엇을 어디에 배치하라는 작성 지시는 본문에 옮기지 않는다. Budget space for the required tables, figures, and references before drafting the prose. For a well-supported two-target report, aim for 12–15 pages within the 20-page limit while keeping full coverage and readable type. Include recorded failure, unsupported, and unrun states as applicable. Dates, affiliations, and experimental activity require explicit evidence.
+결과는 표와 그림에 한 번씩 제시한다. 본문은 표의 값을 되풀이하지 않고 해석과 불확실성을 짧게 설명한다. 서론·본문·결론에서 같은 결과를 다시 언급할 때는 해당 단계의 문헌 선례가 기질과 어떻게 대응하는지, 해당 평가가 어떤 기준선과 비교했는지를 원래 기록과 일치시킨다. 검증된 해석 근거가 있는 단계의 결합 변화만 형성·이탈·유지된 구조로 구분해 간결하게 쓴다. 해석 근거가 없는 단계는 아래의 구조 기록 중심 구성으로 작성한다. 무엇을 어디에 배치하라는 작성 지시는 본문에 옮기지 않는다. Budget space for the required tables, figures, and references before drafting the prose. Do not aim for a page count: keep full coverage and readable type, and stop when every required item is supported. Include recorded failure, unsupported, and unrun states as applicable. Dates, affiliations, and experimental activity require explicit evidence.
 
 ### 1. 표적과 방법
 
