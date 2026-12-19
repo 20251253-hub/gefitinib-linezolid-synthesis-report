@@ -1,0 +1,39 @@
+{
+  "random_forest": {
+    "mae_percentage_points": 24.725871332644157,
+    "rmse_percentage_points": 29.98145883591767,
+    "r2": 0.0191021706824287
+  },
+  "training_mean_baseline": {
+    "mae_percentage_points": 26.52760218598196,
+    "rmse_percentage_points": 30.275970448475167,
+    "r2": -0.00026344349259299626
+  },
+  "training_mean_percent": 37.90024809160306,
+  "model": {
+    "bytes": 1576735,
+    "sha256": "777db3b5f1673284c5f08f64b2c9de32b32529ba5f628ce467822bca8674c108"
+  },
+  "evaluation_rows": 220,
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "predictions_outside_0_to_100": 0
+}

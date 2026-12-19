@@ -1,0 +1,2 @@
+# Preserve the bytes hashed in manifest.json, including CRLF line endings.
+*/raw/** -text !eol

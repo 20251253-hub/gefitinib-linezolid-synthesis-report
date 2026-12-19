@@ -1,0 +1,131 @@
+{
+  "schema": "saved-harness-comparison-facts-v1",
+  "designation": "historical OpenCode–Pi comparison 017",
+  "scope": "One completed matched-input, high-effort comparison of separate OpenCode and Pi executions. Each execution has its own session and transcript. These measurements describe the historical pair. They do not establish a causal harness effect, output quality ranking, or conditions of the fresh public run.",
+  "controls": {
+    "model": "solar-pro4",
+    "effort": "high",
+    "declaredInputs": 293,
+    "piStagedFiles": 294,
+    "promptSha256": "89c48a3847de2833e3ef77ef07b628649097d7d86a98e33b7ece62fa4899f7b9",
+    "skillSha256": "74d2c5f37947a3e40fca94036cbe568230ff77e8657874ddab72b498a8083052",
+    "manifestSha256": "4e43046184742659952dddea687f14887d00c5fa8aeae0b2f7c367cc78444b3e",
+    "exactInputHashesMatched": true
+  },
+  "method": {
+    "latency": "Wall time in seconds from the user request to the final assistant response in each transcript.",
+    "usage": "Recorded per-harness token categories are historical. The accounting conventions and wire requests were not established as equivalent.",
+    "characteristics": "Tool-call and turn/message counters describe each harness and use its own recorded trace fields.",
+    "science": "The recorded rubric counts coverage of required facts and citations. Both drafts required scientific corrections. Counts are not a scientific acceptance verdict."
+  },
+  "openCode": {
+    "userToFinalAssistantSeconds": 142.848,
+    "usageRecords": 16,
+    "usage": {
+      "input": 139249,
+      "output": 10789,
+      "reasoning": 8178,
+      "cacheRead": 962080,
+      "cacheWrite": 0
+    },
+    "pdfPages": 14,
+    "images": 9,
+    "completedToolCalls": 30,
+    "assistantMessages": 17
+  },
+  "pi": {
+    "userToFinalAssistantSeconds": 130.386,
+    "usageRecords": 21,
+    "usage": {
+      "input": 136151,
+      "output": 16941,
+      "reasoning": 4860,
+      "cacheRead": 1300320,
+      "cacheWrite": 0
+    },
+    "pdfPages": 15,
+    "images": 9,
+    "completedToolCalls": 41,
+    "successfulTurns": 21,
+    "replayMatched": true
+  },
+  "science": {
+    "openCode": {
+      "verdict": "corrections_required",
+      "materialFindingGroups": 3
+    },
+    "pi": {
+      "verdict": "corrections_required",
+      "materialFindingGroups": 4,
+      "precisionAndCoverageGroups": 5
+    },
+    "scores": {
+      "target_topology_records": {
+        "total": 2,
+        "openCode": 2,
+        "pi": 2
+      },
+      "depicted_bond_changes": {
+        "total": 5,
+        "openCode": 5,
+        "pi": 5
+      },
+      "required_rank1_condition_content": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 9
+      },
+      "required_rank1_condition_content_with_current_local_locator": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 4
+      },
+      "current_exploratory_yield_values": {
+        "total": 5,
+        "openCode": 5,
+        "pi": 5
+      },
+      "original_reversed_order_probe_pairs": {
+        "total": 5,
+        "openCode": 2,
+        "pi": 5
+      },
+      "literature_step_source_assignments": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 10
+      },
+      "api_epi_estimates_with_units": {
+        "total": 6,
+        "openCode": 0,
+        "pi": 6
+      },
+      "auxiliary_method_attribution": {
+        "total": 2,
+        "openCode": 1,
+        "pi": 2
+      },
+      "declared_image_paths": {
+        "total": 9,
+        "openCode": 9,
+        "pi": 9
+      }
+    },
+    "alternativesWithBothTemperatureUnits": {
+      "openCode": {
+        "total": 4,
+        "covered": 0
+      },
+      "pi": {
+        "total": 7,
+        "covered": 3
+      }
+    }
+  },
+  "caveats": {
+    "historicalWireParityVerified": false,
+    "tokenAccountingVerifiedComparable": false,
+    "toolSchemaMatched": false,
+    "causalHarnessEffectEstablished": false
+  }
+}

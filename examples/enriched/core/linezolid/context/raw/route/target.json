@@ -1,0 +1,8 @@
+{
+  "input_smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+  "canonical_isomeric_smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+  "inchi_key": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+  "formula": "C16H20FN3O4",
+  "formal_charge": 0,
+  "warnings": []
+}

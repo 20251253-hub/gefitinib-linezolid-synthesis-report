@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-30T19:33:13.728993+00:00",
+  "application": "BIOVIA Discovery Studio2025 Visualizer",
+  "method": "File > Save As > Image Files > PNG > Save Image; transparent background requested; 1604x996 pixels",
+  "source": "electrophile-3d.sdf",
+  "source_sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+  "geometry_operation": "No Clean Geometry, no coordinate edits; display style changes only",
+  "images": {
+    "electrophile-cpk-export.png": {
+      "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+      "bytes": 145996,
+      "size": [
+        1604,
+        996
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "electrophile-stick-export.png": {
+      "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+      "bytes": 68742,
+      "size": [
+        1604,
+        996
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    }
+  },
+  "scope": "Single prepared conformer and arbitrary display viewpoint; no transition state or nucleophile clash calculation"
+}

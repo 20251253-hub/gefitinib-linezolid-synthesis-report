@@ -1,0 +1,46 @@
+{
+  "context_sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c",
+  "rdkit_version": "2026.03.6",
+  "target": {
+    "image": "target.png",
+    "sdf": "target.sdf",
+    "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+    "chiral_centers": [
+      [
+        5,
+        "S"
+      ]
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "image": "step-01.png",
+      "depends_on": [],
+      "forward_order": 1
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "image": "step-02.png",
+      "depends_on": [],
+      "forward_order": 2
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "image": "step-03.png",
+      "depends_on": [
+        "route-0.root.r0.m0.r0",
+        "route-0.root.r0.m1.r0"
+      ],
+      "forward_order": 3
+    }
+  ],
+  "interpretation": "Predicted connectivity, not an experimentally verified synthesis",
+  "outputs": {
+    "step-01.png": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf",
+    "step-02.png": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3",
+    "step-03.png": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc",
+    "target.png": "d741b4a70a6664fe4b743e871fae218f16879126b97af93e647588ca7dba27b7",
+    "target.sdf": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+  }
+}

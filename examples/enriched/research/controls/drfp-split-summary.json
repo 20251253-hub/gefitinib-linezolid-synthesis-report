@@ -1,0 +1,10 @@
+{
+  "raw_rows": 750,
+  "excluded_rows": 6,
+  "train_rows": 524,
+  "test_rows": 220,
+  "train_product_groups": 316,
+  "test_product_groups": 136,
+  "product_group_overlap": 0,
+  "exact_reaction_overlap": 0
+}

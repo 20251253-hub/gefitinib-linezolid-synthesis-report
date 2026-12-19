@@ -1,0 +1,33 @@
+# AI 신약 유기합성 기말 프로젝트
+
+개발 중. 게피티닙·리네졸리드를 예비 대상으로 합성 경로, 조건, 수율 예측의 근거와 한계를 기록하고 Solar Pro 4가 skill을 읽어 보고서를 작성하는 흐름을 구축한다.
+
+모델 환경과 가중치는 검증 후 재사용할 수 있다. 실행마다 입력, 설정, 원시 출력을 새로 기록한다.
+
+- `skills/synthesis-report/SKILL.md`: 최종 보고서 작성 및 재현 지침.
+- `scripts/`: 표적 해석, 경로·조건 실행, 원본 검증, 구조 그림, Solar 작성 및 DOCX/PDF 변환 도구.
+- `references/`: 근거 스키마와 모델 정보.
+- `tests/`: 근거 연결·미지원 처리의 회귀 검증.
+- `examples/`: 두 표적의 경로·조건·탐색적 수율 원시 출력과 해시, 저장 근거와 그림을 묶은 통합 예시. [예시 목록](examples/README.md)
+
+게피티닙과 리네졸리드의 경로·조건·탐색적 수율을 예측하고 결과에 구조 그림을 연결했다. 같은 Windows PC에서는 AiZynthFinder, Parrot, ASKCOS, Yield-BERT를 각각 새 가상환경에서 재실행해 지정된 출력이 기존 실행과 일치함을 확인했다. 이 검증에는 기존 Python과 모델 자산을 사용했다. 다른 PC에서의 전체 설치와 재현 검증은 남아 있다. [실행 순서](references/pipeline.md) · [모델 출처](references/models.md) · [Windows CPU 설정](references/model-setup.md) · [Parrot 공개 설치 절차](references/parrot-replay.md)
+
+공개 DRFP + RF 평가기 `evaluate_drfp.py`를 기존 Windows CPU 환경에서 108.063초에 전체 재실행했다. 보류 데이터 220건의 지표는 미세한 부동소수점 차이 범위에서 재현됐다. 다른 PC에서의 신규 설치부터 재실행까지는 검증이 남아 있다. [DRFP 평가기](references/drfp-evaluator.md)
+
+해석에 실패했거나 구조가 확정되지 않은 입력은 원래 질의, 후보, 실패 및 보존된 응답을 진단용 작업으로 연결한다. 이 경우 예측 모델과 병합을 건너뛰고 빈 그림 목록을 만든다. 구조가 검증된 경로 그림은 반응물에서 생성물로 읽히는 2D 도식이며 원본 맥락 해시와 연결된다. [표적 입력과 진단 절차](references/target-input.md#prepare-a-diagnostic-only-job) · [실행 순서](references/pipeline.md)
+
+저장된 모델 근거와 연구 자료를 사용하려면 Python 3.12로 새 통합 작업을 준비한다. 그림에는 같은 친전자체 배좌를 CPK와 Stick으로 표시한 Discovery Studio 출력과 별도 RDKit 거리 분석의 근거가 연결된다. 선택형 후보–문헌 비교표를 선언한 작업은 후보의 원시 위치와 문헌 링크·위치를 기존 근거와 대조하고 표의 다섯 셀을 확인한다. [저장 근거 예시 재현](references/enriched-examples.md)
+
+공개 작성 실행기 `run_solar_writer.py`는 작업 입력을 검증하고 새 OpenCode 환경과 검사 도구를 구성한다. 실제 작성에는 승인된 Solar Pro 4 연결이 필요하다. 실제 이름 조회 404 사례는 선언 입력 44개로 3쪽·그림 0개의 PDF를 내보냈다. 핵심 진단은 검토를 통과했고 분량은 1–2쪽 목표를 넘었다. 구조가 확인된 표적의 자산 누락 사례는 선언 입력 50개로 2쪽·표적 그림 1개의 PDF를 내보냈으며 독립 진단 검토를 통과했다. [표적 입력과 진단 절차](references/target-input.md#prepare-a-diagnostic-only-job) · [Solar 작성 절차](references/solar-writer.md)
+
+최신 검토를 마친 게피티닙·리네졸리드 초안 Pi 215는 수정이 필요해 제출본으로 채택하지 않았다. Solar Pro 4의 새 Pi 세션에서 선언 입력 223개, 같은 세션의 지정 근거 11개 절 재열람, 원고 37,548바이트의 정확한 재생을 확인했다. PDF 20쪽과 필수 그림 9개는 시각 검토를 통과했다. 독립 과학 검토에서는 Knesl 원문의 선택성 비율 미보고를 미측정으로 단정한 중대한 오류 1건, G2 후처리 액체 조작의 필수 설명 누락 1건, 비차단 지적 3건을 기록했다. Pi 170·162는 당시 검토 결과와 함께 보존한다. Pi 170 이후 수업 개념과 실험 역할의 누락을 추가로 검토하고 있어 과거 통과 기록을 현재 요구사항 전체의 충족으로 확대하지 않는다. 공개 작성 근거는 유지관리자 검증 요약이며 독립 재생에는 보관된 비공개 기록이 필요하다. 새 물질의 보고서 정확도, 실제 합성 성능과 다른 PC의 전체 신규 설치 재현은 미검증이다. [현재 검증 범위와 이전 이력](references/reproduction-status.md)
+
+152/154 시점의 전체 오프라인 Python 검사는 370건 중 365건 통과, 5건 건너뜀, 실패·오류 0건이었다. 이후 진단 표시·순서 비교 표시·수정 검증 변경은 해당 집중 검사와 독립 검토를 통과했다. Pi 219용 선택성 검사기 수정은 집중 검사 5건과 별도 대조로 확인했다. 전체 검사 시점과 이후 변경의 집중 검증 범위는 구분한다. [검증 범위](references/reproduction-status.md)
+
+과거 11·12·13차 초안에서는 공개 도구로 쓰기·편집을 재생해 원본 Markdown과 바이트 단위 일치를 확인했다. 접근 감사는 기록된 도구 호출과 확인 가능한 결과에 한정된다. [작성 근거 발췌](references/authorship-excerpt.md) · [접근 감사](references/solar-access-audit.md)
+
+과거 017 비교에서 OpenCode와 Pi는 해시가 일치한 선언 입력 293개로 Solar Pro 4를 `high`로 실행했다. 양쪽 모두 그림 9개를 사용했고, PDF는 각각 14쪽과 15쪽이었다. 두 초안 모두 과학 검토에서 수정이 필요했다. 비교 범위는 해당 두 실행의 기록에 한정된다. [Pi 실행 절차](references/pi-harness.md) · [017 비교 기록](examples/enriched/research/controls/harness-comparison.json) · [검증 범위](references/reproduction-status.md)
+
+보고서 생성 전에 읽기 전용 입력 검증기로 준비된 작업의 선언 파일 크기와 SHA-256을 확인할 수 있다. [Solar 입력 검증](references/solar-input-verification.md)
+
+수업 원본, 인증정보, 로컬 환경 경로/계정 설정은 GitHub 배포에 포함하지 않는다. 공개 모델 가중치의 재배포는 해당 라이선스를 확인한 뒤 결정하며 기본은 다운로드 안내와 해시 기록이다.

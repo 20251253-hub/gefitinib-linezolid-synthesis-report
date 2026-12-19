@@ -1,0 +1,19 @@
+{
+  "checkpoint": "fp-small-20191118",
+  "top_n": 3,
+  "timeout_seconds": 240,
+  "cpu_threads": 2,
+  "temperature_unit": "K",
+  "amount_unit": "unverified",
+  "max_reactants": 5,
+  "max_reactant_atoms": 50,
+  "condition_reagents_constraint": null,
+  "input_sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c",
+  "started_at_utc": "2026-11-30T18:18:15.880774+00:00",
+  "runner": {
+    "bytes": 14609,
+    "sha256": "d056c4e57a74ec011e193036a680daba3ed4edb973bb304b7830a91dd35a0ee3"
+  },
+  "input_bytes": 385,
+  "input_count": 2
+}

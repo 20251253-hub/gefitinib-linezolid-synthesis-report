@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "stage": "inference",
+  "input_count": 3,
+  "processed_count": 3,
+  "successful_count": 3,
+  "returncode": 0,
+  "artifacts": {
+    "input.json": {
+      "bytes": 515,
+      "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+    },
+    "input-audit.json": {
+      "bytes": 674,
+      "sha256": "d24b4c8e269ea671f120deaa20ca3554295055b9bbb980a1bbaf8c21407c6c8d"
+    },
+    "results.json": {
+      "bytes": 3963,
+      "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+    },
+    "protocol.json": {
+      "bytes": 572,
+      "sha256": "ddbc9510f2dcaa11dce5c999bfced46e61a24e0c2049c823f8079bd8e50e1017"
+    },
+    "manifest.json": {
+      "bytes": 4980,
+      "sha256": "252dc0ce8b534fd813803b59c5b3ba9a064e20b320bcbfa303a794791d2114b5"
+    }
+  },
+  "elapsed_seconds": 32.498
+}

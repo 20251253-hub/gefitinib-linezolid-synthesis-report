@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+local-config.json
+__pycache__/
+*.pyc
+.venv*/
+models/
+private-logs/
+report-drafts/
+runs/
+.omx/
+harnesses/pi/test-*/

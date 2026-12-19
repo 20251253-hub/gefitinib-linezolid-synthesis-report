@@ -1,0 +1,38 @@
+[
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m0.r0",
+    "reaction_smiles": "CC(=O)OC(C)=O.NC[C@H]1CNC(=O)O1>>CC(=O)NC[C@H]1CNC(=O)O1",
+    "canonical_input": "CC(=O)OC(C)=O.NC[C@H]1CNC(=O)O1>>CC(=O)NC[C@H]1CNC(=O)O1",
+    "token_length": 49,
+    "max_seq_length": 512,
+    "inference_index": 1,
+    "unknown_tokens": [],
+    "status": "ready",
+    "reason": null
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m1.r0",
+    "reaction_smiles": "C1COCCN1.Fc1ccc(Br)cc1F>>Fc1cc(Br)ccc1N1CCOCC1",
+    "canonical_input": "C1COCCN1.Fc1ccc(Br)cc1F>>Fc1cc(Br)ccc1N1CCOCC1",
+    "token_length": 45,
+    "max_seq_length": 512,
+    "inference_index": 2,
+    "unknown_tokens": [],
+    "status": "ready",
+    "reason": null
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0",
+    "reaction_smiles": "CC(=O)NC[C@H]1CNC(=O)O1.Fc1cc(Br)ccc1N1CCOCC1>>CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "canonical_input": "CC(=O)NC[C@H]1CNC(=O)O1.Fc1cc(Br)ccc1N1CCOCC1>>CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "token_length": 85,
+    "max_seq_length": 512,
+    "inference_index": 3,
+    "unknown_tokens": [],
+    "status": "ready",
+    "reason": null
+  }
+]

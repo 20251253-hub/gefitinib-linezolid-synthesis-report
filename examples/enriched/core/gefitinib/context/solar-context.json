@@ -1,0 +1,960 @@
+{
+  "format": "solar-report-context",
+  "schema_version": 1,
+  "requested_route_index": 0,
+  "target": {
+    "name": "gefitinib",
+    "submitted_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+    "validated": {
+      "input_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "canonical_isomeric_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "inchi_key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "formula": "C22H24ClFN4O3",
+      "formal_charge": 0,
+      "warnings": []
+    }
+  },
+  "route_run": {
+    "status": "completed",
+    "stage": "finished",
+    "return_code": 0,
+    "runner": {
+      "bytes": 14710,
+      "sha256": "70c9aa1e2fec47ea9c7304d497213be66a9e8194c965b472e0396af26bbc2e55"
+    },
+    "started_at_utc": "2026-11-30T18:08:34.800602+00:00",
+    "finished_at_utc": "2026-11-30T18:10:08.475852+00:00",
+    "elapsed_seconds": 93.64,
+    "warnings": [],
+    "summary": {
+      "iterations": 100,
+      "search_seconds": 28.43384885787964,
+      "max_observed_transforms": 6,
+      "exported_routes": 7,
+      "exported_stock_solved_routes": 7,
+      "tree_stock_solved_terminal_nodes": 7
+    },
+    "seed": 42,
+    "external_timeout_seconds": 180,
+    "requested_search": {
+      "algorithm": "mcts",
+      "iteration_limit": 100,
+      "time_limit": 60,
+      "max_transforms": 6,
+      "return_first": false,
+      "exclude_target_from_stock": true
+    },
+    "configuration": {
+      "search": {
+        "algorithm": "mcts",
+        "iteration_limit": 100,
+        "time_limit": 60,
+        "max_transforms": 6,
+        "return_first": false,
+        "exclude_target_from_stock": true
+      },
+      "post_processing": {
+        "min_routes": 5,
+        "max_routes": 25,
+        "all_routes": false
+      },
+      "expansion": {
+        "uspto": {
+          "type": "template-based",
+          "use_remote_models": false
+        }
+      },
+      "filter": {
+        "uspto": {
+          "type": "quick-filter",
+          "use_remote_models": false
+        }
+      },
+      "stock": {
+        "zinc": {
+          "type": "inchiset"
+        }
+      }
+    },
+    "effective": {
+      "search": {
+        "algorithm": "mcts",
+        "algorithm_config": {
+          "C": 1.4,
+          "default_prior": 0.5,
+          "use_prior": true,
+          "prune_cycles_in_search": true,
+          "search_rewards": [
+            "state score"
+          ],
+          "immediate_instantiation": [],
+          "mcts_grouping": null,
+          "search_rewards_weights": []
+        },
+        "max_transforms": 6,
+        "iteration_limit": 100,
+        "time_limit": 60,
+        "return_first": false,
+        "exclude_target_from_stock": true,
+        "break_bonds": [],
+        "freeze_bonds": [],
+        "break_bonds_operator": "and"
+      },
+      "post_processing": {
+        "min_routes": 5,
+        "max_routes": 25,
+        "all_routes": false,
+        "route_distance_model": null,
+        "route_scorers": [],
+        "scorer_weights": null
+      },
+      "selection": {
+        "expansion": "uspto",
+        "filter": "uspto",
+        "stock": "zinc"
+      },
+      "onnx_providers": {
+        "expansion": [
+          "CPUExecutionProvider"
+        ],
+        "filter": [
+          "CPUExecutionProvider"
+        ]
+      },
+      "stock_size": 17422831,
+      "target_initially_in_stock": false,
+      "target_in_stock_after_prepare": false,
+      "root_in_stock_list": [
+        false
+      ]
+    },
+    "environment": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "packages": {
+        "rdkit": "2023.9.6",
+        "aizynthfinder": "4.4.1",
+        "onnxruntime": "1.23.2",
+        "numpy": "1.26.4",
+        "pandas": "2.3.3",
+        "rdchiral": "1.1.0",
+        "tables": "3.11.1",
+        "psutil": "7.2.2",
+        "networkx": "2.8.8"
+      }
+    },
+    "assets": {
+      "expansion": {
+        "bytes": 91518243,
+        "sha256": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8"
+      },
+      "filter": {
+        "bytes": 16788859,
+        "sha256": "ad29aa32bdfcbe37065045546493806cf04899c55386c438905d83fb14bb6320"
+      },
+      "templates": {
+        "bytes": 3313598,
+        "sha256": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe"
+      },
+      "stock": {
+        "bytes": 663232280,
+        "sha256": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+      }
+    }
+  },
+  "route_status": "stock_solved",
+  "selected_route": {
+    "route_index": 0,
+    "reaction_count": 2,
+    "max_depth": 2,
+    "stock_solved": true,
+    "experimental_feasibility": "unverified",
+    "source_metadata": {
+      "created_at_iteration": 98,
+      "is_solved": true
+    },
+    "leaves": [
+      {
+        "molecule_id": "route-0.root.r0.m0",
+        "smiles": "ClCCCN1CCOCC1",
+        "in_stock": true
+      },
+      {
+        "molecule_id": "route-0.root.r0.m1.r0.m0",
+        "smiles": "Nc1ccc(F)c(Cl)c1",
+        "in_stock": true
+      },
+      {
+        "molecule_id": "route-0.root.r0.m1.r0.m1",
+        "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+        "in_stock": true
+      }
+    ],
+    "steps": [
+      {
+        "step_id": "route-0.root.r0.m1.r0",
+        "forward_order": 1,
+        "depth": 1,
+        "depends_on": [],
+        "precursors": [
+          {
+            "molecule_id": "route-0.root.r0.m1.r0.m0",
+            "smiles": "Nc1ccc(F)c(Cl)c1",
+            "in_stock": true,
+            "producer_step_id": null
+          },
+          {
+            "molecule_id": "route-0.root.r0.m1.r0.m1",
+            "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+            "in_stock": true,
+            "producer_step_id": null
+          }
+        ],
+        "reactants": [
+          "Nc1ccc(F)c(Cl)c1",
+          "COc1cc2ncnc(Cl)c2cc1O"
+        ],
+        "product": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+        "reaction_smiles": "Nc1ccc(F)c(Cl)c1.COc1cc2ncnc(Cl)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+        "source_reaction_smiles": "[c:1](:[NH:2])([cH:3][cH:4]:[NH:5])[N:6][cH3:7]>>Cl[c:1](:[NH:2])[cH:3][cH:4]:[NH:5].[N:6][cH3:7]",
+        "source_metadata": {
+          "template_hash": "70d288939685aee7dc9ba7b8ca01589e3e8080b3388cea9b71c4fef3ebc5a332",
+          "classification": "0.0 Unrecognized",
+          "library_occurence": 2670,
+          "policy_probability": 0.03610000014305115,
+          "policy_probability_rank": 3,
+          "policy_name": "uspto",
+          "template_code": 18817,
+          "template": "[#7;a:5]:[c:4]:[c:3]:[c;H0;D3;+0:1](:[#7;a:2])-[NH;D2;+0:6]-[c:7]>>Cl-[c;H0;D3;+0:1](:[#7;a:2]):[c:3]:[c:4]:[#7;a:5].[NH2;D1;+0:6]-[c:7]",
+          "mapped_reaction_smiles": "[CH3:1][O:2][c:3]1[cH:4][c:5]2[n:6][cH:7][n:8][c:9]([NH:10][c:11]3[cH:12][cH:13][c:14]([F:15])[c:16]([Cl:17])[cH:18]3)[c:19]2[cH:20][c:21]1[OH:22]>>[CH3:1][O:2][c:3]1[cH:4][c:5]2[n:6][cH:7][n:8][c:9]([Cl:23])[c:19]2[cH:20][c:21]1[OH:22].[NH2:10][c:11]1[cH:12][cH:13][c:14]([F:15])[c:16]([Cl:17])[cH:18]1"
+        },
+        "condition_candidates": [
+          {
+            "rank": 1,
+            "beam_score": "-0.49027",
+            "catalyst1": null,
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 2
+          },
+          {
+            "rank": 2,
+            "beam_score": "-2.40497",
+            "catalyst1": null,
+            "solvent1": "CCO",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 3
+          },
+          {
+            "rank": 3,
+            "beam_score": "-2.53522",
+            "catalyst1": null,
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": null,
+            "source_csv_line": 4
+          },
+          {
+            "rank": 4,
+            "beam_score": "-4.21504",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 5
+          },
+          {
+            "rank": 5,
+            "beam_score": "-4.64111",
+            "catalyst1": null,
+            "solvent1": "CCO",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": null,
+            "source_csv_line": 6
+          },
+          {
+            "rank": 6,
+            "beam_score": "-5.81722",
+            "catalyst1": null,
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": "CCN(CC)CC",
+            "reagent2": null,
+            "source_csv_line": 7
+          },
+          {
+            "rank": 7,
+            "beam_score": "-6.08532",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": null,
+            "source_csv_line": 8
+          },
+          {
+            "rank": 8,
+            "beam_score": "-6.44701",
+            "catalyst1": "Cl",
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 9
+          },
+          {
+            "rank": 9,
+            "beam_score": "-7.80675",
+            "catalyst1": null,
+            "solvent1": "CCO",
+            "solvent2": null,
+            "reagent1": "CCN(CC)CC",
+            "reagent2": null,
+            "source_csv_line": 10
+          },
+          {
+            "rank": 10,
+            "beam_score": "-7.89716",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "CCN(C(C)C)C(C)C",
+            "reagent2": null,
+            "source_csv_line": 11
+          },
+          {
+            "rank": 11,
+            "beam_score": "-9.42378",
+            "catalyst1": "Cl",
+            "solvent1": "CCO",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 12
+          },
+          {
+            "rank": 12,
+            "beam_score": "-10.06318",
+            "catalyst1": "Cl",
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": null,
+            "source_csv_line": 13
+          },
+          {
+            "rank": 13,
+            "beam_score": "-11.05702",
+            "catalyst1": "Cl",
+            "solvent1": "CC(C)O",
+            "solvent2": null,
+            "reagent1": "O",
+            "reagent2": null,
+            "source_csv_line": 14
+          },
+          {
+            "rank": 14,
+            "beam_score": "-11.66527",
+            "catalyst1": "Cl",
+            "solvent1": "CCCCO",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null,
+            "source_csv_line": 15
+          },
+          {
+            "rank": 15,
+            "beam_score": "-13.62606",
+            "catalyst1": "Cl",
+            "solvent1": "CCO",
+            "solvent2": null,
+            "reagent1": "N",
+            "reagent2": null,
+            "source_csv_line": 16
+          }
+        ],
+        "temperature": null,
+        "time": null,
+        "yield": null,
+        "condition_input_audit": {
+          "match": "exact",
+          "raw_reaction_smiles": "Nc1ccc(F)c(Cl)c1.COc1cc2ncnc(Cl)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+          "runner_canonical_input": "COc1cc2ncnc(Cl)c2cc1O.Nc1ccc(F)c(Cl)c1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+          "token_length": 73,
+          "max_seq_length": 512,
+          "inference_index": 1
+        },
+        "askcos_candidates": [
+          {
+            "rank": 1,
+            "temperature_k": 323.7584736227989,
+            "temperature_c": 50.6084736227989,
+            "amount_unit": "unknown",
+            "reagents_score": 0.38478509749536727,
+            "source_locator": "#/0/candidates/0",
+            "reactants": {
+              "Nc1ccc(F)c(Cl)c1": 1.0421772003173828,
+              "COc1cc2ncnc(Cl)c2cc1O": 1.0
+            },
+            "reagents": {
+              "CC(C)O": 78.99867248535156
+            }
+          },
+          {
+            "rank": 2,
+            "temperature_k": 320.0688714265823,
+            "temperature_c": 46.918871426582314,
+            "amount_unit": "unknown",
+            "reagents_score": 0.16284747402216276,
+            "source_locator": "#/0/candidates/1",
+            "reactants": {
+              "Nc1ccc(F)c(Cl)c1": 1.038934350013733,
+              "COc1cc2ncnc(Cl)c2cc1O": 1.0
+            },
+            "reagents": {
+              "Cl": 1.5309481620788574,
+              "CC(C)O": 94.46263122558594
+            }
+          },
+          {
+            "rank": 3,
+            "temperature_k": 321.77440477609633,
+            "temperature_c": 48.624404776096355,
+            "amount_unit": "unknown",
+            "reagents_score": 0.027089358364545523,
+            "source_locator": "#/0/candidates/2",
+            "reactants": {
+              "Nc1ccc(F)c(Cl)c1": 1.034963607788086,
+              "COc1cc2ncnc(Cl)c2cc1O": 1.0
+            },
+            "reagents": {
+              "CC(C)O": 68.72470092773438,
+              "CCOCC": 39.808895111083984
+            }
+          }
+        ],
+        "askcos_status": "success",
+        "askcos_input_match": "exact",
+        "yield_diagnostic": {
+          "target": "gefitinib",
+          "step_id": "route-0.root.r0.m1.r0",
+          "reaction_smiles": "Nc1ccc(F)c(Cl)c1.COc1cc2ncnc(Cl)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+          "scenario_id": "route-reactants-and-products-only",
+          "applicability": "unknown",
+          "validated_yield_percent": null,
+          "token_count_with_special_tokens": 73,
+          "status": "exploratory",
+          "diagnostic": {
+            "normalized_prediction": 0.12241698801517487,
+            "unclipped_model_percent": 60.08791760072162,
+            "outside_0_to_100": false
+          },
+          "source_locator": "#/0",
+          "input_match": "exact"
+        }
+      },
+      {
+        "step_id": "route-0.root.r0",
+        "forward_order": 2,
+        "depth": 2,
+        "depends_on": [
+          "route-0.root.r0.m1.r0"
+        ],
+        "precursors": [
+          {
+            "molecule_id": "route-0.root.r0.m0",
+            "smiles": "ClCCCN1CCOCC1",
+            "in_stock": true,
+            "producer_step_id": null
+          },
+          {
+            "molecule_id": "route-0.root.r0.m1",
+            "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+            "in_stock": false,
+            "producer_step_id": "route-0.root.r0.m1.r0"
+          }
+        ],
+        "reactants": [
+          "ClCCCN1CCOCC1",
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+        ],
+        "product": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "reaction_smiles": "ClCCCN1CCOCC1.COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "source_reaction_smiles": "[C:1]([CH3:2])[O:3][cH3:4]>>Cl[C:1][CH3:2].[O:3][cH3:4]",
+        "source_metadata": {
+          "template_hash": "d36315c1871207ae6c3297ccbbc1a329b0e7e57965eae0ed92c1def4764fd433",
+          "classification": "0.0 Unrecognized",
+          "library_occurence": 3288,
+          "policy_probability": 0.5037999749183655,
+          "policy_probability_rank": 0,
+          "policy_name": "uspto",
+          "template_code": 35172,
+          "template": "[C:2]-[CH2;D2;+0:1]-[O;H0;D2;+0:3]-[c:4]>>Cl-[CH2;D2;+0:1]-[C:2].[OH;D1;+0:3]-[c:4]",
+          "mapped_reaction_smiles": "[CH3:1][O:2][c:3]1[cH:4][c:5]2[n:6][cH:7][n:8][c:9]([NH:10][c:11]3[cH:12][cH:13][c:14]([F:15])[c:16]([Cl:17])[cH:18]3)[c:19]2[cH:20][c:21]1[O:22][CH2:23][CH2:24][CH2:25][N:26]1[CH2:27][CH2:28][O:29][CH2:30][CH2:31]1>>[CH2:23]([CH2:24][CH2:25][N:26]1[CH2:27][CH2:28][O:29][CH2:30][CH2:31]1)[Cl:32].[CH3:1][O:2][c:3]1[cH:4][c:5]2[n:6][cH:7][n:8][c:9]([NH:10][c:11]3[cH:12][cH:13][c:14]([F:15])[c:16]([Cl:17])[cH:18]3)[c:19]2[cH:20][c:21]1[OH:22]"
+        },
+        "condition_candidates": [
+          {
+            "rank": 1,
+            "beam_score": "-0.67825",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "O=C([O-])[O-].[K+].[K+]",
+            "reagent2": null,
+            "source_csv_line": 17
+          },
+          {
+            "rank": 2,
+            "beam_score": "-1.84569",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 18
+          },
+          {
+            "rank": 3,
+            "beam_score": "-2.33891",
+            "catalyst1": null,
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "ClCCl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 19
+          },
+          {
+            "rank": 4,
+            "beam_score": "-4.12838",
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": "CN(C)C=O",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 20
+          },
+          {
+            "rank": 5,
+            "beam_score": "-4.9396",
+            "catalyst1": null,
+            "solvent1": "CC(=O)N(C)C",
+            "solvent2": null,
+            "reagent1": "O=C([O-])[O-].[K+].[K+]",
+            "reagent2": null,
+            "source_csv_line": 21
+          },
+          {
+            "rank": 6,
+            "beam_score": "-6.21772",
+            "catalyst1": null,
+            "solvent1": "CC(=O)N(C)C",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 22
+          },
+          {
+            "rank": 7,
+            "beam_score": "-6.79028",
+            "catalyst1": null,
+            "solvent1": "CC(=O)N(C)C",
+            "solvent2": null,
+            "reagent1": "ClCCl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 23
+          },
+          {
+            "rank": 8,
+            "beam_score": "-7.59861",
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": "CN1CCCC1=O",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 24
+          },
+          {
+            "rank": 9,
+            "beam_score": "-8.16133",
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": "O=C([O-])[O-].[K+].[K+]",
+            "reagent2": null,
+            "source_csv_line": 25
+          },
+          {
+            "rank": 10,
+            "beam_score": "-9.14606",
+            "catalyst1": "O",
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 26
+          },
+          {
+            "rank": 11,
+            "beam_score": "-9.18717",
+            "catalyst1": "O",
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "ClCCl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 27
+          },
+          {
+            "rank": 12,
+            "beam_score": "-9.66153",
+            "catalyst1": "O",
+            "solvent1": "CN(C)C=O",
+            "solvent2": null,
+            "reagent1": "O=C([O-])[O-].[K+].[K+]",
+            "reagent2": null,
+            "source_csv_line": 28
+          },
+          {
+            "rank": 13,
+            "beam_score": "-11.89046",
+            "catalyst1": "O",
+            "solvent1": "CN1CCCC1=O",
+            "solvent2": null,
+            "reagent1": "Cl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 29
+          },
+          {
+            "rank": 14,
+            "beam_score": "-12.44126",
+            "catalyst1": "O",
+            "solvent1": null,
+            "solvent2": "CN(C)C=O",
+            "reagent1": null,
+            "reagent2": "[EOS]",
+            "source_csv_line": 30
+          },
+          {
+            "rank": 15,
+            "beam_score": "-12.49497",
+            "catalyst1": "O",
+            "solvent1": "CN1CCCC1=O",
+            "solvent2": null,
+            "reagent1": "ClCCl",
+            "reagent2": "O=C([O-])[O-].[K+].[K+]",
+            "source_csv_line": 31
+          }
+        ],
+        "temperature": null,
+        "time": null,
+        "yield": null,
+        "condition_input_audit": {
+          "match": "exact",
+          "raw_reaction_smiles": "ClCCCN1CCOCC1.COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+          "runner_canonical_input": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O.ClCCCN1CCOCC1>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+          "token_length": 95,
+          "max_seq_length": 512,
+          "inference_index": 2
+        },
+        "askcos_candidates": [
+          {
+            "rank": 1,
+            "temperature_k": 360.2315801024437,
+            "temperature_c": 87.0815801024437,
+            "amount_unit": "unknown",
+            "reagents_score": 0.0844330559715876,
+            "source_locator": "#/1/candidates/0",
+            "reactants": {
+              "ClCCCN1CCOCC1": 1.3946683406829834,
+              "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O": 1.0
+            },
+            "reagents": {
+              "CN(C)C=O": 135.6698455810547,
+              "O=C(O[K])O[K]": 4.349401950836182,
+              "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 0.16504673659801483
+            }
+          },
+          {
+            "rank": 2,
+            "temperature_k": 358.48716770410533,
+            "temperature_c": 85.33716770410535,
+            "amount_unit": "unknown",
+            "reagents_score": 0.021099644844464766,
+            "source_locator": "#/1/candidates/1",
+            "reactants": {
+              "ClCCCN1CCOCC1": 1.375438928604126,
+              "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O": 1.0
+            },
+            "reagents": {
+              "CN(C)C=O": 142.61026000976562,
+              "O": 1181.75634765625,
+              "O=C(O[K])O[K]": 4.417987823486328,
+              "CCCC[N+](CCCC)(CCCC)CCCC.[I-]": 0.15305759012699127
+            }
+          },
+          {
+            "rank": 3,
+            "temperature_k": 357.9695944368839,
+            "temperature_c": 84.8195944368839,
+            "amount_unit": "unknown",
+            "reagents_score": 0.016248897112635115,
+            "source_locator": "#/1/candidates/2",
+            "reactants": {
+              "ClCCCN1CCOCC1": 1.3748220205307007,
+              "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O": 1.0
+            },
+            "reagents": {
+              "CN(C)C=O": 110.26368713378906,
+              "O=C(O[K])O[K]": 4.3771233558654785
+            }
+          }
+        ],
+        "askcos_status": "success",
+        "askcos_input_match": "exact",
+        "yield_diagnostic": {
+          "target": "gefitinib",
+          "step_id": "route-0.root.r0",
+          "reaction_smiles": "ClCCCN1CCOCC1.COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+          "scenario_id": "route-reactants-and-products-only",
+          "applicability": "unknown",
+          "validated_yield_percent": null,
+          "token_count_with_special_tokens": 95,
+          "status": "exploratory",
+          "diagnostic": {
+            "normalized_prediction": -0.6230047345161438,
+            "unclipped_model_percent": 40.21628761588543,
+            "outside_0_to_100": false
+          },
+          "source_locator": "#/1",
+          "input_match": "exact"
+        }
+      }
+    ]
+  },
+  "exported_route_count": 7,
+  "exported_stock_solved_route_count": 7,
+  "condition_run": {
+    "status": "mapped",
+    "process": {
+      "schema_version": 2,
+      "status": "success",
+      "returncode": 0,
+      "elapsed_seconds": 21.28721629997017,
+      "artifacts": {
+        "conditions.csv": {
+          "bytes": 1547,
+          "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+        },
+        "input-audit.json": {
+          "bytes": 917,
+          "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+        },
+        "input.json": {
+          "bytes": 385,
+          "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+        },
+        "manifest.json": {
+          "bytes": 1542,
+          "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+        },
+        "protocol.json": {
+          "bytes": 255,
+          "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+        }
+      }
+    },
+    "protocol": {
+      "max_wall_seconds": 240,
+      "batch_size": 1,
+      "additional_cost": 0,
+      "network": "HF offline mode",
+      "created_at_utc": "2026-11-30T18:17:02.546460+00:00",
+      "input_sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+    },
+    "manifest": {
+      "checkpoint_sha256": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+      "config_sha256": "0fccbcda54d89e258d71417333b3126440d9d4976735abeacb3e9d6008a329a7",
+      "runner_sha256": "b8a33cb85b410557c9fd648d81bf6a429834f4eea4214164ed1f62cf232585b7",
+      "versions": {
+        "torch": "1.13.1",
+        "transformers": "4.18.0",
+        "simpletransformers": "0.63.6"
+      },
+      "temperature_supported": false,
+      "beam": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 3,
+        "4": 1
+      },
+      "cpu_threads": 2,
+      "checkpoint_files": {
+        "config.json": "8c5bf2b88086ae435cfb6fe276eaf1802bdd46fe97da18310abcd85f94101091",
+        "eval_results.txt": "1f1c8baa075c53cf305b60b5a29f67d4ce77f4e12da8a867c506ce9efca287fa",
+        "model_args.json": "274677187cb6646af7ab980d68c09312525d1162b06d4bd5ac52e8818a7a7ef0",
+        "optimizer.pt": "e259d29135890c5869ea2f2b655c061f66e539e0ca66bf25694fb17a2e40587e",
+        "pytorch_model.bin": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+        "scheduler.pt": "0df15d3207daf024d61bef8856535b611d33344ee3e41ecf0a35db87d96d9d57",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer_config.json": "bf72b6c92f7c94460222457a6b71d9ac3fff17b12c7675745ba1db1785e369f1",
+        "training_args.bin": "ddb104b6cd2026e44aafae778376709ad416f40a565d0e11a2061fe40c231f65",
+        "vocab.txt": "376446c56a4b09c80fd716aacd3e191320e405e3b463863ab7e28af9bf252b45"
+      },
+      "label_mapping_sha256": "aa8c4327b7a3729039cdba40e58ed51243a430f9f10aea67a2be552c0ce899f4"
+    },
+    "linked_to_route": true
+  },
+  "yield_run": {
+    "status": "completed",
+    "source": "raw/yield/manifest.json",
+    "value": null,
+    "validated_yield_percent": null,
+    "applicability": "unknown"
+  },
+  "raw_artifacts": {
+    "route": {
+      "effective.json": {
+        "source": "raw/route/effective.json",
+        "bytes": 1172,
+        "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+      },
+      "input.json": {
+        "source": "raw/route/input.json",
+        "bytes": 321,
+        "sha256": "f1fa83ec3b396b5c4c8854e78fabd1c2d5e4c3de65820ebe28d70a41d4858dd0"
+      },
+      "result.json": {
+        "source": "raw/route/result.json",
+        "bytes": 1537,
+        "sha256": "a8e9b517d8d7e39940ff6e2de0bfdab35b6456af7dcbb9bd3f805ee9c8f76a17"
+      },
+      "routes.json": {
+        "source": "raw/route/routes.json",
+        "bytes": 39265,
+        "sha256": "6885abf707dd653edb295fde6b51b14d5cc67609bc8fa25010f8f572935da716"
+      },
+      "search-stats.json": {
+        "source": "raw/route/search-stats.json",
+        "bytes": 166,
+        "sha256": "1ab998fba7f3ce84cb1af2477d29e9d9ea78dc8627e47ae011688a09b5847158"
+      },
+      "statistics.json": {
+        "source": "raw/route/statistics.json",
+        "bytes": 801,
+        "sha256": "4f1e340b6047010c312d5cf068db93fa6f4dd3a30f5877eb97e57db2a86ed6d3"
+      },
+      "target.json": {
+        "source": "raw/route/target.json",
+        "bytes": 276,
+        "sha256": "fd7afc9c29aa3712b13fb98bcc07bba5744898e52938687a643313b8618d86ac"
+      }
+    },
+    "condition": {
+      "conditions.csv": {
+        "source": "raw/condition/conditions.csv",
+        "bytes": 1547,
+        "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+      },
+      "input-audit.json": {
+        "source": "raw/condition/input-audit.json",
+        "bytes": 917,
+        "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+      },
+      "input.json": {
+        "source": "raw/condition/input.json",
+        "bytes": 385,
+        "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+      },
+      "manifest.json": {
+        "source": "raw/condition/manifest.json",
+        "bytes": 1542,
+        "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+      },
+      "process.json": {
+        "source": "raw/condition/process.json",
+        "bytes": 797,
+        "sha256": "ab5c4aae7fe867efa0ac9e30eaffcb5a6cf095377447cccf0bb78ae44a098228"
+      },
+      "protocol.json": {
+        "source": "raw/condition/protocol.json",
+        "bytes": 255,
+        "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+      }
+    },
+    "askcos": {
+      "input-audit.json": {
+        "source": "raw/askcos/input-audit.json",
+        "sha256": "8f57e184db3e95acd83f98edfb2d8a0c7598c76e8f0ee744bfb24073f3c207de",
+        "bytes": 491
+      },
+      "input.json": {
+        "source": "raw/askcos/input.json",
+        "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c",
+        "bytes": 385
+      },
+      "manifest.json": {
+        "source": "raw/askcos/manifest.json",
+        "sha256": "252dc0ce8b534fd813803b59c5b3ba9a064e20b320bcbfa303a794791d2114b5",
+        "bytes": 4980
+      },
+      "process.json": {
+        "source": "raw/askcos/process.json",
+        "sha256": "6fe1a767b9ba7bcf5fbd5a45504120a1a7341e09222a18a80c69ac12c7b5f40d",
+        "bytes": 856
+      },
+      "protocol.json": {
+        "source": "raw/askcos/protocol.json",
+        "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc",
+        "bytes": 572
+      },
+      "results.json": {
+        "source": "raw/askcos/results.json",
+        "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0",
+        "bytes": 2778
+      }
+    },
+    "yield": {
+      "input.json": {
+        "source": "raw/yield/input.json",
+        "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c",
+        "bytes": 385
+      },
+      "manifest.json": {
+        "source": "raw/yield/manifest.json",
+        "sha256": "2f91d975ff28d387a493fdca194b2e346821bb2130c5bf31ae3d0ea5a7ce1049",
+        "bytes": 861
+      },
+      "protocol.json": {
+        "source": "raw/yield/protocol.json",
+        "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5",
+        "bytes": 2062
+      },
+      "raw-predictions.json": {
+        "source": "raw/yield/raw-predictions.json",
+        "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c",
+        "bytes": 1125
+      }
+    }
+  },
+  "errors": [],
+  "evidence_bundle": {
+    "status": "validated",
+    "path": "evidence.json"
+  },
+  "auxiliary_runs": {
+    "askcos": {
+      "status": "completed",
+      "source": "raw/askcos/process.json"
+    },
+    "yield": {
+      "status": "completed",
+      "source": "raw/yield/manifest.json"
+    }
+  }
+}

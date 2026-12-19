@@ -1,0 +1,2 @@
+# Preserve the byte fingerprints in all fixture manifests.
+* -text !eol

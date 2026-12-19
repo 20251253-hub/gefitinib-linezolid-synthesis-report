@@ -1,0 +1,1706 @@
+{
+  "schema": "shared-enriched-research-pack-v1",
+  "scope": "Shared saved scientific evidence for the gefitinib and linezolid examples; source identifiers retain the original combined job namespace.",
+  "template": "facts-template.json",
+  "path_base": "this_directory",
+  "source_map": {
+    "report-facts/linezolid-patent-precedent.md": {
+      "path": "literature/linezolid-patent-precedent.md",
+      "original": {
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d",
+        "bytes": 3709
+      },
+      "published": {
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d",
+        "bytes": 3709
+      },
+      "locator_policy": "byte_exact"
+    },
+    "report-facts/research-facts.json": {
+      "path": "facts-template.json",
+      "original": {
+        "sha256": "00f458570b6a67e87a14c9cc4a74c19adf530b23e1af0fcb5e96ae3c343a0526",
+        "bytes": 43337
+      },
+      "published": {
+        "bytes": 127382,
+        "sha256": "8a327297d18fe3f96899b2574cf5193bfa836459886b2fade8cb9cc9210f97fb"
+      },
+      "locator_policy": "original_source_only"
+    },
+    "report-facts/structure-features.json": {
+      "path": "structure-features.json",
+      "original": {
+        "sha256": "0e54afa1eb80120858c3abebf779c6c9ad8519051b94ad5d4c5df11fe912c5ea",
+        "bytes": 3552
+      },
+      "published": {
+        "sha256": "0e54afa1eb80120858c3abebf779c6c9ad8519051b94ad5d4c5df11fe912c5ea",
+        "bytes": 3552
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/001/target-literature-review.md": {
+      "path": "literature/target-literature-review.md",
+      "original": {
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+        "bytes": 14180
+      },
+      "published": {
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+        "bytes": 14180
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/002/condition-property-review.md": {
+      "path": "literature/condition-property-review.md",
+      "original": {
+        "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb",
+        "bytes": 16004
+      },
+      "published": {
+        "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e",
+        "bytes": 16071
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/gefitinib/research/003/property-comparison.md": {
+      "path": "literature/property-comparison.md",
+      "original": {
+        "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979",
+        "bytes": 12924
+      },
+      "published": {
+        "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5",
+        "bytes": 12889
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/gefitinib/research/004/gefitinib-selectivity-case.md": {
+      "path": "literature/gefitinib-selectivity-case.md",
+      "original": {
+        "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6",
+        "bytes": 9652
+      },
+      "published": {
+        "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49",
+        "bytes": 10182
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/gefitinib/research/006/summary.json": {
+      "path": "controls/yield-order-summary.json",
+      "original": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "published": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/008/review.md": {
+      "path": "mopac/review.md",
+      "original": {
+        "sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23",
+        "bytes": 2877
+      },
+      "published": {
+        "sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d",
+        "bytes": 2837
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/gefitinib/research/010/README.md": {
+      "path": "geometry/approach.md",
+      "original": {
+        "sha256": "75c0130f84cfa332734acbbb0428af06e5f18e81c1f890c1cfd40d0e7c33751c",
+        "bytes": 4451
+      },
+      "published": {
+        "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+        "bytes": 1393
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/gefitinib/research/011/README.md": {
+      "path": "controls/drfp-control.md",
+      "original": {
+        "sha256": "ecbe42fc60b01b7aa9cc1660ecf1fee6a3b96f117e3f552b87f197babef429ed",
+        "bytes": 4434
+      },
+      "published": {
+        "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f",
+        "bytes": 788
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/gefitinib/research/012/README.md": {
+      "path": "controls/uspto-control.md",
+      "original": {
+        "sha256": "1e3a47996c73ca51e5eff3d7261220170a93361a026c6d01f350d496b587231c",
+        "bytes": 5359
+      },
+      "published": {
+        "sha256": "3d613fc39148f0eb2ee43cdfc2f4f113b97705848d52bbf1f1e62e42359ba876",
+        "bytes": 514
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/gefitinib/research/linked/008/control-stdout.json": {
+      "path": "epi/control-result.json",
+      "original": {
+        "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+        "bytes": 674
+      },
+      "published": {
+        "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+        "bytes": 674
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/009/raw-output.json": {
+      "path": "epi/raw-output.json",
+      "original": {
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+        "bytes": 8612
+      },
+      "published": {
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+        "bytes": 8612
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/010/protocol.json": {
+      "path": "epi/protocol.json",
+      "original": {
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+        "bytes": 331
+      },
+      "published": {
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+        "bytes": 331
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/017/preparation.json": {
+      "path": "mopac/preparation.json",
+      "original": {
+        "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+        "bytes": 1336
+      },
+      "published": {
+        "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+        "bytes": 1336
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/018/phenol-pka.out": {
+      "path": "mopac/phenol-pka-results.json",
+      "original": {
+        "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+        "bytes": 25905
+      },
+      "published": {
+        "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7",
+        "bytes": 6216
+      },
+      "locator_policy": "original_source_only",
+      "locator_map": {
+        "line 22": "/source_lines_one_based/22",
+        "line 218": "/source_lines_one_based/218",
+        "line 229": "/source_lines_one_based/229",
+        "line 245": "/source_lines_one_based/245",
+        "line 247": "/source_lines_one_based/247",
+        "line 248": "/source_lines_one_based/248",
+        "line 249": "/source_lines_one_based/249",
+        "line 371": "/source_lines_one_based/371",
+        "line 395": "/source_lines_one_based/395",
+        "line 406": "/source_lines_one_based/406",
+        "line 452": "/source_lines_one_based/452"
+      }
+    },
+    "targets/gefitinib/research/linked/019/summary.json": {
+      "path": "mopac/phenol-pka-results.json",
+      "original": {
+        "bytes": 7015,
+        "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f"
+      },
+      "published": {
+        "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7",
+        "bytes": 6216
+      },
+      "locator_policy": "original_source_only",
+      "locator_map": {
+        "/partial_charges/atoms/21": "/partial_charges/atoms/21",
+        "/partial_charges/atoms/32": "/partial_charges/atoms/32"
+      }
+    },
+    "targets/gefitinib/research/linked/020/optimized.sdf": {
+      "path": "mopac/optimized.sdf",
+      "original": {
+        "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+        "bytes": 2910
+      },
+      "published": {
+        "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+        "bytes": 2910
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/021/electrophile-3d.sdf": {
+      "path": "geometry/electrophile-3d.sdf",
+      "original": {
+        "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+        "bytes": 2175
+      },
+      "published": {
+        "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+        "bytes": 2175
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/022/accessibility-probe.json": {
+      "path": "geometry/accessibility-probe.json",
+      "original": {
+        "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+        "bytes": 12876
+      },
+      "published": {
+        "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+        "bytes": 12876
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/023/electrophile-cpk-export.png": {
+      "path": "geometry/electrophile-cpk-export.png",
+      "original": {
+        "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+        "bytes": 145996
+      },
+      "published": {
+        "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+        "bytes": 145996
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/024/electrophile-stick-export.png": {
+      "path": "geometry/electrophile-stick-export.png",
+      "original": {
+        "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+        "bytes": 68742
+      },
+      "published": {
+        "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+        "bytes": 68742
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/025/native-image-export.json": {
+      "path": "geometry/native-image-export.json",
+      "original": {
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "bytes": 1185
+      },
+      "published": {
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "bytes": 1185
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/026/conformer-probe-comparison.csv": {
+      "path": "geometry/conformer-probe-comparison.csv",
+      "original": {
+        "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+        "bytes": 478
+      },
+      "published": {
+        "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+        "bytes": 478
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/027/conformer-probe-summary.json": {
+      "path": "geometry/conformer-probe-summary.json",
+      "original": {
+        "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+        "bytes": 668
+      },
+      "published": {
+        "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+        "bytes": 668
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/028/summary.json": {
+      "path": "controls/yield-order-summary.json",
+      "original": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "published": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/029/protocol.json": {
+      "path": "controls/drfp-protocol.json",
+      "original": {
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "bytes": 1637
+      },
+      "published": {
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "bytes": 1637
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/032/metrics.json": {
+      "path": "controls/drfp-metrics.json",
+      "original": {
+        "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+        "bytes": 1080
+      },
+      "published": {
+        "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+        "bytes": 1080
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/research/linked/037/split-summary.json": {
+      "path": "controls/drfp-split-summary.json",
+      "original": {
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "bytes": 217
+      },
+      "published": {
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "bytes": 217
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/001/target-literature-review.md": {
+      "path": "literature/target-literature-review.md",
+      "original": {
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+        "bytes": 14180
+      },
+      "published": {
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+        "bytes": 14180
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/002/condition-property-review.md": {
+      "path": "literature/condition-property-review.md",
+      "original": {
+        "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb",
+        "bytes": 16004
+      },
+      "published": {
+        "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e",
+        "bytes": 16071
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/linezolid/research/003/property-comparison.md": {
+      "path": "literature/property-comparison.md",
+      "original": {
+        "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979",
+        "bytes": 12924
+      },
+      "published": {
+        "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5",
+        "bytes": 12889
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/linezolid/research/004/gefitinib-selectivity-case.md": {
+      "path": "literature/gefitinib-selectivity-case.md",
+      "original": {
+        "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6",
+        "bytes": 9652
+      },
+      "published": {
+        "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49",
+        "bytes": 10182
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/linezolid/research/006/summary.json": {
+      "path": "controls/yield-order-summary.json",
+      "original": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "published": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/008/review.md": {
+      "path": "mopac/review.md",
+      "original": {
+        "sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23",
+        "bytes": 2877
+      },
+      "published": {
+        "sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d",
+        "bytes": 2837
+      },
+      "locator_policy": "line_numbers_preserved_links_updated"
+    },
+    "targets/linezolid/research/010/README.md": {
+      "path": "geometry/approach.md",
+      "original": {
+        "sha256": "75c0130f84cfa332734acbbb0428af06e5f18e81c1f890c1cfd40d0e7c33751c",
+        "bytes": 4451
+      },
+      "published": {
+        "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+        "bytes": 1393
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/linezolid/research/011/README.md": {
+      "path": "controls/drfp-control.md",
+      "original": {
+        "sha256": "ecbe42fc60b01b7aa9cc1660ecf1fee6a3b96f117e3f552b87f197babef429ed",
+        "bytes": 4434
+      },
+      "published": {
+        "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f",
+        "bytes": 788
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/linezolid/research/012/README.md": {
+      "path": "controls/uspto-control.md",
+      "original": {
+        "sha256": "1e3a47996c73ca51e5eff3d7261220170a93361a026c6d01f350d496b587231c",
+        "bytes": 5359
+      },
+      "published": {
+        "sha256": "3d613fc39148f0eb2ee43cdfc2f4f113b97705848d52bbf1f1e62e42359ba876",
+        "bytes": 514
+      },
+      "locator_policy": "original_source_only"
+    },
+    "targets/linezolid/research/linked/008/control-stdout.json": {
+      "path": "epi/control-result.json",
+      "original": {
+        "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+        "bytes": 674
+      },
+      "published": {
+        "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+        "bytes": 674
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/009/raw-output.json": {
+      "path": "epi/raw-output.json",
+      "original": {
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+        "bytes": 8612
+      },
+      "published": {
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+        "bytes": 8612
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/010/protocol.json": {
+      "path": "epi/protocol.json",
+      "original": {
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+        "bytes": 331
+      },
+      "published": {
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+        "bytes": 331
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/017/preparation.json": {
+      "path": "mopac/preparation.json",
+      "original": {
+        "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+        "bytes": 1336
+      },
+      "published": {
+        "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+        "bytes": 1336
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/018/phenol-pka.out": {
+      "path": "mopac/phenol-pka-results.json",
+      "original": {
+        "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+        "bytes": 25905
+      },
+      "published": {
+        "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7",
+        "bytes": 6216
+      },
+      "locator_policy": "original_source_only",
+      "locator_map": {
+        "line 22": "/source_lines_one_based/22",
+        "line 218": "/source_lines_one_based/218",
+        "line 229": "/source_lines_one_based/229",
+        "line 245": "/source_lines_one_based/245",
+        "line 247": "/source_lines_one_based/247",
+        "line 248": "/source_lines_one_based/248",
+        "line 249": "/source_lines_one_based/249",
+        "line 371": "/source_lines_one_based/371",
+        "line 395": "/source_lines_one_based/395",
+        "line 406": "/source_lines_one_based/406",
+        "line 452": "/source_lines_one_based/452"
+      }
+    },
+    "targets/linezolid/research/linked/019/summary.json": {
+      "path": "mopac/phenol-pka-results.json",
+      "original": {
+        "bytes": 7015,
+        "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f"
+      },
+      "published": {
+        "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7",
+        "bytes": 6216
+      },
+      "locator_policy": "original_source_only",
+      "locator_map": {
+        "/partial_charges/atoms/21": "/partial_charges/atoms/21",
+        "/partial_charges/atoms/32": "/partial_charges/atoms/32"
+      }
+    },
+    "targets/linezolid/research/linked/020/optimized.sdf": {
+      "path": "mopac/optimized.sdf",
+      "original": {
+        "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+        "bytes": 2910
+      },
+      "published": {
+        "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+        "bytes": 2910
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/021/electrophile-3d.sdf": {
+      "path": "geometry/electrophile-3d.sdf",
+      "original": {
+        "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+        "bytes": 2175
+      },
+      "published": {
+        "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+        "bytes": 2175
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/022/accessibility-probe.json": {
+      "path": "geometry/accessibility-probe.json",
+      "original": {
+        "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+        "bytes": 12876
+      },
+      "published": {
+        "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+        "bytes": 12876
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/023/electrophile-cpk-export.png": {
+      "path": "geometry/electrophile-cpk-export.png",
+      "original": {
+        "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+        "bytes": 145996
+      },
+      "published": {
+        "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+        "bytes": 145996
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/024/electrophile-stick-export.png": {
+      "path": "geometry/electrophile-stick-export.png",
+      "original": {
+        "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+        "bytes": 68742
+      },
+      "published": {
+        "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+        "bytes": 68742
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/025/native-image-export.json": {
+      "path": "geometry/native-image-export.json",
+      "original": {
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "bytes": 1185
+      },
+      "published": {
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "bytes": 1185
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/026/conformer-probe-comparison.csv": {
+      "path": "geometry/conformer-probe-comparison.csv",
+      "original": {
+        "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+        "bytes": 478
+      },
+      "published": {
+        "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+        "bytes": 478
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/027/conformer-probe-summary.json": {
+      "path": "geometry/conformer-probe-summary.json",
+      "original": {
+        "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+        "bytes": 668
+      },
+      "published": {
+        "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+        "bytes": 668
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/028/summary.json": {
+      "path": "controls/yield-order-summary.json",
+      "original": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "published": {
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/029/protocol.json": {
+      "path": "controls/drfp-protocol.json",
+      "original": {
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "bytes": 1637
+      },
+      "published": {
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "bytes": 1637
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/032/metrics.json": {
+      "path": "controls/drfp-metrics.json",
+      "original": {
+        "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+        "bytes": 1080
+      },
+      "published": {
+        "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+        "bytes": 1080
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/research/linked/037/split-summary.json": {
+      "path": "controls/drfp-split-summary.json",
+      "original": {
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "bytes": 217
+      },
+      "published": {
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "bytes": 217
+      },
+      "locator_policy": "byte_exact"
+    },
+    "report-facts/purification-recoveries.json": {
+      "path": "literature/purification-recoveries.json",
+      "original": {
+        "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19",
+        "bytes": 5061
+      },
+      "published": {
+        "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19",
+        "bytes": 5061
+      },
+      "locator_policy": "byte_exact"
+    }
+  },
+  "core_bindings": {
+    "targets/gefitinib/context/raw/askcos/results.json": {
+      "path": "../core/gefitinib/context/raw/askcos/results.json",
+      "original": {
+        "bytes": 2778,
+        "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+      },
+      "published": {
+        "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0",
+        "bytes": 2778
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/context/raw/condition/conditions.csv": {
+      "path": "../core/gefitinib/context/raw/condition/conditions.csv",
+      "original": {
+        "bytes": 1547,
+        "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+      },
+      "published": {
+        "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289",
+        "bytes": 1547
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/context/raw/yield/raw-predictions.json": {
+      "path": "../core/gefitinib/context/raw/yield/raw-predictions.json",
+      "original": {
+        "bytes": 1125,
+        "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+      },
+      "published": {
+        "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c",
+        "bytes": 1125
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/context/solar-context.json": {
+      "path": "../core/gefitinib/context/solar-context.json",
+      "original": {
+        "bytes": 37814,
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+      },
+      "published": {
+        "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96",
+        "bytes": 31797
+      },
+      "locator_policy": "rebind_to_portable_output"
+    },
+    "targets/gefitinib/figures/manifest.json": {
+      "path": "../core/gefitinib/figures/manifest.json",
+      "original": {
+        "bytes": 1068,
+        "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+      },
+      "published": {
+        "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8",
+        "bytes": 1037
+      },
+      "locator_policy": "rebind_to_portable_output"
+    },
+    "targets/gefitinib/figures/step-01.png": {
+      "path": "../core/gefitinib/figures/step-01.png",
+      "original": {
+        "bytes": 31734,
+        "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+      },
+      "published": {
+        "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09",
+        "bytes": 31734
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/figures/step-02.png": {
+      "path": "../core/gefitinib/figures/step-02.png",
+      "original": {
+        "bytes": 36352,
+        "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+      },
+      "published": {
+        "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153",
+        "bytes": 36352
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/gefitinib/references/models.md": {
+      "path": "../../../references/models.md",
+      "original": {
+        "bytes": 1499,
+        "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+      },
+      "published": {
+        "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73",
+        "bytes": 1499
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/context/raw/askcos/results.json": {
+      "path": "../core/linezolid/context/raw/askcos/results.json",
+      "original": {
+        "bytes": 3963,
+        "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+      },
+      "published": {
+        "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde",
+        "bytes": 3963
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/context/raw/condition/conditions.csv": {
+      "path": "../core/linezolid/context/raw/condition/conditions.csv",
+      "original": {
+        "bytes": 2583,
+        "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+      },
+      "published": {
+        "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc",
+        "bytes": 2583
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/context/raw/yield/raw-predictions.json": {
+      "path": "../core/linezolid/context/raw/yield/raw-predictions.json",
+      "original": {
+        "bytes": 1625,
+        "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+      },
+      "published": {
+        "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f",
+        "bytes": 1625
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/context/solar-context.json": {
+      "path": "../core/linezolid/context/solar-context.json",
+      "original": {
+        "bytes": 47142,
+        "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+      },
+      "published": {
+        "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c",
+        "bytes": 40848
+      },
+      "locator_policy": "rebind_to_portable_output"
+    },
+    "targets/linezolid/figures/manifest.json": {
+      "path": "../core/linezolid/figures/manifest.json",
+      "original": {
+        "bytes": 1379,
+        "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+      },
+      "published": {
+        "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f",
+        "bytes": 1335
+      },
+      "locator_policy": "rebind_to_portable_output"
+    },
+    "targets/linezolid/figures/step-01.png": {
+      "path": "../core/linezolid/figures/step-01.png",
+      "original": {
+        "bytes": 19091,
+        "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf"
+      },
+      "published": {
+        "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf",
+        "bytes": 19091
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/figures/step-02.png": {
+      "path": "../core/linezolid/figures/step-02.png",
+      "original": {
+        "bytes": 20726,
+        "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3"
+      },
+      "published": {
+        "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3",
+        "bytes": 20726
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/figures/step-03.png": {
+      "path": "../core/linezolid/figures/step-03.png",
+      "original": {
+        "bytes": 29323,
+        "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc"
+      },
+      "published": {
+        "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc",
+        "bytes": 29323
+      },
+      "locator_policy": "byte_exact"
+    },
+    "targets/linezolid/figures/target.sdf": {
+      "path": "../core/linezolid/figures/target.sdf",
+      "original": {
+        "bytes": 2151,
+        "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+      },
+      "published": {
+        "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a",
+        "bytes": 2151
+      },
+      "locator_policy": "byte_exact"
+    }
+  },
+  "artifacts": {
+    ".gitattributes": {
+      "sha256": "048df148ad769f5b9d5ac62d1f36b8ad17bb5a6db3b3a1ab0611a4eb26329e45",
+      "bytes": 69,
+      "kind": "git_byte_policy",
+      "tool": "Local evidence packaging",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3"
+    },
+    "controls/drfp-control.md": {
+      "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f",
+      "bytes": 788,
+      "kind": "projected_note",
+      "tool": "Author-selected case evidence summary",
+      "scope": "Grouped public-data holdout",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "targets/gefitinib/research/011/README.md",
+        "sha256": "ecbe42fc60b01b7aa9cc1660ecf1fee6a3b96f117e3f552b87f197babef429ed",
+        "bytes": 4434
+      }
+    },
+    "controls/drfp-metrics.json": {
+      "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+      "bytes": 1080,
+      "kind": "byte_exact",
+      "tool": "DRFP / scikit-learn RandomForestRegressor",
+      "scope": "Grouped public-data holdout control",
+      "source_url": "https://github.com/reymond-group/drfp/blob/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+      "original": {
+        "namespace": "work-source",
+        "path": "drfp-pilot/run-20261130T174619079714Z/metrics.json",
+        "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+        "bytes": 1080
+      }
+    },
+    "controls/drfp-protocol.json": {
+      "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+      "bytes": 1637,
+      "kind": "byte_exact",
+      "tool": "DRFP / scikit-learn RandomForestRegressor",
+      "scope": "Grouped public-data holdout control",
+      "source_url": "https://github.com/reymond-group/drfp/blob/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+      "original": {
+        "namespace": "work-source",
+        "path": "drfp-pilot/run-20261130T174619079714Z/protocol.json",
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "bytes": 1637
+      }
+    },
+    "controls/drfp-split-assignments.csv": {
+      "sha256": "e35b0a2cd158ce871b7700ab216448d8a6000eb0200bb254d60a85484aea5388",
+      "bytes": 7134,
+      "kind": "projected_results",
+      "tool": "DRFP grouped holdout",
+      "scope": "Partition assignments keyed by zero-based source row",
+      "source_url": "https://github.com/reymond-group/drfp/blob/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+      "original": {
+        "namespace": "work-source",
+        "path": "drfp-pilot/run-20261130T174619079714Z/split-ids.csv",
+        "sha256": "4fece4da92206a72b29432f2f8d3c9f25c30f3cc8fd81896148303bf6a277096",
+        "bytes": 41683
+      }
+    },
+    "controls/drfp-split-summary.json": {
+      "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+      "bytes": 217,
+      "kind": "byte_exact",
+      "tool": "DRFP / scikit-learn RandomForestRegressor",
+      "scope": "Grouped public-data holdout control",
+      "source_url": "https://github.com/reymond-group/drfp/blob/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+      "original": {
+        "namespace": "work-source",
+        "path": "drfp-pilot/run-20261130T174619079714Z/split-summary.json",
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "bytes": 217
+      }
+    },
+    "controls/drfp-versions.json": {
+      "sha256": "1e36c16ed1a3aaf014edfb59b9b9136560764212f558b7de498f9c5f00c5b275",
+      "bytes": 219,
+      "kind": "projected_results",
+      "tool": "DRFP / scikit-learn author-recorded environment",
+      "scope": "Grouped holdout environment versions",
+      "source_url": "https://github.com/reymond-group/drfp/blob/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+      "original": {
+        "namespace": "work-source",
+        "path": "drfp-pilot/run-20261130T174619079714Z/environment.json",
+        "sha256": "e3b49a722dbd49ff039c48f1c95bac7354fe79b96bda60e702c599fb0843752f",
+        "bytes": 1203
+      }
+    },
+    "controls/uspto-control.json": {
+      "sha256": "9d3021c5dddc05f4fb9f0cc668ca375f394bbb7bef9657fb4dd19b1e02591e78",
+      "bytes": 5075,
+      "kind": "projected_results",
+      "tool": "Yield-BERT USPTO",
+      "scope": "Single public random-test holdout row",
+      "source_url": "https://github.com/rxn4chemistry/rxn_yields/tree/d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "original": {
+        "namespace": "work-source",
+        "path": "uspto-yield-pilot/milligram-random-pilot/protocol.json",
+        "sha256": "4b43149a3e1fc895b9fa5df2af96ca213d589a834b7d7b286c79c7d56e0c9dfc",
+        "bytes": 9337
+      }
+    },
+    "controls/uspto-control.md": {
+      "sha256": "3d613fc39148f0eb2ee43cdfc2f4f113b97705848d52bbf1f1e62e42359ba876",
+      "bytes": 514,
+      "kind": "projected_note",
+      "tool": "Author-selected case evidence summary",
+      "scope": "Single public random-test holdout row",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "targets/gefitinib/research/012/README.md",
+        "sha256": "1e3a47996c73ca51e5eff3d7261220170a93361a026c6d01f350d496b587231c",
+        "bytes": 5359
+      }
+    },
+    "controls/yield-order-input.json": {
+      "sha256": "aabf4f819250a87c75dcc8acea4debe78986cd369178d91227131425d92e56b1",
+      "bytes": 1742,
+      "kind": "byte_exact",
+      "tool": "Yield-BERT USPTO",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3 paired component-order control",
+      "source_url": "https://github.com/rxn4chemistry/rxn_yields/tree/d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "original": {
+        "namespace": "work-source",
+        "path": "yield-order-probe/input.json",
+        "sha256": "aabf4f819250a87c75dcc8acea4debe78986cd369178d91227131425d92e56b1",
+        "bytes": 1742
+      }
+    },
+    "controls/yield-order-summary.json": {
+      "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+      "bytes": 1762,
+      "kind": "byte_exact",
+      "tool": "Yield-BERT USPTO",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3 paired component-order control",
+      "source_url": "https://github.com/rxn4chemistry/rxn_yields/tree/d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "original": {
+        "namespace": "work-source",
+        "path": "yield-order-probe/summary.json",
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4",
+        "bytes": 1762
+      }
+    },
+    "epi/acquisition.json": {
+      "sha256": "a572867c147eb2b2327e79c50f6bc75a400729932849c750f2e458861314769b",
+      "bytes": 264,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0",
+      "scope": "Acquisition of the observed CLI JAR",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "tools/episuite/download.json",
+        "sha256": "a572867c147eb2b2327e79c50f6bc75a400729932849c750f2e458861314769b",
+        "bytes": 264
+      }
+    },
+    "epi/control-input.json": {
+      "sha256": "7b3e37a0eeee85fcadb56ce34f4bb3377565dfa2f440e2c38903ab730088fab8",
+      "bytes": 52,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0",
+      "scope": "Ethanol CLI smoke control, distinct from the acetic anhydride calibration row",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/control-input.json",
+        "sha256": "7b3e37a0eeee85fcadb56ce34f4bb3377565dfa2f440e2c38903ab730088fab8",
+        "bytes": 52
+      }
+    },
+    "epi/control-result.json": {
+      "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+      "bytes": 674,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0",
+      "scope": "Ethanol CLI smoke control, distinct from the acetic anhydride calibration row",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/control-stdout.json",
+        "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+        "bytes": 674
+      }
+    },
+    "epi/input.json": {
+      "sha256": "0f690c6833b1a77749fbe0fc978352b87021d8cd139f5cfad9397bc760bfa809",
+      "bytes": 1272,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0 / mpbpvp",
+      "scope": "12 saved SMILES-only structures including gefitinib and linezolid",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/input.json",
+        "sha256": "0f690c6833b1a77749fbe0fc978352b87021d8cd139f5cfad9397bc760bfa809",
+        "bytes": 1272
+      }
+    },
+    "epi/protocol.json": {
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+      "bytes": 331,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0 / mpbpvp",
+      "scope": "12 saved SMILES-only structures including gefitinib and linezolid",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/protocol.json",
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+        "bytes": 331
+      }
+    },
+    "epi/raw-output.json": {
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+      "bytes": 8612,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0 / mpbpvp",
+      "scope": "12 saved SMILES-only structures including gefitinib and linezolid",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/raw-output.json",
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+        "bytes": 8612
+      }
+    },
+    "epi/structures.json": {
+      "sha256": "f8c60a676d1dedeb192529976e72baca5c2e6888a5d55d0c286158eac7642c5d",
+      "bytes": 4528,
+      "kind": "byte_exact",
+      "tool": "EPI Suite CLI 1.1.0 / mpbpvp",
+      "scope": "12 saved SMILES-only structures including gefitinib and linezolid",
+      "source_url": "https://episuite.dev/api",
+      "original": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/structures.json",
+        "sha256": "f8c60a676d1dedeb192529976e72baca5c2e6888a5d55d0c286158eac7642c5d",
+        "bytes": 4528
+      }
+    },
+    "epi/target-physical-facts.json": {
+      "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50",
+      "bytes": 4324,
+      "kind": "projected_results",
+      "tool": "Author-curated physical-property and partial-charge facts",
+      "scope": "Saved API property and G2 MOPAC records",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/target-physical-facts.json",
+        "sha256": "332147a25e8dbc4fb1b89b4968eb0dd0ae59d952f625e2fe7f650bf02041fcef",
+        "bytes": 4949
+      }
+    },
+    "facts-template.json": {
+      "sha256": "8a327297d18fe3f96899b2574cf5193bfa836459886b2fade8cb9cc9210f97fb",
+      "bytes": 127382,
+      "kind": "author_derived_assembly_template",
+      "tool": "Author-curated facts index",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "report-facts/research-facts.json",
+        "sha256": "00f458570b6a67e87a14c9cc4a74c19adf530b23e1af0fcb5e96ae3c343a0526",
+        "bytes": 43337
+      },
+      "derivation": {
+        "operation": "append author-derived structure_class_facts, with evidence rebound to portable core and research",
+        "additional_original": {
+          "namespace": "work-source",
+          "path": "literature/structure-class-facts.json",
+          "sha256": "a3c13478b6ff42fc5223ea29f5d386f0825145c00b9f24eace24056e40f6cd82",
+          "bytes": 6814
+        },
+        "checked_original_references": 15,
+        "rdkit_version": "2026.03.6",
+        "harness_comparison": {
+          "operation": "append historical comparison scope and bind the compact facts-only artifact",
+          "artifact": "controls/harness-comparison.json",
+          "original": {
+            "namespace": "work-source",
+            "path": "harness-comparison/comparison-017-public.json",
+            "sha256": "30f8ac1c0225896fd9a78d168eb9cf37ef957bc5fabfe54fcffd4bf96c5fa621",
+            "bytes": 3106
+          }
+        },
+        "gefitinib_bond_changes": {
+          "operation": "append author-derived G1 and G2 records to chemical_interpretation and bind their portable context and detailed evidence",
+          "artifact": "chemistry/gefitinib-bond-changes.json",
+          "original": {
+            "namespace": "work-source",
+            "path": "literature/gefitinib-bond-change-facts.json",
+            "sha256": "dd391124e63338e0ff249fd55f9859dac122527bf84fe6d389b29b97c8bf2b34",
+            "bytes": 3596
+          }
+        },
+        "clarification_20261202": {
+          "operation": "Promote already cited literature conditions; separate selected route results from settings; express existing conformer distances as ID-value rows with equivalent vector formula. No model outputs changed.",
+          "source_notes": [
+            "literature/condition-property-review.md",
+            "literature/target-literature-review.md",
+            "literature/gefitinib-selectivity-case.md",
+            "geometry/approach.md"
+          ]
+        },
+        "interpretation_scope_131": {
+          "operation": "Append an advisory four-row display of already declared interpretation scope and bind existing public research and core sources.",
+          "schema": "interpretation-scope-table-v1",
+          "comparison_fact_locator": "/supplementary_assessment/criteria/model_applicability/check_scope/comparison"
+        },
+        "writer_relationship_and_selectivity_scope": {
+          "operation": "Remove an editorial suffix from two chemical relationship fields and expose the existing selectivity denominator identity next to its label.",
+          "relationship_match_locators": [
+            "Knesl et al. Molecules2006 11(4),286–297,compound3,p296",
+            "WO2015188318A1 Example5"
+          ],
+          "denominator_identity_from": "/supplementary_assessment/criteria/selectivity/check_scope/target_product/identity"
+        },
+        "geometry_and_evaluation_scope": {
+          "operation": "Expose the recorded probe/rendering populations, evaluated DRFP overlap partitions, and exact checkpoint identities from previously pinned sources. All former fact values and original fingerprints are retained.",
+          "source_sections": [
+            "approach_geometry",
+            "drfp_split",
+            "chemical_reference.model_repositories"
+          ]
+        },
+        "course_explanation": {
+          "operation": "Append author-derived educational interpretations inside the existing five step records, retaining the source-bound net connectivity and distinguishing literature observations from proposed or unverified elementary steps.",
+          "field_locators": [
+            "/chemical_interpretation/G1/course_explanation",
+            "/chemical_interpretation/G2/course_explanation",
+            "/chemical_interpretation/L1/course_explanation",
+            "/chemical_interpretation/L2/course_explanation",
+            "/chemical_interpretation/L3/course_explanation"
+          ],
+          "reviewed_proposal": {
+            "bytes": 5588,
+            "sha256": "afd4f730aa8a6265ba3843704638a7ecb9a96ce924256d4e5c257a4964cd1e56"
+          },
+          "reviewed_evidence_note_sha256": "f08402337c262a45533e62b3e3847f7a82e2cf51a0eb88c4ba56519231b08cb0"
+        }
+      },
+      "rdkit_optimizer_clarification": {
+        "operation": "Record the configured MMFF iteration limit and the absence of actual iteration counts.",
+        "source": "geometry/approach.md",
+        "raw_method_source": "geometry/accessibility-probe.json"
+      },
+      "l2_literature_measurement_clarification": {
+        "operation": "Identify the 77% as isolated analogue yield and distinguish it from the 29-hour starting-material observation.",
+        "source": "literature/target-literature-review.md",
+        "locator": "line 72, EP2899185B1 Example 16"
+      },
+      "harness_projection_20261202": {
+        "source": "controls/harness-comparison.json",
+        "operation": "Promote existing numeric/method/coverage/caveat fields into mandatory reader section; no new measurements or report prose."
+      },
+      "scope_clarification_036": {
+        "operation": "Promote two existing EP precedent conditions; rename geometry method field to identify RDKit. No new calculations.",
+        "sources": [
+          "literature/target-literature-review.md",
+          "geometry/accessibility-probe.json",
+          "geometry/native-image-export.json"
+        ]
+      },
+      "harness_table_projection_039": {
+        "source": "controls/harness-comparison.json",
+        "operation": "Tabulate already preserved control and result fields, with units; no new measurements or scientific conclusions."
+      },
+      "candidate_precedent_comparison": {
+        "operation": "append author-derived comparisons inside the existing chemical_interpretation section",
+        "payload": {
+          "bytes": 8606,
+          "sha256": "a4e9e58998e12bfca9c88ef638f8eff6888e622ecb029c4b28eafe9dcd13bc12"
+        },
+        "display_table": {
+          "operation": "add opt-in categorical cells for the existing four pairs",
+          "table_contract": "candidate-precedent-five-column-v1",
+          "layout_contract": "candidate-precedent-table-only-v1",
+          "literature_layout_contract": "literature-tables-only-v1"
+        }
+      },
+      "validation_identity_clarification_108": {
+        "operation": "Promote existing source model, dataset and evaluation-unit identities; no numerical output changed.",
+        "sources": [
+          "controls/uspto-control.md",
+          "controls/uspto-control.json",
+          "controls/drfp-control.md",
+          "controls/drfp-protocol.json"
+        ]
+      },
+      "drfp_fit_scope_109": {
+        "operation": "Copy existing saved fit_policy into required DRFP section; no target predictions or new calculation.",
+        "source": "controls/drfp-protocol.json",
+        "locator": "/fit_policy"
+      },
+      "execution_scope_111": {
+        "operation": "Promote current source-derived counts and distinct execution/diagnostic states, retaining existing values.",
+        "sources": [
+          "targets/gefitinib/context/solar-context.json",
+          "targets/linezolid/context/solar-context.json"
+        ]
+      }
+    },
+    "geometry/accessibility-probe.json": {
+      "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+      "bytes": 12876,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/accessibility-probe.json",
+        "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+        "bytes": 12876
+      }
+    },
+    "geometry/approach.md": {
+      "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+      "bytes": 1393,
+      "kind": "projected_note",
+      "tool": "Author-selected case evidence summary",
+      "scope": "Gefitinib G2",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "targets/gefitinib/research/010/README.md",
+        "sha256": "75c0130f84cfa332734acbbb0428af06e5f18e81c1f890c1cfd40d0e7c33751c",
+        "bytes": 4451
+      },
+      "rdkit_optimizer_clarification": {
+        "operation": "Quote the original optimizer call and explain the recorded iteration limit.",
+        "original": {
+          "namespace": "work-source",
+          "path": "scripts/accessibility_probe.py",
+          "sha256": "c984c39d97c55b80f858b905621a72383b2ff69e975d94099f28f3aafa2b4137",
+          "bytes": 4188,
+          "locator": "line 27"
+        },
+        "published_locator": "line 3"
+      },
+      "correction_20261202": {
+        "reason": "Correct swapped conformer-distance assignments to match raw calculation and CSV.",
+        "sources": [
+          "geometry/accessibility-probe.json",
+          "geometry/conformer-probe-comparison.csv"
+        ],
+        "values_angstrom": {
+          "3": 1.7036480238174494,
+          "4": 2.8085934838343345
+        }
+      }
+    },
+    "geometry/conformer-probe-comparison.csv": {
+      "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+      "bytes": 478,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/conformer-probe-comparison.csv",
+        "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1",
+        "bytes": 478
+      }
+    },
+    "geometry/conformer-probe-summary.json": {
+      "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+      "bytes": 668,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/conformer-probe-summary.json",
+        "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765",
+        "bytes": 668
+      }
+    },
+    "geometry/electrophile-3d.sdf": {
+      "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+      "bytes": 2175,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/electrophile-3d.sdf",
+        "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+        "bytes": 2175
+      }
+    },
+    "geometry/electrophile-conformers.sdf": {
+      "sha256": "d2d43daa5e77c4a57f54c00ef47185b4551e40ce5f23a57080b0c79f0f80190c",
+      "bytes": 11025,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/electrophile-conformers.sdf",
+        "sha256": "d2d43daa5e77c4a57f54c00ef47185b4551e40ce5f23a57080b0c79f0f80190c",
+        "bytes": 11025
+      }
+    },
+    "geometry/electrophile-cpk-export.png": {
+      "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+      "bytes": 145996,
+      "kind": "byte_exact",
+      "tool": "BIOVIA Discovery Studio 2025 Visualizer",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/electrophile-cpk-export.png",
+        "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e",
+        "bytes": 145996
+      }
+    },
+    "geometry/electrophile-stick-export.png": {
+      "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+      "bytes": 68742,
+      "kind": "byte_exact",
+      "tool": "BIOVIA Discovery Studio 2025 Visualizer",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/electrophile-stick-export.png",
+        "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982",
+        "bytes": 68742
+      }
+    },
+    "geometry/native-image-export.json": {
+      "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+      "bytes": 1185,
+      "kind": "byte_exact",
+      "tool": "BIOVIA Discovery Studio 2025 Visualizer",
+      "scope": "Gefitinib G2",
+      "source_url": "https://www.3ds.com/products/biovia/discovery-studio/visualization/",
+      "original": {
+        "namespace": "work-source",
+        "path": "ds-pilot/native-image-export.json",
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "bytes": 1185
+      }
+    },
+    "literature/condition-property-review.md": {
+      "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e",
+      "bytes": 16071,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/condition-property-review.md",
+        "sha256": "a167ac899cb2a8510d78507686f21cca4ea59ad9507ee7cdbd33c1b54fac3d82",
+        "bytes": 18150
+      }
+    },
+    "literature/gefitinib-selectivity-case.md": {
+      "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49",
+      "bytes": 10182,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G2",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/gefitinib-selectivity-case.md",
+        "sha256": "154bc4d7792c5efc66add138aae3bab3513e14bfff8e7947d37cbb6eccc42e32",
+        "bytes": 9719
+      }
+    },
+    "literature/linezolid-patent-precedent.md": {
+      "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d",
+      "bytes": 3709,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "report-facts/linezolid-patent-precedent.md",
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d",
+        "bytes": 3709
+      }
+    },
+    "literature/property-comparison.md": {
+      "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5",
+      "bytes": 12889,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/property-comparison.md",
+        "sha256": "e9c5371539f2d0bb3304284e27d4a6c241fd1fdf5b187a937c4bb392b2c38980",
+        "bytes": 12951
+      }
+    },
+    "literature/target-literature-review.md": {
+      "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+      "bytes": 14180,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/target-literature-review.md",
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7",
+        "bytes": 14180
+      }
+    },
+    "mopac/optimized.sdf": {
+      "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+      "bytes": 2910,
+      "kind": "byte_exact",
+      "tool": "MOPAC 23.2.5 / RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://github.com/openmopac/mopac/releases/tag/v23.2.5",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/optimized.sdf",
+        "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+        "bytes": 2910
+      }
+    },
+    "mopac/phenol-pka-results.json": {
+      "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7",
+      "bytes": 6216,
+      "kind": "projected_results",
+      "tool": "MOPAC 23.2.5",
+      "scope": "Gefitinib G2",
+      "source_url": "https://github.com/openmopac/mopac/releases/tag/v23.2.5",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.out",
+        "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+        "bytes": 25905
+      }
+    },
+    "mopac/phenol-pka.mop": {
+      "sha256": "15ac16fa3738d1df0a61c1e21a3934f54ddc1edd813d907697b18fe053223830",
+      "bytes": 1551,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6 / MOPAC 23.2.5 input deck",
+      "scope": "Gefitinib G2",
+      "source_url": "https://github.com/openmopac/mopac/releases/tag/v23.2.5",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.mop",
+        "sha256": "15ac16fa3738d1df0a61c1e21a3934f54ddc1edd813d907697b18fe053223830",
+        "bytes": 1551
+      }
+    },
+    "mopac/pka-protocol.json": {
+      "sha256": "8864abcc6ff87d1229b6764ffebdc1a690c6e2172edb5bfe705356a8356533ce",
+      "bytes": 151,
+      "kind": "byte_exact",
+      "tool": "MOPAC 23.2.5",
+      "scope": "Gefitinib G2",
+      "source_url": "https://github.com/openmopac/mopac/releases/tag/v23.2.5",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/pka-protocol.json",
+        "sha256": "8864abcc6ff87d1229b6764ffebdc1a690c6e2172edb5bfe705356a8356533ce",
+        "bytes": 151
+      }
+    },
+    "mopac/preparation.json": {
+      "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+      "bytes": 1336,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G2",
+      "source_url": "https://github.com/openmopac/mopac/releases/tag/v23.2.5",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/preparation.json",
+        "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+        "bytes": 1336
+      }
+    },
+    "mopac/review.md": {
+      "sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d",
+      "bytes": 2837,
+      "kind": "provenance_links_rewritten",
+      "tool": "Author-written literature or case evidence note",
+      "scope": "Gefitinib G2",
+      "original": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/review.md",
+        "sha256": "5746225d98fed4c574eb3817e7641570a861d4aaa2e880f5020ded9b26c48ab1",
+        "bytes": 2847
+      }
+    },
+    "README.md": {
+      "sha256": "ed8c21bbc7bfa0886b0dd23c2947510bf86f09b01f625df09f332ef501c9b737",
+      "bytes": 4605,
+      "kind": "documentation",
+      "tool": "Local evidence packaging",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3"
+    },
+    "source-locators.json": {
+      "kind": "provenance_index",
+      "tool": "Local evidence packaging",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "sha256": "6b278b94dfb78d93ffd70ae23183a2ef187683a191ffe8b58289446b50633c21",
+      "bytes": 62443
+    },
+    "structure-features.json": {
+      "sha256": "0e54afa1eb80120858c3abebf779c6c9ad8519051b94ad5d4c5df11fe912c5ea",
+      "bytes": 3552,
+      "kind": "byte_exact",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Gefitinib G1–G2 and linezolid L1–L3",
+      "original": {
+        "namespace": "combined-v21",
+        "path": "report-facts/structure-features.json",
+        "sha256": "0e54afa1eb80120858c3abebf779c6c9ad8519051b94ad5d4c5df11fe912c5ea",
+        "bytes": 3552
+      }
+    },
+    "controls/harness-comparison.json": {
+      "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1",
+      "bytes": 3873,
+      "kind": "projected_comparison_facts",
+      "tool": "Author-selected OpenCode and Pi session and report metrics",
+      "scope": "One completed matched-input, high-effort comparison of separate OpenCode and Pi executions. Each execution has its own session and transcript. These measurements describe the historical pair. They do not establish a causal harness effect, output quality ranking, or conditions of the fresh public run.",
+      "original": {
+        "namespace": "work-source",
+        "path": "harness-comparison/comparison-017-public.json",
+        "sha256": "30f8ac1c0225896fd9a78d168eb9cf37ef957bc5fabfe54fcffd4bf96c5fa621",
+        "bytes": 3106
+      }
+    },
+    "chemistry/gefitinib-bond-changes.json": {
+      "sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1",
+      "bytes": 3537,
+      "kind": "projected_bond_change_facts",
+      "tool": "RDKit 2026.03.6",
+      "scope": "Author-derived connectivity changes for saved gefitinib G1 and G2",
+      "original": {
+        "namespace": "work-source",
+        "path": "literature/gefitinib-bond-change-facts.json",
+        "sha256": "dd391124e63338e0ff249fd55f9859dac122527bf84fe6d389b29b97c8bf2b34",
+        "bytes": 3596
+      }
+    },
+    "literature/purification-recoveries.json": {
+      "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19",
+      "bytes": 5061,
+      "kind": "author_derived_primary_source_transcription",
+      "tool": "Primary PDF and text cross-check",
+      "scope": "Two separate literature isolation procedures; not current model outputs"
+    }
+  }
+}

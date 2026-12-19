@@ -1,0 +1,3155 @@
+{
+  "additional_analysis_figures": [
+    {
+      "display": "CPK",
+      "image": "targets/gefitinib/research/linked/023/electrophile-cpk-export.png",
+      "role": "electrophile",
+      "same_geometry_as_other_display": true,
+      "shared_conformer_id": 4,
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "ds_record",
+      "step": "G2",
+      "target": "gefitinib"
+    },
+    {
+      "display": "Stick",
+      "image": "targets/gefitinib/research/linked/024/electrophile-stick-export.png",
+      "role": "electrophile",
+      "same_geometry_as_other_display": true,
+      "shared_conformer_id": 4,
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "ds_record",
+      "step": "G2",
+      "target": "gefitinib"
+    }
+  ],
+  "approach_geometry": {
+    "calculation_tool": "RDKit ETKDGv3/MMFF94 prepared the conformers. An independent coordinate-analysis script calculated the probe distances. BIOVIA Discovery Studio 2025 Visualizer rendered RDKit/MMFF conformer 4 in CPK and Stick styles.",
+    "distance_definition": "virtual point to nearest other heavy atom",
+    "ds_comparison": "same conformer; CPK and Stick rendering",
+    "optimizer": {
+      "embedding": "ETKDGv3",
+      "seed": 42,
+      "force_field": "MMFF94",
+      "max_iterations_per_conformer": 1000,
+      "actual_iterations_recorded": false,
+      "molecular_form": "isolated neutral free base",
+      "source": {
+        "path": "targets/gefitinib/research/geometry/approach.md",
+        "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+        "locator": "line 3"
+      }
+    },
+    "source": "approach_geometry",
+    "structure": "ClCCCN1CCOCC1",
+    "virtual_point": "3 Angstrom from reactive C2 opposite C2-to-Cl1 vector",
+    "conformer_distance_rows": [
+      {
+        "conformer_id": 3,
+        "nearest_other_heavy_atom_angstrom": 1.703648
+      },
+      {
+        "conformer_id": 4,
+        "nearest_other_heavy_atom_angstrom": 2.808593
+      }
+    ],
+    "virtual_point_formula": "P = C2 - 3 angstrom * (Cl1 - C2) / norm(Cl1 - C2); opposite chlorine, not toward chlorine",
+    "independent_distance_probe": {
+      "molecular_form": "isolated neutral free base",
+      "computed_conformer_count": 5,
+      "computed_conformer_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "comparison_conformer_ids": [
+        3,
+        4
+      ],
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+          "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+          "locator": "/records, /method"
+        },
+        {
+          "path": "targets/gefitinib/research/geometry/approach.md",
+          "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+          "locator": "line 7"
+        }
+      ]
+    },
+    "discovery_studio_rendering": {
+      "rendered_conformer_id": 4,
+      "styles": [
+        "CPK",
+        "Stick"
+      ],
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/geometry/approach.md",
+          "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+          "locator": "line 5"
+        },
+        {
+          "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+          "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+          "locator": "/source, /source_sha256, /images"
+        }
+      ]
+    }
+  },
+  "chemical_interpretation": {
+    "G1": {
+      "step_id": "gefitinib:route-0.root.r0.m1.r0",
+      "transformation": "quinazoline_C4_anilino_substitution",
+      "bond_displaced": "quinazoline C4–Cl",
+      "bond_formed": "quinazoline C4–aniline N",
+      "retained": [
+        "aniline-derived aryl Cl and F",
+        "quinazoline C6 phenol"
+      ],
+      "source": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc",
+        "locator": "/selected_route/steps/0/reaction_smiles"
+      },
+      "verification_record": {
+        "path": "targets/gefitinib/research/chemistry/gefitinib-bond-changes.json",
+        "sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1",
+        "locator": "/records/0"
+      },
+      "course_explanation": {
+        "evidence_level": "동일 기질의 실험 선례 · 교육용 화살표",
+        "electron_pair_movement": "아닐린 N 비공유전자쌍 → 퀴나졸린 C4, C4=N3 π 전자쌍 → N3. N3 전자쌍이 C4=N3를 회복하고 C4–Cl 결합 전자쌍은 Cl로 이동한다. 탈양성자화 시 아닐린 N–H 결합 전자쌍은 N으로 돌아간다.",
+        "formal_charge_scope": "교육용 구조에서 아닐린 N은 0 → +1 → 0, 고리 N3는 0 → −1 → 0이다. 이탈 Cl의 형식전하는 −1이다.",
+        "experimental_roles": "아닐린은 친핵체, 퀴나졸린 C4는 친전자 부위다. 이소프로판올은 반응 용매와 세척 용매다. 별도 염기나 촉매는 기재되지 않았다.",
+        "limitations": "실험은 생성물 연결성을 뒷받침한다. 중간체, 양성자 수용체, 소단계 순서는 확인되지 않았다.",
+        "primary_urls": [
+          "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=88"
+        ]
+      }
+    },
+    "G2": {
+      "step_id": "gefitinib:route-0.root.r0",
+      "transformation": "phenolic_O_alkylation",
+      "bond_displaced": "terminal primary alkyl C–Cl",
+      "bond_formed": "quinazoline C6 phenolic O–terminal alkyl C",
+      "retained": [
+        "quinazoline C4–anilino NH bond and the anilino N–H",
+        "aniline-derived aryl Cl and F",
+        "morpholine ring"
+      ],
+      "source": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc",
+        "locator": "/selected_route/steps/1/reaction_smiles"
+      },
+      "verification_record": {
+        "path": "targets/gefitinib/research/chemistry/gefitinib-bond-changes.json",
+        "sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1",
+        "locator": "/records/1"
+      },
+      "course_explanation": {
+        "evidence_level": "동일 기질의 실험 선례 · 문헌이 제안한 Williamson 기전",
+        "electron_pair_movement": "염기 O 비공유전자쌍 → 페놀의 H, O–H 결합 전자쌍 → 페놀 O. 페녹사이드 O 비공유전자쌍 → 말단 1차 탄소, C–Cl 결합 전자쌍 → Cl.",
+        "formal_charge_scope": "제안 도식에서 페놀 O는 0 → −1 → 0이며 이탈 Cl의 형식전하는 −1이다.",
+        "experimental_roles": "페놀은 친핵체 전구체, 말단 알킬 클로라이드는 친전자체다. 실험에서 K₂CO₃는 염기, DMF는 극성 비양성자성 반응 용매다.",
+        "limitations": "Sousa 그림 II.11의 염기는 OH⁻로 그려졌고 실험에는 K₂CO₃가 기재됐다. 용액 속 이온 상태와 경쟁 O/N 알킬화의 순서는 확인되지 않았다.",
+        "primary_urls": [
+          "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43",
+          "https://www.mdpi.org/molecules/papers/11040286.pdf#page=11"
+        ]
+      }
+    },
+    "L1": {
+      "bond_formed": "N-C(=O) of the acetyl group",
+      "reacting_atom": "side-chain primary amine N",
+      "ring_NH": "retained in proposed product",
+      "course_explanation": {
+        "evidence_level": "유사 기질의 실험 선례 · 교육용 화살표",
+        "electron_pair_movement": "곁사슬 아민 N 비공유전자쌍 → 아세트산 무수물의 카보닐 C, C=O π 전자쌍 → O. O 전자쌍이 C=O를 회복하고 아실 C–O 결합 전자쌍은 이탈하는 아세트산 이온의 O로 간다. 탈양성자화 시 N–H 결합 전자쌍은 N으로 돌아간다.",
+        "formal_charge_scope": "교육용 중간체에서 아민 N은 +1, 카보닐 O는 −1이다. 생성물의 아미드 N과 카보닐 O는 중성이며 고리 N–H는 유지된다.",
+        "experimental_roles": "예 25에서 아세트산 무수물은 아세틸 공여체, NaOH는 pH 조절제다. 디클로로메탄은 유기상 및 추출 용매, 아세트산 에틸은 재결정 용매다.",
+        "limitations": "예 25의 고리 N은 이미 아릴화돼 있다. 선택 L1의 두 N 사이 선택성, 반응 매질, 중간체와 양성자 전달 경로는 확인되지 않았다.",
+        "primary_urls": [
+          "https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=16"
+        ]
+      }
+    },
+    "L2": {
+      "aryl_feed": "1-bromo-3,4-difluorobenzene",
+      "bond_formed": "Morpholine N-aryl C at the carbon that bore F para to Br in the reactant.",
+      "leaving_atom": "F para to Br",
+      "retained": [
+        "Br",
+        "other F"
+      ],
+      "product_position": {
+        "structure_scope": "L2_intermediate_product",
+        "retained_f_relative_to_morpholinyl": "ortho",
+        "retained_f_relative_to_retained_br": "meta",
+        "sources": [
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/selected_route/steps/1/product"
+          },
+          {
+            "path": "report-facts/linezolid-patent-precedent.md",
+            "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d",
+            "locator": "line 12"
+          }
+        ]
+      },
+      "course_explanation": {
+        "evidence_level": "선택 경로의 구조 비교 · 카복실산 유사체 실험 선례",
+        "electron_pair_movement": "소단계의 전자쌍 이동은 미확인이다.",
+        "formal_charge_scope": "선택 경로에서 모르폴린 N은 전후 모두 중성이며 N–H에서 H 없는 N으로 바뀐다. Br에 para인 F를 모르폴린 N이 대체하고, 남은 F는 Br에 meta, 모르폴린에 ortho다.",
+        "experimental_roles": "예 16의 3,4-디플루오로벤조산 유사체에서 모르폴린은 N 공급원 및 반응 매질이다. 염산은 산성화, 물은 세척, 에탄올은 재결정에 쓰였다.",
+        "limitations": "선택된 브로모아렌의 실험 성립 여부, 위치선택성, 전자쌍 이동 순서와 양성자 수용체는 확인되지 않았다.",
+        "primary_urls": [
+          "https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=14"
+        ]
+      },
+      "bond_displaced": "The C-F bond at that same aryl carbon.",
+      "source": {
+        "path": "targets/linezolid/context/solar-context.json",
+        "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+        "locator": "/selected_route/steps/1/reaction_smiles"
+      }
+    },
+    "L3": {
+      "bond_formed": "oxazolidinone ring-N to aryl-C formerly bearing Br",
+      "oxazolidinone_partner": "(5S) acetamidomethyl oxazolidinone; side-chain N is acetylated, ring N is NH before arylation",
+      "product_class": "N-aryl oxazolidinone",
+      "retained": [
+        "aryl F",
+        "C5 S stereochemistry"
+      ],
+      "course_explanation": {
+        "evidence_level": "동일 기질의 실험 선례 · 형식전하 설명만 가능",
+        "electron_pair_movement": "형식적 탈양성자화에서 염기 비공유전자쌍 → 고리 N–H의 H, N–H 결합 전자쌍 → 고리 N. 아릴 C–Br 결합 활성화와 C–N 결합 형성의 소단계 화살표는 미확인이다.",
+        "formal_charge_scope": "고리 N은 출발물과 생성물에서 중성이다. 탈양성자화 도식의 N⁻와 이탈 Br⁻는 형식전하 표시이며 실제 자유 이온 상태는 확인되지 않았다.",
+        "experimental_roles": "CuI는 구리 전구체, K₂CO₃는 염기, (±)-1,2-사이클로헥산다이아민은 리간드 성분이다. 1,4-다이옥세인은 반응 용매, N₂는 불활성 분위기다.",
+        "limitations": "특허는 생성물과 조건을 보고한다. 활성 구리 종, 산화수 변화 및 촉매 순환은 확인되지 않았다.",
+        "primary_urls": [
+          "https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6"
+        ]
+      }
+    },
+    "gefitinib_ring_core": {
+      "carbonyls_in_current_ring_core": 0,
+      "korean": "퀴나졸린",
+      "name": "quinazoline"
+    },
+    "source": "conditions",
+    "candidate_precedent_comparison": {
+      "schema": "candidate-precedent-comparison-v1",
+      "evidence_kind": "author_derived_comparison",
+      "sources": {
+        "g2_parrot": {
+          "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+          "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+        },
+        "g2_askcos": {
+          "path": "targets/gefitinib/context/raw/askcos/results.json",
+          "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+        },
+        "l3_parrot": {
+          "path": "targets/linezolid/context/raw/condition/conditions.csv",
+          "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+        },
+        "l3_askcos": {
+          "path": "targets/linezolid/context/raw/askcos/results.json",
+          "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+        },
+        "g2_literature": {
+          "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+          "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+        },
+        "l3_literature": {
+          "path": "report-facts/linezolid-patent-precedent.md",
+          "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+        }
+      },
+      "identity_index": {
+        "section": "chemical_reference/condition_components",
+        "json_pointer": "/chemical_reference/condition_components",
+        "lookup": "exact_token_check_required"
+      },
+      "model_fields": {
+        "Parrot": {
+          "roles": "named_model_slots_only",
+          "temperature": "not_output",
+          "time": "not_output",
+          "amount": "not_output",
+          "equivalents": "not_output"
+        },
+        "ASKCOS": {
+          "roles": "unassigned",
+          "temperature": "predicted",
+          "time": "not_output",
+          "amount": "present_units_unknown",
+          "equivalents": "not_verified"
+        }
+      },
+      "temperature_display": {
+        "raw_unit": "K",
+        "comparison_unit": "degC",
+        "kelvin_to_celsius_offset": 273.15,
+        "display_decimals": 2,
+        "rounding": "ROUND_HALF_UP",
+        "rounding_basis": "convert_raw_then_round_each_unit",
+        "display_source": {
+          "section": "required_model_results",
+          "g2_locator": "/required_model_results/rows/1/askcos",
+          "l3_locator": "/required_model_results/rows/4/askcos"
+        },
+        "difference_basis": "display_prediction_c_minus_reported_precedent_c"
+      },
+      "precedents": {
+        "knesl_3": {
+          "reference": {
+            "source_id": "g2_literature",
+            "locator": "line 23, compound 3, p. 296"
+          },
+          "crosswalk_pointer": "/literature_crosswalk/4",
+          "temperature_c": 80,
+          "time_h": 12,
+          "components": {
+            "dmf": {
+              "identity": "DMF",
+              "reported_role": "solvent"
+            },
+            "potassium_carbonate": {
+              "identity": "potassium carbonate"
+            }
+          },
+          "charge_scope": {
+            "phenol": "reported",
+            "potassium_carbonate": "reported",
+            "electrophile_amount": "not_reported_in_cited_record"
+          },
+          "form_scope": "named_reactants_actual_electrophile_form_not_independently_verified"
+        },
+        "cn_example_1": {
+          "reference": {
+            "source_id": "l3_literature",
+            "locator": "line 19, Example 1 [0021-0022]"
+          },
+          "crosswalk_pointer": "/literature_crosswalk/9",
+          "temperature_c": 110,
+          "time_h": 20,
+          "components": {
+            "dioxane": {
+              "identity": "1,4-dioxane",
+              "reported_role": "solvent"
+            },
+            "potassium_carbonate": {
+              "identity": "potassium carbonate"
+            },
+            "copper_iodide": {
+              "identity": "CuI"
+            },
+            "cyclohexanediamine": {
+              "identity": "1,2-cyclohexanediamine",
+              "stereochemical_specification": "racemate_reported"
+            }
+          },
+          "charge_scope": "amounts_not_normalized_in_this_projection",
+          "form_scope": "exact_reported_substrate_pair_and_S_product"
+        }
+      },
+      "comparison_boundaries": {
+        "role_equivalence": "not_established_from_component_identity",
+        "duration_comparison": "not_comparable_candidate_time_not_output",
+        "amount_comparison": "not_comparable_absent_fields_or_unknown_units",
+        "unlisted_scope": "compared_record_only",
+        "unknown_identity": "not_a_demonstrated_difference"
+      },
+      "pairs": [
+        {
+          "step": "G2",
+          "model": "Parrot",
+          "rank": 1,
+          "candidate_ref": {
+            "source_id": "g2_parrot",
+            "locator": "CSV line 17"
+          },
+          "precedent_id": "knesl_3",
+          "components": [
+            {
+              "token": "CN(C)C=O",
+              "occurrence": "solvent1",
+              "identity_index": 5,
+              "relationship": "same_named_identity",
+              "precedent_component": "dmf"
+            },
+            {
+              "token": "O=C([O-])[O-].[K+].[K+]",
+              "occurrence": "reagent1",
+              "identity_index": 8,
+              "relationship": "same_named_identity",
+              "precedent_component": "potassium_carbonate"
+            }
+          ],
+          "temperature_comparison": "not_comparable"
+        },
+        {
+          "step": "G2",
+          "model": "ASKCOS",
+          "rank": 1,
+          "candidate_ref": {
+            "source_id": "g2_askcos",
+            "locator": "/1/candidates/0"
+          },
+          "precedent_id": "knesl_3",
+          "components": [
+            {
+              "token": "CN(C)C=O",
+              "occurrence": "/reagents/CN(C)C=O",
+              "identity_index": 5,
+              "relationship": "same_named_identity",
+              "precedent_component": "dmf"
+            },
+            {
+              "token": "O=C(O[K])O[K]",
+              "occurrence": "/reagents/O=C(O[K])O[K]",
+              "identity_index": 6,
+              "relationship": "same_named_identity",
+              "precedent_component": "potassium_carbonate"
+            },
+            {
+              "token": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+              "occurrence": "/reagents/CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+              "identity_index": 4,
+              "relationship": "no_corresponding_component_in_compared_record"
+            }
+          ],
+          "temperature_comparison": {
+            "status": "numeric_difference",
+            "raw_k": 360.2315801024437,
+            "display_k": "360.23",
+            "display_c": "87.08",
+            "difference_c": "7.08"
+          }
+        },
+        {
+          "step": "L3",
+          "model": "Parrot",
+          "rank": 1,
+          "candidate_ref": {
+            "source_id": "l3_parrot",
+            "locator": "CSV line 32"
+          },
+          "precedent_id": "cn_example_1",
+          "components": [
+            {
+              "token": "C1COCCO1",
+              "occurrence": "solvent1",
+              "identity_index": 16,
+              "relationship": "same_named_identity",
+              "precedent_component": "dioxane"
+            },
+            {
+              "token": "I[Cu]I",
+              "occurrence": "catalyst1",
+              "identity_index": 19,
+              "relationship": "unresolved_identity",
+              "precedent_component": "copper_iodide"
+            },
+            {
+              "token": "N[C@@H]1CCCC[C@H]1N",
+              "occurrence": "reagent1",
+              "identity_index": 20,
+              "relationship": "same_family_different_stereochemical_specification",
+              "precedent_component": "cyclohexanediamine"
+            },
+            {
+              "token": "O=C([O-])[O-].[K+].[K+]",
+              "occurrence": "reagent2",
+              "identity_index": 8,
+              "relationship": "same_named_identity",
+              "precedent_component": "potassium_carbonate"
+            }
+          ],
+          "temperature_comparison": "not_comparable"
+        },
+        {
+          "step": "L3",
+          "model": "ASKCOS",
+          "rank": 1,
+          "candidate_ref": {
+            "source_id": "l3_askcos",
+            "locator": "/2/candidates/0"
+          },
+          "precedent_id": "cn_example_1",
+          "components": [
+            {
+              "token": "C1COCCO1",
+              "occurrence": "/reagents/C1COCCO1",
+              "identity_index": 16,
+              "relationship": "same_named_identity",
+              "precedent_component": "dioxane"
+            },
+            {
+              "token": "O=P(O[K])(O[K])O[K]",
+              "occurrence": "/reagents/O=P(O[K])(O[K])O[K]",
+              "identity_index": 17,
+              "relationship": "different_identity",
+              "precedent_component": "potassium_carbonate"
+            },
+            {
+              "token": "[Cu]I",
+              "occurrence": "/reagents/[Cu]I",
+              "identity_index": 18,
+              "relationship": "same_named_representation",
+              "precedent_component": "copper_iodide"
+            }
+          ],
+          "temperature_comparison": {
+            "status": "numeric_difference",
+            "raw_k": 365.95601533055304,
+            "display_k": "365.96",
+            "display_c": "92.81",
+            "difference_c": "-17.19"
+          },
+          "precedent_components_unlisted_in_candidate": [
+            "cyclohexanediamine"
+          ]
+        }
+      ],
+      "display_table": {
+        "table_contract": "candidate-precedent-five-column-v1",
+        "headers": [
+          "단계·후보",
+          "문헌·위치",
+          "성분 대조",
+          "온도 대조",
+          "비교 한계"
+        ],
+        "rows": [
+          {
+            "pair_pointer": "/pairs/0",
+            "precedent_pointer": "/literature_crosswalk/4",
+            "table_cells": [
+              "G2 · Parrot 1순위 · CSV line 17",
+              "[원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/) Knesl et al. Molecules 2006 11(4), 286–297, compound 3, p 296",
+              "공통 정체성: DMF, 탄산칼륨",
+              "Parrot 미출력 / 문헌 80 °C / 비교 불가",
+              "모델 슬롯만 · 실험 역할 미검증"
+            ]
+          },
+          {
+            "pair_pointer": "/pairs/1",
+            "precedent_pointer": "/literature_crosswalk/4",
+            "table_cells": [
+              "G2 · ASKCOS 1순위 · #/1/candidates/0",
+              "[원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/) Knesl et al. Molecules 2006 11(4), 286–297, compound 3, p 296",
+              "공통 정체성: DMF, 탄산칼륨 / TBAI: 비교 문헌 기록에 대응 성분 없음",
+              "예측 87.08 °C / 문헌 80 °C / 예측−문헌 +7.08 °C",
+              "역할 미배정 · 실험 역할 비교 불가"
+            ]
+          },
+          {
+            "pair_pointer": "/pairs/2",
+            "precedent_pointer": "/literature_crosswalk/9",
+            "table_cells": [
+              "L3 · Parrot 1순위 · CSV line 32",
+              "[원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6) CN102850288A Example 1 [0021–0022]",
+              "공통 정체성: 1,4-다이옥세인, 탄산칼륨 / 다이아민: (1R,2R) 대 (±)-라세미체 / `I[Cu]I`: 정체성 미해결",
+              "Parrot 미출력 / 문헌 110 °C / 비교 불가",
+              "모델 슬롯만 · 실험 역할 미검증 / CuI 동일성 미확인"
+            ]
+          },
+          {
+            "pair_pointer": "/pairs/3",
+            "precedent_pointer": "/literature_crosswalk/9",
+            "table_cells": [
+              "L3 · ASKCOS 1순위 · #/2/candidates/0",
+              "[원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6) CN102850288A Example 1 [0021–0022]",
+              "공통 정체성: 1,4-다이옥세인 / 인산삼칼륨 대 탄산칼륨 / `[Cu]I`: CuI 표현 대응 / 문헌 다이아민: 후보 목록에 없음",
+              "예측 92.81 °C / 문헌 110 °C / 예측−문헌 −17.19 °C",
+              "역할 미배정 · 실험 역할 비교 불가"
+            ]
+          }
+        ],
+        "layout_contract": "candidate-precedent-table-only-v1",
+        "literature_layout_contract": "literature-tables-only-v1"
+      }
+    }
+  },
+  "chemical_reference": {
+    "condition_components": [
+      {
+        "name": "2-propanol",
+        "smiles": "CC(C)O",
+        "sources": [
+          {
+            "locator": "CSV line 2, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "formulation_and_role": "unknown",
+        "name": "hydrogen chloride structure",
+        "smiles": "Cl",
+        "sources": [
+          {
+            "locator": "CSV line 4, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "diethyl ether",
+        "smiles": "CCOCC",
+        "sources": [
+          {
+            "locator": "#/0/candidates/2/reagents/CCOCC",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "ethanol",
+        "smiles": "CCO",
+        "sources": [
+          {
+            "locator": "CSV line 3, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "name": "tetrabutylammonium iodide (TBAI)",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "sources": [
+          {
+            "locator": "#/1/candidates/0/reagents/CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "N,N-dimethylformamide (DMF)",
+        "smiles": "CN(C)C=O",
+        "sources": [
+          {
+            "locator": "CSV line 17, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "potassium carbonate",
+        "smiles": "O=C(O[K])O[K]",
+        "sources": [
+          {
+            "locator": "#/1/candidates/0/reagents/O=C(O[K])O[K]",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "water",
+        "smiles": "O",
+        "sources": [
+          {
+            "locator": "#/1/candidates/1/reagents/O",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "potassium carbonate",
+        "smiles": "O=C([O-])[O-].[K+].[K+]",
+        "sources": [
+          {
+            "locator": "CSV line 17, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "name": "dichloromethane (DCM)",
+        "smiles": "ClCCl",
+        "sources": [
+          {
+            "locator": "CSV line 19, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "pyridine",
+        "smiles": "c1ccncc1",
+        "sources": [
+          {
+            "locator": "CSV line 3, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "triethylamine",
+        "smiles": "CCN(CC)CC",
+        "sources": [
+          {
+            "locator": "CSV line 2, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "locator": "line 29",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "ethyl acetate",
+        "smiles": "CCOC(C)=O",
+        "sources": [
+          {
+            "locator": "#/1/candidates/1/reagents/CCOC(C)=O",
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        ]
+      },
+      {
+        "name": "dimethyl sulfoxide (DMSO)",
+        "smiles": "CS(C)=O",
+        "sources": [
+          {
+            "locator": "CSV line 18, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "acetonitrile",
+        "smiles": "CC#N",
+        "sources": [
+          {
+            "locator": "CSV line 19, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "N,N-diisopropylethylamine (DIPEA)",
+        "smiles": "CCN(C(C)C)C(C)C",
+        "sources": [
+          {
+            "locator": "CSV line 19, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "locator": "line 19",
+            "path": "targets/gefitinib/research/002/condition-property-review.md",
+            "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+          }
+        ]
+      },
+      {
+        "name": "1,4-dioxane",
+        "smiles": "C1COCCO1",
+        "sources": [
+          {
+            "locator": "CSV line 32, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "tripotassium phosphate",
+        "smiles": "O=P(O[K])(O[K])O[K]",
+        "sources": [
+          {
+            "locator": "#/2/candidates/0/reagents/O=P(O[K])(O[K])O[K]",
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        ]
+      },
+      {
+        "name": "copper(I) iodide representation",
+        "smiles": "[Cu]I",
+        "sources": [
+          {
+            "locator": "CSV line 33, column catalyst1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde",
+            "locator": "#/2/candidates/0/reagents/[Cu]I"
+          }
+        ]
+      },
+      {
+        "identity_interpretation": "unresolved; retain exact token",
+        "name": null,
+        "smiles": "I[Cu]I",
+        "sources": [
+          {
+            "locator": "CSV line 32, column catalyst1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "(1R,2R)-cyclohexane-1,2-diamine",
+        "smiles": "N[C@@H]1CCCC[C@H]1N",
+        "sources": [
+          {
+            "locator": "CSV line 32, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ],
+        "structure_validation": {
+          "cip": [
+            "R",
+            "R"
+          ],
+          "inchi_key": "SSJXIUAHEKJCMH-PHDIDXHHSA-N",
+          "rdkit_version": "2026.03.6"
+        }
+      },
+      {
+        "name": "N,N'-dimethylethane-1,2-diamine",
+        "smiles": "CNCCNC",
+        "sources": [
+          {
+            "locator": "CSV line 34, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      }
+    ],
+    "model_repositories": [
+      {
+        "model": "AiZynthFinder",
+        "sources": [
+          {
+            "locator": "line 7",
+            "path": "targets/gefitinib/references/models.md",
+            "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+          }
+        ],
+        "url": "https://github.com/MolecularAI/aizynthfinder"
+      },
+      {
+        "model": "Parrot",
+        "sources": [
+          {
+            "locator": "line 10",
+            "path": "targets/gefitinib/references/models.md",
+            "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+          }
+        ],
+        "url": "https://github.com/wangxr0526/Parrot",
+        "checkpoint_identity": {
+          "weight_file": "pytorch_model.bin",
+          "weight_file_sha256": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+          "source": {
+            "path": "targets/gefitinib/context/raw/condition/manifest.json",
+            "sha256": "12f9ee66d292b3903b38003287a5e8afe0204485353b7e3df852f0c0a1c4e57a",
+            "locator": "/checkpoint_files/pytorch_model.bin"
+          }
+        }
+      },
+      {
+        "model": "ASKCOS v2 context recommender",
+        "sources": [
+          {
+            "locator": "line 9",
+            "path": "targets/gefitinib/references/models.md",
+            "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+          }
+        ],
+        "url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+        "checkpoint_identity": {
+          "checkpoint_id": "fp-small-20191118",
+          "source": {
+            "path": "targets/gefitinib/context/raw/askcos/protocol.json",
+            "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc",
+            "locator": "/checkpoint"
+          }
+        }
+      },
+      {
+        "model": "Yield-BERT (rxn_yields checkpoint)",
+        "sources": [
+          {
+            "locator": "line 11",
+            "path": "targets/gefitinib/references/models.md",
+            "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+          }
+        ],
+        "url": "https://github.com/rxn4chemistry/rxn_yields",
+        "checkpoint_identity": {
+          "checkpoint_directory": "uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2",
+          "checkpoint_repository_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+          "weight_file": "pytorch_model.bin",
+          "weight_file_sha256": "09b0e7d29dfc6745c4b44dd818f8947dbe2ce83dd82dbf14f1bf65b2bab13f1f",
+          "source": {
+            "path": "targets/gefitinib/context/raw/yield/protocol.json",
+            "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5",
+            "locator": "/model, /revision, /checkpoint_files/pytorch_model.bin/sha256"
+          }
+        }
+      },
+      {
+        "model": "DRFP",
+        "sources": [
+          {
+            "locator": "line 12",
+            "path": "targets/gefitinib/references/models.md",
+            "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+          }
+        ],
+        "url": "https://github.com/reymond-group/drfp"
+      }
+    ],
+    "reaction_figures": [
+      {
+        "image": "targets/gefitinib/figures/step-01.png",
+        "product_after_arrow_smiles": [
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+        ],
+        "reactants_left_to_right_smiles": [
+          "Nc1ccc(F)c(Cl)c1",
+          "COc1cc2ncnc(Cl)c2cc1O"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/0/reaction_smiles",
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+          },
+          {
+            "locator": "/steps/0",
+            "path": "targets/gefitinib/figures/manifest.json",
+            "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/gefitinib/figures/step-01.png",
+            "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+          }
+        ],
+        "step": "G1",
+        "step_id": "gefitinib:route-0.root.r0.m1.r0"
+      },
+      {
+        "image": "targets/gefitinib/figures/step-02.png",
+        "product_after_arrow_smiles": [
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "ClCCCN1CCOCC1",
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/1/reaction_smiles",
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+          },
+          {
+            "locator": "/steps/1",
+            "path": "targets/gefitinib/figures/manifest.json",
+            "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/gefitinib/figures/step-02.png",
+            "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+          }
+        ],
+        "step": "G2",
+        "step_id": "gefitinib:route-0.root.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-01.png",
+        "product_after_arrow_smiles": [
+          "CC(=O)NC[C@H]1CNC(=O)O1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "CC(=O)OC(C)=O",
+          "NC[C@H]1CNC(=O)O1"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/0/reaction_smiles",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          {
+            "locator": "/steps/0",
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-01.png",
+            "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf"
+          }
+        ],
+        "step": "L1",
+        "step_id": "linezolid:route-0.root.r0.m0.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-02.png",
+        "product_after_arrow_smiles": [
+          "Fc1cc(Br)ccc1N1CCOCC1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "C1COCCN1",
+          "Fc1ccc(Br)cc1F"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/1/reaction_smiles",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          {
+            "locator": "/steps/1",
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-02.png",
+            "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3"
+          }
+        ],
+        "step": "L2",
+        "step_id": "linezolid:route-0.root.r0.m1.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-03.png",
+        "product_after_arrow_smiles": [
+          "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "CC(=O)NC[C@H]1CNC(=O)O1",
+          "Fc1cc(Br)ccc1N1CCOCC1"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/2/reaction_smiles",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          {
+            "locator": "/steps/2",
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-03.png",
+            "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc"
+          }
+        ],
+        "step": "L3",
+        "step_id": "linezolid:route-0.root.r0"
+      }
+    ],
+    "route_search": [
+      {
+        "algorithm": "mcts",
+        "exclude_target_from_stock": true,
+        "exported_stock_solved_routes": 7,
+        "external_route_timeout_s": 180,
+        "iteration_limit": 100,
+        "max_transforms": 6,
+        "observed_iterations": 100,
+        "policies": {
+          "expansion": "uspto",
+          "filter": "uspto",
+          "stock": "zinc"
+        },
+        "return_first": false,
+        "search_time_limit_s": 60,
+        "seed": 42,
+        "sources": [
+          {
+            "locator": "/route_run",
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+          },
+          {
+            "locator": "/selected_route",
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+          }
+        ],
+        "stock_size": 17422831,
+        "target": "gefitinib",
+        "target_in_stock_after_prepare": false,
+        "timing": {
+          "route_wall_includes_condition_or_yield": false,
+          "route_wall_s": 93.64,
+          "search_within_route_s": 28.43384885787964
+        },
+        "selected_route_result": {
+          "max_depth": 2,
+          "reaction_count": 2,
+          "route_index": 0,
+          "stock_solved": true
+        },
+        "search_direction": "retrosynthetic",
+        "route_display_direction": "forward_dependency_order",
+        "search_direction_source": {
+          "version_tag": "v4.4.1",
+          "repository_commit": "9859f5bc6c04c342b828aff20001504c238d7ac1",
+          "tagged_readme_url": "https://github.com/MolecularAI/aizynthfinder/blob/v4.4.1/README.md",
+          "target_root_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/aizynthfinder.py#L261-L269",
+          "precursor_expansion_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/search/mcts/node.py#L460-L478"
+        }
+      },
+      {
+        "algorithm": "mcts",
+        "exclude_target_from_stock": true,
+        "exported_stock_solved_routes": 14,
+        "external_route_timeout_s": 180,
+        "iteration_limit": 100,
+        "max_transforms": 6,
+        "observed_iterations": 100,
+        "policies": {
+          "expansion": "uspto",
+          "filter": "uspto",
+          "stock": "zinc"
+        },
+        "return_first": false,
+        "search_time_limit_s": 60,
+        "seed": 42,
+        "sources": [
+          {
+            "locator": "/route_run",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          {
+            "locator": "/selected_route",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          }
+        ],
+        "stock_size": 17422831,
+        "target": "linezolid",
+        "target_in_stock_after_prepare": false,
+        "timing": {
+          "route_wall_includes_condition_or_yield": false,
+          "route_wall_s": 88.532,
+          "search_within_route_s": 24.11164402961731
+        },
+        "selected_route_result": {
+          "max_depth": 2,
+          "reaction_count": 3,
+          "route_index": 0,
+          "stock_solved": true
+        },
+        "search_direction": "retrosynthetic",
+        "route_display_direction": "forward_dependency_order",
+        "search_direction_source": {
+          "version_tag": "v4.4.1",
+          "repository_commit": "9859f5bc6c04c342b828aff20001504c238d7ac1",
+          "tagged_readme_url": "https://github.com/MolecularAI/aizynthfinder/blob/v4.4.1/README.md",
+          "target_root_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/aizynthfinder.py#L261-L269",
+          "precursor_expansion_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/search/mcts/node.py#L460-L478"
+        }
+      }
+    ],
+    "schema": "writer-chemical-facts-v1",
+    "target_aryl_identity": {
+      "aryl_f_relative_to_n3_attachment": "meta",
+      "aryl_morpholinyl_relative_to_n3_attachment": "para",
+      "br_present": false,
+      "c5_stereochemistry": "S",
+      "c5_substituent": "acetamidomethyl",
+      "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "n3_attached_aryl": "3-fluoro-4-(morpholin-4-yl)phenyl",
+      "sources": [
+        {
+          "locator": "/target/validated",
+          "path": "targets/linezolid/context/solar-context.json",
+          "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+        },
+        {
+          "locator": "entire SDF; molecular graph and CIP assignment",
+          "path": "targets/linezolid/figures/target.sdf",
+          "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+        }
+      ],
+      "target": "linezolid"
+    }
+  },
+  "drfp_split": {
+    "holdout_product_groups": 136,
+    "holdout_rows": 220,
+    "mae_percentage_points": 24.7259,
+    "mean_baseline_mae_percentage_points": 26.5276,
+    "observed_canonical_product_overlap": 0,
+    "observed_exact_reaction_overlap": 0,
+    "r_squared": 0.0191,
+    "source": "drfp",
+    "train_rows": 524,
+    "unverified": "related scaffolds or starting materials may cross; no claim of target-drug accuracy",
+    "method": {
+      "feature_representation": "DRFP",
+      "estimator": "random_forest",
+      "split": {
+        "method": "GroupShuffleSplit",
+        "n_splits": 1,
+        "test_size": 0.3,
+        "random_state": 42
+      },
+      "group_key": "RDKit canonical product SMILES with atom-map labels removed and isomericSmiles=False, grouping stereoisomers/isotopic variants of the same connectivity together.",
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/linked/029/protocol.json",
+          "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+          "locator": "/upstream_repository, /encoding, /random_forest, /split, /group_key"
+        },
+        {
+          "path": "targets/gefitinib/research/linked/032/metrics.json",
+          "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14",
+          "locator": "/random_forest, /training_mean_baseline, /evaluation_rows"
+        }
+      ]
+    },
+    "model_identity": "DRFP reaction fingerprints with RandomForestRegressor",
+    "dataset_identity": "Public DRFP data/az/az_no_rdkit.csv at commit f3b713446a3c869d56d1f40ae4884e5ade796c83",
+    "evaluation_unit": "One fixed train/holdout fit grouped by canonical product connectivity, distinct from the one-row Yield-BERT USPTO control.",
+    "fit_policy": "One fixed fit on training rows only, no tuning, no holdout refit and no target predictions. Train from raw CSV, without loading prior model or result artifacts.",
+    "observed_overlap_scope": {
+      "compared_partitions": [
+        "training",
+        "holdout"
+      ],
+      "canonical_product_group_overlap": 0,
+      "exact_reaction_overlap": 0,
+      "source": {
+        "path": "targets/gefitinib/research/linked/037/split-summary.json",
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11",
+        "locator": "/product_group_overlap, /exact_reaction_overlap"
+      }
+    },
+    "dataset_source_revision": {
+      "repository": "https://github.com/reymond-group/drfp",
+      "path_in_repository": "data/az/az_no_rdkit.csv",
+      "repository_commit": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+      "scope": "upstream dataset snapshot; random forest fitted locally on the training split",
+      "source": {
+        "path": "targets/gefitinib/research/linked/029/protocol.json",
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+        "locator": "/upstream_repository, /upstream_commit"
+      },
+      "dataset_path_source": {
+        "path": "targets/gefitinib/research/controls/drfp-control.md",
+        "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f",
+        "locator": "line 3"
+      }
+    },
+    "fit_policy_source": {
+      "path": "targets/gefitinib/research/linked/029/protocol.json",
+      "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a",
+      "locator": "/fit_policy"
+    }
+  },
+  "identities": [
+    {
+      "connectivity": "The free primary amine is on a one-carbon side chain, not directly on the ring carbon.",
+      "korean": "(5S) 아미노메틸 옥사졸리디논",
+      "name": "(5S) aminomethyl oxazolidinone",
+      "smiles": "NC[C@H]1CNC(=O)O1",
+      "source": "conditions",
+      "step": "L1 feed"
+    },
+    {
+      "korean": "아세트산 무수물",
+      "name": "acetic anhydride",
+      "smiles": "CC(=O)OC(C)=O",
+      "source": "conditions",
+      "step": "L1"
+    },
+    {
+      "name": "1-bromo-3,4-difluorobenzene",
+      "nitrogen_atoms": 0,
+      "smiles": "Fc1ccc(Br)cc1F",
+      "source": "conditions",
+      "step": "L2"
+    },
+    {
+      "name": "morpholine",
+      "smiles": "C1COCCN1",
+      "source": "conditions",
+      "step": "L2"
+    },
+    {
+      "display": "Prefer exact CNCCNC token; keep distinct from cyclic diamine tokens.",
+      "name": "N,N′-dimethylethane-1,2-diamine",
+      "smiles": "CNCCNC",
+      "source": "conditions",
+      "step": "L3 Parrot rank3"
+    },
+    {
+      "name": "4-(4-bromo-2-fluorophenyl)morpholine",
+      "retained_F_position": "meta to retained Br and ortho to the newly bonded morpholine nitrogen",
+      "site": "L2 replaces F para to Br; the second F and Br remain in the depicted product; experimental selectivity unverified",
+      "smiles": "Fc1cc(Br)ccc1N1CCOCC1",
+      "source": "cn",
+      "step": "L2 product / L3 aryl partner"
+    },
+    {
+      "korean": "3-클로로-4-플루오로아닐린",
+      "name": "3-chloro-4-fluoroaniline",
+      "smiles": "Nc1ccc(F)c(Cl)c1",
+      "source": "conditions",
+      "step": "G1 aniline feed"
+    },
+    {
+      "korean": "4-클로로-7-메톡시퀴나졸린-6-올",
+      "name": "4-chloro-7-methoxyquinazolin-6-ol",
+      "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+      "source": "conditions",
+      "step": "G1 quinazoline feed",
+      "substituents": "C4-Cl, C6-OH, C7-OMe"
+    },
+    {
+      "korean": "4-(3-클로로프로필)모르폴린 유리염기",
+      "name": "4-(3-chloropropyl)morpholine free base",
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "conditions",
+      "step": "G2 electrophile"
+    }
+  ],
+  "literature_crosswalk": [
+    {
+      "locator": "Sousa §IV.3.4",
+      "match": "same substrates; formation of phenol21",
+      "source": "conditions",
+      "step": "G1",
+      "url": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=88",
+      "yield_note": "Isolated white solid, intermediate 21, following filtration and an isopropanol wash.",
+      "yield_percent": 93,
+      "conditions": "2-propanol under reflux for 16 h",
+      "outcome_cell": "페놀 중간체 21 분리 수율 93% · 457.5 mg (1.43 mmol)",
+      "outcome_cell_contract": "literal-outcomes-v1",
+      "isolated_yield_percent": 93,
+      "isolated_mass_mg": 457.5,
+      "isolated_amount_mmol": 1.43
+    },
+    {
+      "isolated_material": "Formula I solid; salt form unresolved in prepared analysis",
+      "isolated_yield_percent": 70,
+      "locator": "WO2008125867A2 Example1",
+      "match": "analogous C4 coupling; side chain already present; salt caveat",
+      "precursor_identity": "Formula VII: 4-chloroquinazoline bearing the O-propylmorpholine side chain before C4 coupling",
+      "source": "routes",
+      "step": "G1",
+      "url": "https://patents.google.com/patent/WO2008125867A2/en",
+      "conditions": "methanol reflux 6 h; HCl workup; toluene/methanol treatment; salt form unresolved",
+      "outcome_cell": "Formula I 고체 분리 수율 70% · 분리물의 염 형태 미확정",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "conditions": "DMF, K2CO3, 80°C, 24h; 1.5equiv22,2equivbase",
+      "locator": "Sousa TableII.4 entry1",
+      "match": "same drawn phenol21 and free-base22; actual charged material form not independently verified",
+      "observation": "TLC major product assigned N,O-dialkylate; no isolated yield or numerical product ratio reported",
+      "source": "selectivity",
+      "step": "G2",
+      "url": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46",
+      "outcome_cell": "TLC 주생성물 할당 N,O-다이알킬화물(14′) · 분리 수율·정량 생성물 비율 미보고",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "comparison": "Solvent, electrophile loading and protocol details differ from entry1; individual causal contributions unresolved",
+      "conditions": "tert-butanol reflux24h;1.1equiv22;K2CO3 2equiv",
+      "isolated_yield_percent": 70,
+      "locator": "Sousa TableII.4 entry5",
+      "match": "same substrate pair",
+      "observation": "70% isolated gefitinib; traces of N,O-dialkylated product 14-prime",
+      "source": "selectivity",
+      "step": "G2",
+      "url": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46",
+      "outcome_cell": "게피티닙 분리 수율 70% · N,O-다이알킬화물(14′) 흔적",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "conditions": "K2CO3,80°C,12h,Ar",
+      "electrophile_amount": "not reported; do not transfer Sousa equivalent amounts",
+      "hplc_purity": ">99%",
+      "isolated_yield_percent": 76,
+      "locator": "Knesl et al. Molecules2006 11(4),286–297,compound3,p296",
+      "match": "same bond formation and substrate pair",
+      "purification": "toluene crystallization, verified in primary paper",
+      "reaction_solvent": "DMF",
+      "source": "selectivity",
+      "step": "G2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/",
+      "outcome_cell": "게피티닙 29.5 g · 분리 수율 76% · HPLC 순도 >99% · 톨루엔 결정화 정제",
+      "outcome_cell_contract": "literal-outcomes-v1",
+      "isolated_mass_g": 29.5
+    },
+    {
+      "isolated_yield_percent": 87,
+      "locator": "WO2015188318A1 Example5",
+      "match": "same substrate transformation",
+      "purity_percent": 96.7,
+      "source": "selectivity",
+      "step": "G2",
+      "url": "https://patents.google.com/patent/WO2015188318A1/en",
+      "conditions": "DMF, K2CO3 2 equivalents, 85 C, 6 h, N2; salt precipitation and basification",
+      "outcome_cell": "게피티닙 분리 수율 87% · 순도 96.7%",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "gefitinib_composition_percent": 65,
+      "locator": "WO2013180403A1 ComparativeExample2-1",
+      "match": "same G2 transformation; measured recovered-powder HPLC composition",
+      "measurement": "HPLC composition of recovered powder, NOT isolated yield",
+      "n_o_dialkylate_composition_percent": 30,
+      "source": "selectivity",
+      "step": "G2",
+      "url": "https://patents.google.com/patent/WO2013180403A1/en",
+      "conditions": "DMF/K2CO3, approximately 80 C, approximately 5 h",
+      "outcome_cell": "회수 분말 HPLC 조성(게피티닙 65%, N,O-다이알킬화물 30%)",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "combined_yield_percent": 84,
+      "current_L1_ring_NH_present": true,
+      "ee": ">98%",
+      "locator": "EP2899185B1 Example25",
+      "match": "analogous sequence on already N-arylated route; combined hydrolysis/acetylation, not isolated single-step L1 comparison",
+      "sequence": [
+        "already ring-N-arylated precursor (17)",
+        "hydrolysis gives side-chain amine (11)",
+        "acetylation gives linezolid (9)"
+      ],
+      "shared_transformation": "side-chain primary amine acetylation",
+      "source": "routes",
+      "step": "L1",
+      "substrate_difference": "literature ring N is already arylated; current L1 ring N is NH",
+      "url": "https://patents.google.com/patent/EP2899185B1/en",
+      "yield_scope": "combined hydrolysis and acetylation sequence",
+      "conditions": "Aqueous HCl/DCM hydrolysis at room temperature; neutralize to about pH7; add Ac2O at room temperature for 1h; ethyl acetate recrystallization. Combined sequence, not current L1 alone.",
+      "outcome_cell": "가수분해·아세틸화 2단계 리네졸리드 분리 수율 84% · 생성물 ee >98%(키랄 크로마토그래피)",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "locator": "EP2899185B1 Example16",
+      "match": "difluorobenzoic acid analogue, not same aryl bromide substrate",
+      "source": "routes",
+      "step": "L2",
+      "url": "https://patents.google.com/patent/EP2899185B1/en",
+      "yield_percent": 77,
+      "measurement_scope": "isolated yield of difluorobenzoic-acid analogue; separate from 29h starting-material disappearance",
+      "conditions": "Reflux in morpholine; starting-material disappearance in a 29h sample; acidification and ethanol recrystallization. Difluorobenzoic acid analogue, not current L2 substrate.",
+      "outcome_cell": "디플루오로벤조산 유사체 반응의 생성물 분리 수율 77% · 29시간 시료의 출발물질 소실은 별도 관찰",
+      "outcome_cell_contract": "literal-outcomes-v1"
+    },
+    {
+      "conditions": "CuI,K2CO3,(±)-1,2-cyclohexanediamine,1,4-dioxane,N2,110°C,20h",
+      "isolated_yield_percent": 88,
+      "locator": "CN102850288A Example1 [0021–0022]",
+      "match": "exact two substrates and S product",
+      "product_ee": "not provided",
+      "purification": "column chromatography",
+      "source": "cn",
+      "step": "L3",
+      "url": "https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6",
+      "outcome_cell": "리네졸리드 1.31 g · 분리 수율 88% · 컬럼 크로마토그래피 정제 · 생성물 ee 미제공",
+      "outcome_cell_contract": "literal-outcomes-v1",
+      "isolated_mass_g": 1.31
+    }
+  ],
+  "mopac_analysis": {
+    "final_gradient_norm": 0.94135,
+    "limits": "not a DMF equilibrium, N-H pKa, kinetic barrier or yield prediction",
+    "method": "single-conformer PM6 O-H pKa; aqueous COSMO epsilon78.4",
+    "pka": 8.167,
+    "site": "O22-H33",
+    "source": "mopac",
+    "step": "G2 phenolic intermediate",
+    "target": "gefitinib"
+  },
+  "optional_mopac_partial_charges": {
+    "formal_charge_e": 0,
+    "geometry_converged": true,
+    "gradient_cutoff": 1.0,
+    "gradient_norm": 0.94135,
+    "interpretation_limit": "These fractional partial charges are distinct from formal charges and from the pKa routine's reparameterized charges. They do not establish DMF acidity, N/O selectivity, or a kinetic barrier.",
+    "locator": "lines 3-14",
+    "method": "MOPAC 23.2.5, one-conformer PM6, aqueous COSMO epsilon 78.4",
+    "partial_charge_table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+    "partial_charges": [
+      {
+        "atom_one_based": 22,
+        "charge_e": -0.448498,
+        "element": "O",
+        "raw_line": 395
+      },
+      {
+        "atom_one_based": 33,
+        "charge_e": 0.340732,
+        "element": "H",
+        "raw_line": 406
+      }
+    ],
+    "phenolic_oh_pka": 8.167,
+    "raw_locators": {
+      "charge_table": 371,
+      "formal_charge": 22,
+      "gradient_convergence": 218,
+      "pka": 249
+    },
+    "raw_source": "mopac_raw",
+    "source": "mopac",
+    "step": "G2",
+    "structure_inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+    "structure_role": "neutral phenolic intermediate",
+    "target": "gefitinib",
+    "output_relationship": "The ordinary PM6 charges O22 -0.448498 e and H33 +0.340732 e and the pKa value 8.167 are reported in the same saved phenol-pka.out output. A separate MOPAC execution for these two ordinary partial charges is not established by these records. This does not describe the internal calculation sequence or the separate charged-site diagnostic."
+  },
+  "physical_api_sources": {
+    "acetic_anhydride_bp_source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4",
+    "acetic_anhydride_vp_source": "https://www.osha.gov/sites/default/files/methods/osha-102.pdf",
+    "linezolid_mp": {
+      "primary": "US5688792A Example5 step7",
+      "url": "https://patents.google.com/patent/US5688792A/en",
+      "value_c": [
+        181.5,
+        182.5
+      ]
+    },
+    "source": "properties"
+  },
+  "physical_control": {
+    "instruction": "Show paired estimated and measured numbers with units in one concise row; do not infer software defect.",
+    "normal_bp_c": {
+      "epi_estimate": 52.618,
+      "literature_approx": 139,
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4"
+    },
+    "source": "properties",
+    "substance": "acetic anhydride",
+    "vp_mmhg_at25c": {
+      "epi_estimate": 264.176,
+      "literature_approx": 5,
+      "url": "https://www.osha.gov/sites/default/files/methods/osha-102.pdf"
+    }
+  },
+  "route_timing_seconds": {
+    "gefitinib": {
+      "search": 28.43,
+      "total": 93.64
+    },
+    "linezolid": {
+      "search": 24.11,
+      "total": 88.532
+    }
+  },
+  "schema": "curated-research-facts-v1",
+  "scope": "Human-readable source index curated from prepared primary-source research; not a generated report, prior report excerpt or model validation.",
+  "source_bibliography": {
+    "Sousa": {
+      "degree": "masters thesis",
+      "source": "selectivity"
+    }
+  },
+  "sources": {
+    "approach_geometry": {
+      "path": "targets/gefitinib/research/010/README.md",
+      "sha256": "75c0130f84cfa332734acbbb0428af06e5f18e81c1f890c1cfd40d0e7c33751c"
+    },
+    "cn": {
+      "path": "report-facts/linezolid-patent-precedent.md",
+      "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+    },
+    "conditions": {
+      "path": "targets/gefitinib/research/002/condition-property-review.md",
+      "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+    },
+    "current_gefitinib_yield": {
+      "path": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+      "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+    },
+    "current_linezolid_yield": {
+      "path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+      "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+    },
+    "drfp": {
+      "path": "targets/gefitinib/research/011/README.md",
+      "sha256": "ecbe42fc60b01b7aa9cc1660ecf1fee6a3b96f117e3f552b87f197babef429ed"
+    },
+    "ds_record": {
+      "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+      "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+    },
+    "epi_protocol": {
+      "path": "targets/gefitinib/research/linked/010/protocol.json",
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44"
+    },
+    "epi_raw": {
+      "path": "targets/gefitinib/research/linked/009/raw-output.json",
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+    },
+    "gefitinib_context": {
+      "path": "targets/gefitinib/context/solar-context.json",
+      "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+    },
+    "linezolid_context": {
+      "path": "targets/linezolid/context/solar-context.json",
+      "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+    },
+    "mopac": {
+      "path": "targets/gefitinib/research/008/review.md",
+      "sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23"
+    },
+    "mopac_raw": {
+      "path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+      "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e"
+    },
+    "order_probe": {
+      "path": "targets/gefitinib/research/006/summary.json",
+      "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4"
+    },
+    "properties": {
+      "path": "targets/gefitinib/research/003/property-comparison.md",
+      "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979"
+    },
+    "routes": {
+      "path": "targets/gefitinib/research/001/target-literature-review.md",
+      "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7"
+    },
+    "selectivity": {
+      "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+      "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+    },
+    "uspto_control": {
+      "path": "targets/gefitinib/research/012/README.md",
+      "sha256": "1e3a47996c73ca51e5eff3d7261220170a93361a026c6d01f350d496b587231c"
+    }
+  },
+  "target_physical_properties": {
+    "gefitinib": {
+      "epi_estimates": {
+        "locator": "/results/4",
+        "melting_point_c": 238.6974639892578,
+        "normal_boiling_point_c": 555.8720703125,
+        "source": "epi_raw",
+        "vapor_pressure_mmhg_at_25_c": 5.05224028937576e-12
+      },
+      "estimated_structure_form": "neutral free base",
+      "inchikey": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "literature": {
+        "melting_point": {
+          "additional_dsc_conditions": "sealed aluminum pan, 10 °C/min, nitrogen",
+          "additional_dsc_locator": "paragraphs [0060]-[0061] and Figure 2a",
+          "additional_dsc_peak_c": 194.2,
+          "mp_dsc_source_relationship": {
+            "shared_reported_solid_form": "anhydrous crystalline Form I",
+            "physical_specimen_identity": "not_verified",
+            "batch_identity": "not_verified",
+            "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061] and Figure 2a",
+            "source": {
+              "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+              "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50",
+              "bytes": 4324,
+              "locator": "/target_physical_properties/gefitinib/literature/melting_point"
+            }
+          },
+          "locator": "line 22",
+          "method": "Buchi melting-point apparatus",
+          "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+          "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+          "range_c": [
+            193,
+            195
+          ],
+          "solid_form": "anhydrous crystalline Form I",
+          "source": "properties"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "interpretation_limits": {
+      "api_bp_and_vp": "Screening estimates with unverified measured counterparts.",
+      "desktop_parity": "Windows EPA EPI Suite v4.11 equivalence is unverified.",
+      "mp_bp_vp_scope": "Pure-substance properties alone do not establish solution precipitation, actual boiling before decomposition, or reaction performance.",
+      "solid_form": "The SMILES-only estimate does not specify a crystal form.",
+      "prediction_measurement_gap_cause": {
+        "status": "unresolved",
+        "crystal_form_causal_attribution": "not_established",
+        "scope": "both target melting-point estimate versus measurement comparisons"
+      }
+    },
+    "linezolid": {
+      "epi_estimates": {
+        "locator": "/results/11",
+        "melting_point_c": 221.7044677734375,
+        "normal_boiling_point_c": 519.493896484375,
+        "source": "epi_raw",
+        "vapor_pressure_mmhg_at_25_c": 6.921313969292317e-11
+      },
+      "estimated_structure_form": "neutral (S) API",
+      "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "literature": {
+        "melting_point": {
+          "locator": "line 23",
+          "method": "unspecified",
+          "primary_locator": "US5688792A, Example 5, step 7",
+          "primary_url": "https://patents.google.com/patent/US5688792A/en",
+          "range_c": [
+            181.5,
+            182.5
+          ],
+          "sample_description": "off-white solid",
+          "solid_form": "unspecified",
+          "source": "properties"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "method": {
+      "input": "SMILES only",
+      "module": "mpbpvp",
+      "normal_boiling_point": true,
+      "source": "epi_protocol",
+      "tool": "EPI Suite CLI",
+      "value_type": "ESTIMATED",
+      "vapor_pressure_temperature_c": 25,
+      "version": "1.1.0",
+      "version_locator": "line 3",
+      "version_source": "properties",
+      "equivalence": {
+        "reference_implementation": "EPA EPI Suite for Windows",
+        "reference_version": "4.11",
+        "status": "unverified",
+        "source": {
+          "path": "targets/gefitinib/research/003/property-comparison.md",
+          "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979",
+          "locator": "line 40"
+        }
+      }
+    }
+  },
+  "target_substituent_positions": {
+    "gefitinib": {
+      "quinazoline_C4": "anilino group",
+      "quinazoline_C6": "O-(3-morpholinopropyl)",
+      "quinazoline_C7": "methoxy",
+      "source": "gefitinib_context"
+    },
+    "linezolid": {
+      "C5_stereochemistry": "S",
+      "oxazolidinone_C5": "acetamidomethyl side chain",
+      "oxazolidinone_N3": "aryl group",
+      "source": "linezolid_context"
+    }
+  },
+  "uspto_public_control": {
+    "experiment_type": "one public held-out dataset control of checkpoint inference, separate from harness comparison",
+    "model_output_percent": 47.74,
+    "scope": "one public held-out control for local inference/conversion; not drug-step accuracy",
+    "signed_difference_percentage_points": -17.06,
+    "source": "uspto_control",
+    "test_label_percent": 64.8,
+    "model_identity": "Yield-BERT (rxn4chemistry/rxn_yields), USPTO milligram random-test checkpoint",
+    "dataset_identity": "Official yields_below_200622.tsv, random_split=test, grants_19 (zero-based data row 0)",
+    "evaluation_unit": "One saved checkpoint inference; label and prediction are yield percent, signed difference is percentage points. Not the DRFP/random-forest grouped holdout."
+  },
+  "yield_input_distinction": {
+    "current_generic_percent": {
+      "G1": 60.0879176007,
+      "G2": 40.2162876159,
+      "L1": 68.1186371254,
+      "L2": 62.912844123,
+      "L3": 51.3293224972
+    },
+    "current_matches_probe": {
+      "G1": "reversed",
+      "G2": "reversed",
+      "L1": "original",
+      "L2": "original",
+      "L3": "original"
+    },
+    "current_sources": [
+      "current_gefitinib_yield",
+      "current_linezolid_yield"
+    ],
+    "interpretation": "Current G1/G2 match the separate probe reversed-order scenario, not its original-order scenario. These are exploratory values; validated_yield_percent remains null.",
+    "probe_original_percent": {
+      "G1": 62.21,
+      "G2": 49.71,
+      "L1": 68.12,
+      "L2": 62.91,
+      "L3": 51.33
+    },
+    "probe_reversed_percent": {
+      "G1": 60.09,
+      "G2": 40.22,
+      "L1": 59.83,
+      "L2": 58.83,
+      "L3": 47.52
+    },
+    "probe_source": "order_probe",
+    "execution_scope": {
+      "targets": {
+        "gefitinib": {
+          "selected_reaction_count": 2,
+          "yield_execution_status": "completed",
+          "raw_prediction_row_statuses": [
+            "exploratory"
+          ],
+          "validated_yield_percent": null,
+          "applicability": "unknown",
+          "source_references": [
+            {
+              "source_id": "gefitinib_context",
+              "locator": "/selected_route/reaction_count, /yield_run"
+            },
+            {
+              "source_id": "current_gefitinib_yield",
+              "locator": "/0/status, /1/status"
+            }
+          ]
+        },
+        "linezolid": {
+          "selected_reaction_count": 3,
+          "yield_execution_status": "completed",
+          "raw_prediction_row_statuses": [
+            "exploratory"
+          ],
+          "validated_yield_percent": null,
+          "applicability": "unknown",
+          "source_references": [
+            {
+              "source_id": "linezolid_context",
+              "locator": "/selected_route/reaction_count, /yield_run"
+            },
+            {
+              "source_id": "current_linezolid_yield",
+              "locator": "/0/status, /1/status, /2/status"
+            }
+          ]
+        }
+      },
+      "combined_reaction_count": 5,
+      "interpretation": "Execution completed and exploratory diagnostic rows are distinct from unsupported evidence and a missing validated yield. The combined count is not the count for each target."
+    }
+  },
+  "yield_status_layers": {
+    "conditions_or_scale_in_input": false,
+    "raw_process": "completed",
+    "step_applicability": "unknown",
+    "submitted_input": "reactants>>products; exact component order retained",
+    "validated_yield_percent": null,
+    "yield_evidence": "unsupported"
+  },
+  "structure_class_facts": {
+    "schema": "writer-structure-class-facts-v1",
+    "source_bundle": "Original combined-job source locator namespace for portable assembly",
+    "rdkit_validation_version": "2026.03.6",
+    "structure_classes": [
+      {
+        "step": "G2",
+        "smiles": "ClCCCN1CCOCC1",
+        "name": "4-(3-chloropropyl)morpholine (free base)",
+        "electrophile_class": "saturated primary alkyl chloride",
+        "carbon_carbon_double_bond_count": 0,
+        "reacting_carbon": {
+          "element": "C",
+          "hydrogen_count": 2,
+          "carbon_neighbor_count": 1,
+          "chlorine_bond": "single",
+          "heavy_atom_neighbor_count": 2,
+          "chlorine_neighbor_count": 1
+        },
+        "sources": [
+          {
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc",
+            "locator": "/selected_route/steps/1/reactants/0",
+            "prior_evidence": {
+              "source_identifier": "report-facts/gefitinib.json",
+              "sha256": "60b899eb40fcdd50bee52d9b6053ff70827d8066feeb19ba9c621cbaf942bd7c",
+              "locator": "/steps/1/reaction_smiles"
+            }
+          },
+          {
+            "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+            "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6",
+            "locator": "line 8, compound 22"
+          }
+        ]
+      },
+      {
+        "target": "linezolid",
+        "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+        "side_chain_fragment": "-CH2-NH-C(=O)-CH3",
+        "side_chain_amide_class": "secondary amide",
+        "sources": [
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/target/validated/canonical_isomeric_smiles",
+            "prior_evidence": {
+              "source_identifier": "report-facts/linezolid.json",
+              "sha256": "dadad542564684413a63438675634b034adeb4f46396109afb2937a824c47289",
+              "locator": "/steps/2/reaction_smiles; product"
+            }
+          },
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/selected_route/steps/2/product"
+          }
+        ],
+        "side_chain_acetamide_n_hydrogen_count": 1,
+        "ring_carbamate_n_hydrogen_count": 0
+      },
+      {
+        "step": "L2",
+        "product_smiles": "Fc1cc(Br)ccc1N1CCOCC1",
+        "product_name": "4-(4-bromo-2-fluorophenyl)morpholine",
+        "product_aryl_F_count": 1,
+        "product_aryl_Br_count": 1,
+        "product_positions": {
+          "F_relative_to_morpholinyl": "ortho",
+          "F_relative_to_Br": "meta",
+          "Br_relative_to_morpholinyl": "para"
+        },
+        "replaced_feed_substituent": "F para to Br",
+        "sources": [
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/selected_route/steps/1/reaction_smiles",
+            "prior_evidence": {
+              "source_identifier": "report-facts/linezolid.json",
+              "sha256": "dadad542564684413a63438675634b034adeb4f46396109afb2937a824c47289",
+              "locator": "/steps/1/reaction_smiles"
+            }
+          },
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/selected_route/steps/1/product"
+          }
+        ]
+      }
+    ],
+    "mopac_charge_attribution": {
+      "step": "G2",
+      "molecule": "phenolic intermediate",
+      "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "charge_table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+      "charge_kind": "ordinary PM6 net atomic partial charges",
+      "charges": [
+        {
+          "site": "O22",
+          "value_e": -0.448498,
+          "sources": [
+            {
+              "path": "targets/gefitinib/research/linked/019/summary.json",
+              "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f",
+              "locator": "/partial_charges/atoms/21"
+            },
+            {
+              "path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+              "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+              "locator": "line 395"
+            }
+          ]
+        },
+        {
+          "site": "H33",
+          "value_e": 0.340732,
+          "sources": [
+            {
+              "path": "targets/gefitinib/research/linked/019/summary.json",
+              "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f",
+              "locator": "/partial_charges/atoms/32"
+            },
+            {
+              "path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+              "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+              "locator": "line 406"
+            }
+          ]
+        }
+      ],
+      "pka_routine_charge_kind": "recomputed using its own parameters",
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/008/review.md",
+          "sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23",
+          "locator": "lines 11-14; net charges and pKa charge distinction"
+        }
+      ]
+    },
+    "geometry_provenance": {
+      "ds_rendered_smiles": "ClCCCN1CCOCC1",
+      "ds_shared_conformer_id": 4,
+      "ds_export_styles": [
+        "CPK",
+        "Stick"
+      ],
+      "ds_coordinate_edits": false,
+      "mopac_optimized_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "mopac_geometry_method": "PM6",
+      "same_molecule": false,
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+          "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+          "locator": "/source_sha256, /geometry_operation, /images"
+        },
+        {
+          "path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+          "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+          "locator": "/method, /selected_conformer, /records"
+        },
+        {
+          "path": "targets/gefitinib/research/linked/021/electrophile-3d.sdf",
+          "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e",
+          "locator": "whole SDF; selected conformer 4"
+        },
+        {
+          "path": "targets/gefitinib/research/linked/020/optimized.sdf",
+          "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+          "locator": "whole SDF; MOPAC phenol intermediate"
+        }
+      ],
+      "rdkit_geometry_preparation": "ETKDGv3/MMFF94",
+      "ds_application": "BIOVIA Discovery Studio2025 Visualizer",
+      "ds_application_source": {
+        "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6",
+        "locator": "/application"
+      }
+    },
+    "sousa_entry_comparison": {
+      "study_locator": "Sousa Table II.4, printed p. 28, entries 1 and 5",
+      "primary_url": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46",
+      "shared": {
+        "reaction_time_h": 24,
+        "base": "K2CO3",
+        "base_equiv": 2,
+        "reactant_pair": "phenol 21 and electrophile 22"
+      },
+      "entry_1": {
+        "solvent": "DMF",
+        "thermal_condition": "80 °C",
+        "phenol_charge_mmol": 0.063,
+        "electrophile_equiv": 1.5,
+        "workup": "c.c.p. (preparative layer chromatography)"
+      },
+      "entry_5": {
+        "solvent": "tert-butanol",
+        "thermal_condition": "reflux",
+        "phenol_charge_mmol": 0.34,
+        "electrophile_equiv": 1.1,
+        "workup": "B"
+      },
+      "differing_factors": [
+        "solvent",
+        "reported thermal condition",
+        "phenol charge scale",
+        "electrophile loading",
+        "workup"
+      ],
+      "single_variable_causal_effect_established": false,
+      "sources": [
+        {
+          "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+          "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6",
+          "locator": "lines 13 and 21; reported conditions"
+        }
+      ],
+      "original_literature_proof": {
+        "kind": "excluded thesis page image from original review",
+        "sha256": "914eb34f9bd63abbd921a9e1bb99bed790ea727158aab58f672670dd554ec6f7",
+        "locator": "Table II.4 entries 1 and 5 and footnote a",
+        "public_evidence": "Primary URL and verified author summary above"
+      }
+    },
+    "derivation_scope": "Author-derived structural classifications and evidence distinctions from the saved cases. Core anchors identify verified structures; PM6 charges, conformer data and literature comparisons are separate evidence.",
+    "project_selection": {
+      "kind": "project_author_derived",
+      "targets": [
+        "gefitinib",
+        "linezolid"
+      ],
+      "purpose": "A small paired-drug case study comparing route, condition and yield model applicability and limitations.",
+      "evidence_pointer_base": "aggregate research-facts.json",
+      "criteria": [
+        {
+          "criterion": "Accessible primary experimental evidence for both targets",
+          "evidence": [
+            {
+              "fact_pointer": "/literature_crosswalk/4",
+              "step": "G2",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/",
+              "locator": "Knesl et al. Molecules2006 11(4),286–297,compound3,p296"
+            },
+            {
+              "fact_pointer": "/literature_crosswalk/9",
+              "step": "L3",
+              "url": "https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6",
+              "locator": "CN102850288A Example1 [0021–0022]"
+            }
+          ]
+        },
+        {
+          "criterion": "Different verified bond changes provide contrasting cases for model comparison",
+          "evidence": [
+            {
+              "fact_pointer": "/chemical_interpretation/G2/bond_formed",
+              "step": "G2",
+              "value": "quinazoline C6 phenolic O–terminal alkyl C"
+            },
+            {
+              "fact_pointer": "/chemical_interpretation/L3/bond_formed",
+              "step": "L3",
+              "value": "oxazolidinone ring-N to aryl-C formerly bearing Br"
+            }
+          ]
+        }
+      ],
+      "limits": [
+        "This is the project design rationale, not a conclusion reported by the cited authors.",
+        "Source coverage differs by step; analogous or combined-step evidence remains separately labeled.",
+        "The selection does not establish model accuracy, unusualness, or experimental feasibility."
+      ]
+    }
+  },
+  "harness_comparison": {
+    "kind": "one historical matched-input authoring comparison",
+    "source": {
+      "path": "targets/gefitinib/research/controls/harness-comparison.json",
+      "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1",
+      "locator": "whole compact numeric and method record"
+    },
+    "controls": {
+      "model": "solar-pro4",
+      "effort": "high",
+      "matched_declared_inputs": 293
+    },
+    "scope": "Historical matched-input comparison of separate OpenCode and Pi executions, with one session and transcript per harness. The historical pair is distinct from this job. Both drafts required corrections. Unverified wire, tool-schema and token-accounting parity preclude a causal or cost comparison.",
+    "results": {
+      "openCode": {
+        "wall_seconds": 142.848,
+        "pdf_pages": 14,
+        "images": 9,
+        "completed_tool_calls": 30,
+        "scientific_verdict": "corrections_required"
+      },
+      "pi": {
+        "wall_seconds": 130.386,
+        "pdf_pages": 15,
+        "images": 9,
+        "completed_tool_calls": 41,
+        "scientific_verdict": "corrections_required"
+      }
+    },
+    "coverage": {
+      "target_topology_records": {
+        "total": 2,
+        "openCode": 2,
+        "pi": 2
+      },
+      "depicted_bond_changes": {
+        "total": 5,
+        "openCode": 5,
+        "pi": 5
+      },
+      "required_rank1_condition_content": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 9
+      },
+      "required_rank1_condition_content_with_current_local_locator": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 4
+      },
+      "current_exploratory_yield_values": {
+        "total": 5,
+        "openCode": 5,
+        "pi": 5
+      },
+      "original_reversed_order_probe_pairs": {
+        "total": 5,
+        "openCode": 2,
+        "pi": 5
+      },
+      "literature_step_source_assignments": {
+        "total": 10,
+        "openCode": 10,
+        "pi": 10
+      },
+      "api_epi_estimates_with_units": {
+        "total": 6,
+        "openCode": 0,
+        "pi": 6
+      },
+      "auxiliary_method_attribution": {
+        "total": 2,
+        "openCode": 1,
+        "pi": 2
+      },
+      "declared_image_paths": {
+        "total": 9,
+        "openCode": 9,
+        "pi": 9
+      }
+    },
+    "method": {
+      "latency": "Wall time in seconds from the user request to the final assistant response in each transcript.",
+      "usage": "Recorded per-harness token categories are historical. The accounting conventions and wire requests were not established as equivalent.",
+      "characteristics": "Tool-call and turn/message counters describe each harness and use its own recorded trace fields.",
+      "science": "The recorded rubric counts coverage of required facts and citations. Both drafts required scientific corrections. Counts are not a scientific acceptance verdict."
+    },
+    "caveats": {
+      "historicalWireParityVerified": false,
+      "tokenAccountingVerifiedComparable": false,
+      "toolSchemaMatched": false,
+      "causalHarnessEffectEstablished": false
+    },
+    "table_rows": [
+      [
+        "일치 확인된 입력 수",
+        293,
+        293
+      ],
+      [
+        "모델",
+        "solar-pro4",
+        "solar-pro4"
+      ],
+      [
+        "추론 설정",
+        "high",
+        "high"
+      ],
+      [
+        "요청부터 최종 응답까지 시간 (초)",
+        142.848,
+        130.386
+      ],
+      [
+        "PDF 쪽 수",
+        14,
+        15
+      ],
+      [
+        "그림 수",
+        9,
+        9
+      ],
+      [
+        "완료된 도구 호출 수",
+        30,
+        41
+      ],
+      [
+        "과학 검토 결과",
+        "corrections_required",
+        "corrections_required"
+      ]
+    ]
+  },
+  "supplementary_assessment": {
+    "schema": "supplementary-assessment-facts-v1",
+    "scope": "maintainer-derived categorical evidence for the selected gefitinib and linezolid routes",
+    "criteria": {
+      "selectivity": {
+        "label": "선택성",
+        "rationale_question": "검토 중인 변환에서 목표 결합 형성과 경쟁 생성물 관찰을 어떻게 구분할 수 있는가?",
+        "observations": [
+          {
+            "report_step": "G2",
+            "source_record": "Sousa Table II.4 entry 1",
+            "evidence_kind": "reported_qualitative_assignment",
+            "method": "TLC",
+            "assigned_major_product": "N,O-dialkylate (14′)",
+            "isolated_yield_reported": false,
+            "quantitative_product_ratio_reported": false,
+            "applicability": "specific_literature_experiment",
+            "references": [
+              {
+                "source_id": "g2_literature",
+                "locator": "line 14"
+              },
+              {
+                "source_id": "g2_literature",
+                "locator": "line 15"
+              }
+            ]
+          }
+        ],
+        "evidence_selection": "one_representative_experiment_not_total_literature_evidence",
+        "check_scope": {
+          "report_step": "G2",
+          "target_product": {
+            "source_label": "14",
+            "identity": "gefitinib",
+            "product_class": "C6_O_alkylated",
+            "exocyclic_anilino_nh_retained": true
+          },
+          "competing_product": {
+            "source_label": "14′",
+            "product_class": "N_O_dialkylated",
+            "n_alkylation_site": "exocyclic_anilino_nitrogen"
+          },
+          "product_identity_reference": {
+            "source_id": "g2_literature",
+            "locator": "line 9"
+          },
+          "measurement_gap": {
+            "source_record": "Sousa Table II.4 entry 1",
+            "reported_observation": "qualitative_TLC_major_product_assignment",
+            "assigned_major_product": "14′",
+            "measurement": "quantitative_product_ratio",
+            "numerator_product": "14′",
+            "denominator_product": "14",
+            "status": "not_reported_for_representative_experiment",
+            "references": [
+              {
+                "source_id": "g2_literature",
+                "locator": "line 14"
+              },
+              {
+                "source_id": "g2_literature",
+                "locator": "line 15"
+              }
+            ]
+          },
+          "separate_measurements": [
+            {
+              "source_record": "Knesl, Röseling and Jordis, compound 3",
+              "reported_measurements": [
+                "isolated_target_yield",
+                "isolated_target_HPLC_purity_after_crystallization"
+              ],
+              "substitutes_for_representative_experiment_product_ratio": false,
+              "reference": {
+                "source_id": "g2_literature",
+                "locator": "line 23"
+              },
+              "competitor_ratio_measurement_performed": "not_established_by_cited_evidence"
+            },
+            {
+              "source_record": "WO2015188318A1 Example 5",
+              "reported_measurements": [
+                "isolated_target_yield",
+                "isolated_target_purity"
+              ],
+              "competitor_specific_result_reported": false,
+              "substitutes_for_representative_experiment_product_ratio": false,
+              "reference": {
+                "source_id": "g2_literature",
+                "locator": "line 24"
+              }
+            },
+            {
+              "source_record": "WO2013180403A1 Comparative Example 2-1",
+              "reported_measurements": [
+                "recovered_powder_HPLC_composition"
+              ],
+              "substitutes_for_representative_experiment_product_ratio": false,
+              "reference": {
+                "source_id": "g2_literature",
+                "locator": "line 26"
+              }
+            }
+          ]
+        },
+        "proposed_check": {
+          "origin": "maintainer_derived",
+          "status": "future_proposal",
+          "source_record": "Sousa Table II.4 entry 1",
+          "measurement": "quantitative_product_ratio",
+          "numerator_product": "14′",
+          "denominator_product": "14",
+          "denominator_product_identity": "gefitinib",
+          "sample_basis": "reaction_mixture_before_workup",
+          "evidence_references": [
+            {
+              "source_id": "g2_literature",
+              "locator": "line 9"
+            },
+            {
+              "source_id": "g2_literature",
+              "locator": "line 14"
+            },
+            {
+              "source_id": "g2_literature",
+              "locator": "line 15"
+            }
+          ]
+        }
+      },
+      "route_efficiency": {
+        "label": "경로 효율성",
+        "rationale_question": "반응 수와 최장 의존 깊이, 분기 구조는 준비해야 할 작업을 어떻게 구분하는가?",
+        "routes": [
+          {
+            "target": "gefitinib",
+            "reaction_count": 2,
+            "max_depth": 2,
+            "topology": "serial",
+            "references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/reaction_count"
+              },
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/max_depth"
+              }
+            ],
+            "steps": [
+              {
+                "report_step": "G1",
+                "step_id": "route-0.root.r0.m1.r0",
+                "depends_on": [],
+                "reference": {
+                  "source_id": "gefitinib_context",
+                  "locator": "/selected_route/steps/0"
+                }
+              },
+              {
+                "report_step": "G2",
+                "step_id": "route-0.root.r0",
+                "depends_on": [
+                  "G1"
+                ],
+                "reference": {
+                  "source_id": "gefitinib_context",
+                  "locator": "/selected_route/steps/1"
+                }
+              }
+            ]
+          },
+          {
+            "target": "linezolid",
+            "reaction_count": 3,
+            "max_depth": 2,
+            "topology": "parallel_convergent",
+            "references": [
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/reaction_count"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/max_depth"
+              }
+            ],
+            "steps": [
+              {
+                "report_step": "L1",
+                "step_id": "route-0.root.r0.m0.r0",
+                "depends_on": [],
+                "reference": {
+                  "source_id": "linezolid_context",
+                  "locator": "/selected_route/steps/0"
+                }
+              },
+              {
+                "report_step": "L2",
+                "step_id": "route-0.root.r0.m1.r0",
+                "depends_on": [],
+                "reference": {
+                  "source_id": "linezolid_context",
+                  "locator": "/selected_route/steps/1"
+                }
+              },
+              {
+                "report_step": "L3",
+                "step_id": "route-0.root.r0",
+                "depends_on": [
+                  "L1",
+                  "L2"
+                ],
+                "reference": {
+                  "source_id": "linezolid_context",
+                  "locator": "/selected_route/steps/2"
+                }
+              }
+            ]
+          }
+        ],
+        "protection_or_deprotection": {
+          "documentation_status": "not_documented_in_reviewed_selected_route_records",
+          "burden_assessed": false,
+          "references": [
+            {
+              "source_id": "gefitinib_context",
+              "locator": "/selected_route/steps"
+            },
+            {
+              "source_id": "linezolid_context",
+              "locator": "/selected_route/steps"
+            }
+          ]
+        }
+      },
+      "purification_burden": {
+        "label": "정제 부담",
+        "rationale_question": "문헌에 기록된 분리·회수 작업은 공정 부담을 어떤 범위에서 비교하게 해 주는가?",
+        "comparison_scope": "qualitative",
+        "operations": [
+          {
+            "report_step": "G2",
+            "source_record": "Knesl, Röseling and Jordis, compound 3",
+            "operation": "crystallization",
+            "references": [
+              {
+                "source_id": "g2_literature",
+                "locator": "line 23"
+              },
+              {
+                "source_id": "recovery_detail",
+                "locator": "/experiments/G2"
+              }
+            ],
+            "isolated_material": "gefitinib",
+            "isolated_mass_g": 29.5,
+            "reported_reaction_solvent": {
+              "material": "DMF",
+              "volume_ml": 500,
+              "status": "reported"
+            },
+            "reported_workup_liquids": [
+              {
+                "operation": "receive reaction mixture",
+                "material": "crushed ice/water",
+                "volume_ml": null,
+                "status": "unreported"
+              },
+              {
+                "operation": "extract reaction mixture",
+                "material": "ethyl acetate",
+                "portions": 4,
+                "ml_per_portion": 150,
+                "operation_total_ml": 600,
+                "status": "portions reported, operation total calculated"
+              },
+              {
+                "operation": "wash combined organic layers",
+                "material": "brine",
+                "portions": 2,
+                "ml_per_portion": 100,
+                "operation_total_ml": 200,
+                "status": "portions reported, operation total calculated"
+              }
+            ],
+            "final_purification": {
+              "method": "crystallization",
+              "solvent": "toluene",
+              "solvent_volume_ml": null,
+              "volume_status": "unreported"
+            },
+            "standardized_total_purification_solvent_ml": null,
+            "standardized_total_reason": "Crystallization solvent volume is unreported. A broader workup-plus-purification volume is also incomplete because the crushed ice/water quantity is unreported."
+          },
+          {
+            "report_step": "L3",
+            "source_record": "CN102850288A Example 1 [0021–0022]",
+            "operation": "column chromatography",
+            "references": [
+              {
+                "source_id": "l3_literature",
+                "locator": "line 19"
+              },
+              {
+                "source_id": "recovery_detail",
+                "locator": "/experiments/L3"
+              }
+            ],
+            "isolated_material": "linezolid",
+            "isolated_mass_g": 1.31,
+            "reported_solvent_use": {
+              "material": "1,4-dioxane",
+              "volume_ml": 10,
+              "role": "Solvent for the ligand solution added to the reaction",
+              "status": "reported"
+            },
+            "reported_workup_liquids": [
+              {
+                "operation": "wash after diatomaceous-earth filtration",
+                "material": "dichloromethane",
+                "portions": 2,
+                "ml_per_portion": 50,
+                "operation_total_ml": 100,
+                "status": "portions reported, operation total calculated"
+              }
+            ],
+            "final_purification": {
+              "method": "silica-gel column chromatography",
+              "eluent_components_in_ratio_order": [
+                "ethyl acetate",
+                "petroleum ether"
+              ],
+              "petroleum_ether_boiling_range_c": [
+                60,
+                90
+              ],
+              "reported_eluent_ratio": "2:1",
+              "eluent_volume_ml": null,
+              "volume_status": "unreported"
+            },
+            "standardized_total_purification_solvent_ml": null,
+            "standardized_total_reason": "Column eluent volume is unreported. Its ratio gives composition, and the 50 mL vessel label gives flask capacity."
+          }
+        ],
+        "interpretation_limits": {
+          "isolated_masses": "Reported for separate literature batches, not current model runs.",
+          "cross_batch_mass_ranking": "Different batch scales prevent ranking purification efficiency by recovered mass alone.",
+          "solvent_scope": "Distinguish recorded individual solvent quantities from a comparable complete purification-solvent inventory."
+        },
+        "check_scope": {
+          "status": "future_comparison_proposal",
+          "check": "Obtain a complete purification-solvent inventory on a consistent product-mass basis, retaining already reported recovery masses and individual solvent quantities.",
+          "does_not_assert_reported_mass_absent": true
+        }
+      },
+      "model_applicability": {
+        "label": "모델 적용 범위",
+        "rationale_question": "각 모델의 출력은 어떤 판단에 참고할 수 있으며 그 적용 범위는 어디까지인가?",
+        "actual_outputs": {
+          "AiZynthFinder": {
+            "output_kind": "selected_reaction_route",
+            "stock_solved": true,
+            "experimental_feasibility": "unverified",
+            "references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route"
+              }
+            ]
+          },
+          "Parrot": {
+            "output_kind": "ranked_condition_candidates",
+            "reported_fields": [
+              "rank",
+              "beam_score",
+              "solvent1",
+              "solvent2",
+              "catalyst1",
+              "reagent1",
+              "reagent2"
+            ],
+            "rank_one_references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/0/condition_candidates/0"
+              },
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/1/condition_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/0/condition_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/1/condition_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/2/condition_candidates/0"
+              }
+            ]
+          },
+          "ASKCOS": {
+            "output_kind": "ranked_component_and_temperature_candidates",
+            "reported_fields": [
+              "rank",
+              "reagents",
+              "reagents_score",
+              "temperature_c",
+              "temperature_k"
+            ],
+            "component_roles": "unassigned",
+            "rank_one_references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/0/askcos_candidates/0"
+              },
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/1/askcos_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/0/askcos_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/1/askcos_candidates/0"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/2/askcos_candidates/0"
+              }
+            ]
+          },
+          "Yield_BERT": {
+            "output_kind": "exploratory_model_percent",
+            "output_references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/0/yield_diagnostic"
+              },
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/selected_route/steps/1/yield_diagnostic"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/0/yield_diagnostic"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/1/yield_diagnostic"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/selected_route/steps/2/yield_diagnostic"
+              }
+            ],
+            "status": {
+              "submitted_input_format": "reactants>>products",
+              "component_order": "exactly_as_submitted",
+              "conditions_or_scale_in_input": false,
+              "raw_process": "completed",
+              "yield_evidence": "unsupported",
+              "step_applicability": "unknown",
+              "validated_yield_percent": null
+            },
+            "input_references": [
+              {
+                "source_id": "gefitinib_yield_input",
+                "locator": ""
+              },
+              {
+                "source_id": "linezolid_yield_input",
+                "locator": ""
+              }
+            ],
+            "completion_applicability_and_validation_references": [
+              {
+                "source_id": "gefitinib_context",
+                "locator": "/yield_run"
+              },
+              {
+                "source_id": "linezolid_context",
+                "locator": "/yield_run"
+              }
+            ],
+            "evidence_status_references": [
+              {
+                "source_id": "gefitinib_evidence",
+                "locator": "/runs/3/status"
+              },
+              {
+                "source_id": "linezolid_evidence",
+                "locator": "/runs/3/status"
+              }
+            ]
+          }
+        },
+        "check_scope": {
+          "model": "Yield_BERT",
+          "scope": "current_declared_exploratory_runs",
+          "submitted_input_format": "reactants>>products",
+          "component_order": "exactly_as_submitted",
+          "conditions_or_scale_in_input": false,
+          "comparison": {
+            "kind": "current_exploratory_prediction_vs_experimental_yield",
+            "reaction_scope": "same_reaction_and_product",
+            "experimental_conditions_scope": "recorded_experimental_conditions",
+            "measurement_scope": "same_yield_endpoint",
+            "status": "not_established_by_current_declared_evidence"
+          },
+          "input_references": [
+            {
+              "source_id": "gefitinib_yield_input",
+              "locator": ""
+            },
+            {
+              "source_id": "linezolid_yield_input",
+              "locator": ""
+            }
+          ],
+          "validation_references": [
+            {
+              "source_id": "gefitinib_context",
+              "locator": "/yield_run"
+            },
+            {
+              "source_id": "linezolid_context",
+              "locator": "/yield_run"
+            },
+            {
+              "source_id": "gefitinib_evidence",
+              "locator": "/runs/3/status"
+            },
+            {
+              "source_id": "linezolid_evidence",
+              "locator": "/runs/3/status"
+            }
+          ]
+        }
+      }
+    },
+    "sources": {
+      "g2_literature": {
+        "path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+        "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+      },
+      "l3_literature": {
+        "path": "targets/gefitinib/research/literature/linezolid-patent-precedent.md",
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+      },
+      "gefitinib_context": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+      },
+      "linezolid_context": {
+        "path": "targets/linezolid/context/solar-context.json",
+        "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+      },
+      "gefitinib_evidence": {
+        "path": "targets/gefitinib/context/evidence.json",
+        "sha256": "f79e7696247dcc9f311b87dddf33a3ab1497cad9f7fe67eb8d01db72230a253d"
+      },
+      "linezolid_evidence": {
+        "path": "targets/linezolid/context/evidence.json",
+        "sha256": "97b42abd1361880063b38ec5090ffc6f092632515b27fadb2d2802600fbbbeff"
+      },
+      "gefitinib_yield_input": {
+        "path": "targets/gefitinib/context/raw/yield/input.json",
+        "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+      },
+      "linezolid_yield_input": {
+        "path": "targets/linezolid/context/raw/yield/input.json",
+        "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+      },
+      "recovery_detail": {
+        "path": "report-facts/purification-recoveries.json",
+        "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19"
+      }
+    }
+  },
+  "epi_reaction_comparison": {
+    "schema": "epi-reaction-comparison-facts-v1",
+    "scope": {
+      "provenance_class": "maintainer_derived_comparison",
+      "case_count": 1,
+      "join_basis": "same_molecular_identity",
+      "comparison_type": "reported_reaction_temperature_vs_pure_product_melting_point",
+      "experimental_validation": false
+    },
+    "sources": {
+      "g2_literature": {
+        "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+        "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+      },
+      "gefitinib_context": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+      },
+      "property_facts": {
+        "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+        "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+      },
+      "epi_raw": {
+        "path": "targets/gefitinib/research/linked/009/raw-output.json",
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+      }
+    },
+    "comparison": {
+      "case_id": "gefitinib-G2-knesl-compound-3-melting-point",
+      "report_step": "G2",
+      "product": {
+        "name": "gefitinib",
+        "role": "product_of_comparison_reaction",
+        "canonical_isomeric_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "inchi_key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+        "route_step_id": "route-0.root.r0",
+        "references": [
+          {
+            "source_id": "gefitinib_context",
+            "locator": "/selected_route/steps/1/product"
+          },
+          {
+            "source_id": "gefitinib_context",
+            "locator": "/selected_route/steps/1/step_id"
+          },
+          {
+            "source_id": "gefitinib_context",
+            "locator": "/target/validated"
+          },
+          {
+            "source_id": "g2_literature",
+            "locator": "line 23"
+          }
+        ]
+      },
+      "reaction": {
+        "source_record": "Knesl, Röseling and Jordis, Molecules 2006, compound 3",
+        "primary_url": "https://www.mdpi.org/molecules/papers/11040286.pdf#page=11",
+        "primary_locator": "p. 296, compound 3",
+        "temperature_c": 80,
+        "temperature_kind": "reported_literature_reaction_temperature",
+        "solvent": "DMF",
+        "relationship_to_selected_step": "same_substrate_pair_and_bond_formation",
+        "reference": {
+          "source_id": "g2_literature",
+          "locator": "line 23"
+        }
+      },
+      "pure_product_properties": {
+        "measured_melting_point": {
+          "range_c": [
+            193,
+            195
+          ],
+          "sample_form": "anhydrous crystalline Form I",
+          "method": "Büchi melting-point apparatus",
+          "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+          "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+          "reference": {
+            "source_id": "property_facts",
+            "locator": "/target_physical_properties/gefitinib/literature/melting_point"
+          }
+        },
+        "epi_estimated_melting_point": {
+          "temperature_c": 238.6974639892578,
+          "value_type": "ESTIMATED",
+          "tool": "EPI Suite CLI",
+          "version": "1.1.0",
+          "module": "mpbpvp",
+          "input_basis": "neutral free-base SMILES; crystal form unspecified",
+          "references": [
+            {
+              "source_id": "epi_raw",
+              "locator": "/results/4/parameters/smiles"
+            },
+            {
+              "source_id": "epi_raw",
+              "locator": "/results/4/meltingPoint/selectedValue"
+            },
+            {
+              "source_id": "property_facts",
+              "locator": "/target_physical_properties/method"
+            }
+          ]
+        }
+      },
+      "comparison_result": {
+        "reaction_temperature_vs_measured_mp": "below_full_measured_range",
+        "measured_mp_minus_reaction_temperature_range_c": [
+          113,
+          115
+        ],
+        "reaction_temperature_vs_epi_mp": "below_estimate",
+        "gap_derivation": "measured_range_endpoints_c_minus_reported_reaction_temperature_c"
+      },
+      "scope_limits": {
+        "reaction_medium": "DMF reaction mixture",
+        "property_basis": "pure gefitinib",
+        "same_experiment": false,
+        "form_I_in_reaction_established": false,
+        "product_concentration_at_reaction_temperature": "not_established_by_pinned_reaction_record",
+        "reaction_pressure": "not_established_by_pinned_reaction_record",
+        "isolated_product_crystal_form": "not_established_by_pinned_reaction_record",
+        "solution_phase_solubility_or_precipitation": "undetermined",
+        "mixture_volatility_or_loss": "undetermined",
+        "permitted_use": "pre_experiment_phase_behavior_check",
+        "reference": {
+          "source_id": "property_facts",
+          "locator": "/target_physical_properties/interpretation_limits"
+        }
+      }
+    }
+  },
+  "interpretation_scope": {
+    "schema": "interpretation-scope-table-v1",
+    "advisory": true,
+    "headers": [
+      "분석",
+      "확인한 범위",
+      "남은 검증"
+    ],
+    "rows": [
+      {
+        "id": "geometry_distance",
+        "table_cells": [
+          "기하 거리",
+          "반응 탄소 C2에서 Cl1 반대 방향으로 3 Å 떨어진 가상점과, 그 점에서 가장 가까운 다른 중원자 사이의 거리를 독립 코드로 계산했다.",
+          "이 거리만으로는 용액 내 접근성이나 반응 장벽을 판단할 수 없다."
+        ],
+        "sources": [
+          {
+            "path": "targets/gefitinib/research/geometry/approach.md",
+            "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f",
+            "locator": "line 7"
+          },
+          {
+            "path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+            "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+            "locator": "/reactive_carbon_one_based"
+          },
+          {
+            "path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+            "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+            "locator": "/leaving_chlorine_one_based"
+          }
+        ]
+      },
+      {
+        "id": "historical_harness_scope",
+        "table_cells": [
+          "과거 하네스 비교",
+          "OpenCode와 Pi의 과거 비교는 같은 스킬, 선언 입력 293개, 모델과 추론 설정을 사용했다.",
+          "실제 API 요청, 도구 스키마, 토큰 집계의 동등성은 미확인이다."
+        ],
+        "sources": [
+          {
+            "path": "targets/gefitinib/research/controls/harness-comparison.json",
+            "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1",
+            "locator": "/controls"
+          },
+          {
+            "path": "targets/gefitinib/research/controls/harness-comparison.json",
+            "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1",
+            "locator": "/caveats"
+          }
+        ]
+      },
+      {
+        "id": "route_stock_scope",
+        "table_cells": [
+          "경로 탐색 재고",
+          "두 표적의 선택 경로 모두 탐색에 사용한 ZINC 재고에 도달했다.",
+          "구매 가능성과 실험적 합성 가능성은 재고 도달 결과만으로 확인할 수 없다."
+        ],
+        "sources": [
+          {
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc",
+            "locator": "/selected_route"
+          },
+          {
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc",
+            "locator": "/route_run/configuration/stock/zinc"
+          },
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/selected_route"
+          },
+          {
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8",
+            "locator": "/route_run/configuration/stock/zinc"
+          }
+        ]
+      },
+      {
+        "id": "yield_validation_scope",
+        "table_cells": [
+          "탐색 수율 검증",
+          "현재 Yield-BERT 탐색값은 조건·규모 없이 제출한 반응으로 얻었다.",
+          "실험 조건을 검증 메타데이터로 기록하고, 같은 반응·생성물·수율 측정 종점의 실측값과 비교한다."
+        ],
+        "sources": [
+          {
+            "path": "targets/gefitinib/context/raw/yield/protocol.json",
+            "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5",
+            "locator": "/scenario"
+          },
+          {
+            "path": "targets/linezolid/context/raw/yield/protocol.json",
+            "sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692",
+            "locator": "/scenario"
+          }
+        ],
+        "comparison_fact_locator": "/supplementary_assessment/criteria/model_applicability/check_scope/comparison"
+      }
+    ]
+  }
+}

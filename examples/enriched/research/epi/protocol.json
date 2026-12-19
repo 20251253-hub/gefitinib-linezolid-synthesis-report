@@ -1,0 +1,9 @@
+{
+  "jar_sha256": "8e6237f32761bab2a3413b374655400d98c4ab83e6e701a2318a85dcc9b05642",
+  "interface": "--compact --request-json - via stdin",
+  "timeout_seconds": 120,
+  "requested_module": "physicalProperties",
+  "vapor_pressure_temperature_C": 25,
+  "input_mode": "SMILES only; no measured data requested",
+  "count": 12
+}

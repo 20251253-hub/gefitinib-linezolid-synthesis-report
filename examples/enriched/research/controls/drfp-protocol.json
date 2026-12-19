@@ -1,0 +1,17 @@
+{
+  "protocol_id": "az-eln-product-holdout-v1",
+  "seed": 42,
+  "external_timeout_seconds": 180,
+  "expected_input_sha256": "885a4b9e880ca5f88880d2ba43d4b81d468af8040ff2f20136dbc4539414b551",
+  "upstream_commit": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+  "upstream_repository": "https://github.com/reymond-group/drfp",
+  "eligibility": "Retain finite measured yields in [0, 100] and complete, RDKit-parseable reaction fields. Save every excluded data row position, ID, raw yield and reason. Preserve the input unchanged. No clipping of labels or predictions.",
+  "reaction_encoding": "Join the original reactant_smiles, solvent_smiles and base_smiles with periods, then >> and product_smiles, matching the upstream encoder input recipe.",
+  "encoding": {"n_folded_length": 2048, "min_radius": 0, "radius": 3, "rings": true, "include_hydrogens": true, "root_central_atom": true, "mapping": false},
+  "group_key": "RDKit canonical product SMILES with atom-map labels removed and isomericSmiles=False, grouping stereoisomers/isotopic variants of the same connectivity together.",
+  "split": {"method": "GroupShuffleSplit", "n_splits": 1, "test_size": 0.30, "random_state": 42},
+  "random_forest": {"n_estimators": 300, "min_samples_leaf": 2, "max_features": 1.0, "random_state": 42, "n_jobs": 2},
+  "baseline": "Arithmetic mean of training yields assigned to every test row.",
+  "metrics": ["MAE in percentage points", "RMSE in percentage points", "R2"],
+  "fit_policy": "One fixed fit on training rows only, no tuning, no holdout refit and no target predictions. Train from raw CSV, without loading prior model or result artifacts."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "status": "success",
+  "returncode": 0,
+  "elapsed_seconds": 21.28721629997017,
+  "artifacts": {
+    "conditions.csv": {
+      "bytes": 1547,
+      "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+    },
+    "input-audit.json": {
+      "bytes": 917,
+      "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+    },
+    "input.json": {
+      "bytes": 385,
+      "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+    },
+    "manifest.json": {
+      "bytes": 1542,
+      "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+    },
+    "protocol.json": {
+      "bytes": 255,
+      "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+    }
+  }
+}

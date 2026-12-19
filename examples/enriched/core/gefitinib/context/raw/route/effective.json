@@ -1,0 +1,52 @@
+{
+  "search": {
+    "algorithm": "mcts",
+    "algorithm_config": {
+      "C": 1.4,
+      "default_prior": 0.5,
+      "use_prior": true,
+      "prune_cycles_in_search": true,
+      "search_rewards": [
+        "state score"
+      ],
+      "immediate_instantiation": [],
+      "mcts_grouping": null,
+      "search_rewards_weights": []
+    },
+    "max_transforms": 6,
+    "iteration_limit": 100,
+    "time_limit": 60,
+    "return_first": false,
+    "exclude_target_from_stock": true,
+    "break_bonds": [],
+    "freeze_bonds": [],
+    "break_bonds_operator": "and"
+  },
+  "post_processing": {
+    "min_routes": 5,
+    "max_routes": 25,
+    "all_routes": false,
+    "route_distance_model": null,
+    "route_scorers": [],
+    "scorer_weights": null
+  },
+  "selection": {
+    "expansion": "uspto",
+    "filter": "uspto",
+    "stock": "zinc"
+  },
+  "onnx_providers": {
+    "expansion": [
+      "CPUExecutionProvider"
+    ],
+    "filter": [
+      "CPUExecutionProvider"
+    ]
+  },
+  "stock_size": 17422831,
+  "target_initially_in_stock": false,
+  "target_in_stock_after_prepare": false,
+  "root_in_stock_list": [
+    false
+  ]
+}

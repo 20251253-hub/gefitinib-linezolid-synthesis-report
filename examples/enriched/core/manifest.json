@@ -1,0 +1,1032 @@
+{
+  "format": "solar-saved-core-fixtures",
+  "schema_version": 1,
+  "source_snapshot": {
+    "name": "combined-v21",
+    "job_manifest": {
+      "bytes": 52355,
+      "sha256": "3b7504487aa22a29c432a1430c29048a0df90294b8661690e06abd6004ac1a93"
+    }
+  },
+  "targets": {
+    "gefitinib": {
+      "original_job_manifest": {
+        "bytes": 71263,
+        "sha256": "23c707f75184088380b1f97c19b116362000a3da1274c94b130cc2e2a5970c5b"
+      },
+      "step_ids": [
+        "route-0.root.r0.m1.r0",
+        "route-0.root.r0"
+      ],
+      "artifacts": [
+        {
+          "path": "gefitinib/context/raw/route/effective.json",
+          "source_locator": "targets/gefitinib/context/raw/route/effective.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 1172,
+            "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+          },
+          "published": {
+            "bytes": 1172,
+            "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/route/routes.json",
+          "source_locator": "targets/gefitinib/context/raw/route/routes.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 39265,
+            "sha256": "6885abf707dd653edb295fde6b51b14d5cc67609bc8fa25010f8f572935da716"
+          },
+          "published": {
+            "bytes": 39265,
+            "sha256": "6885abf707dd653edb295fde6b51b14d5cc67609bc8fa25010f8f572935da716"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/route/search-stats.json",
+          "source_locator": "targets/gefitinib/context/raw/route/search-stats.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 166,
+            "sha256": "1ab998fba7f3ce84cb1af2477d29e9d9ea78dc8627e47ae011688a09b5847158"
+          },
+          "published": {
+            "bytes": 166,
+            "sha256": "1ab998fba7f3ce84cb1af2477d29e9d9ea78dc8627e47ae011688a09b5847158"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/route/statistics.json",
+          "source_locator": "targets/gefitinib/context/raw/route/statistics.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 801,
+            "sha256": "4f1e340b6047010c312d5cf068db93fa6f4dd3a30f5877eb97e57db2a86ed6d3"
+          },
+          "published": {
+            "bytes": 801,
+            "sha256": "4f1e340b6047010c312d5cf068db93fa6f4dd3a30f5877eb97e57db2a86ed6d3"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/route/target.json",
+          "source_locator": "targets/gefitinib/context/raw/route/target.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 276,
+            "sha256": "fd7afc9c29aa3712b13fb98bcc07bba5744898e52938687a643313b8618d86ac"
+          },
+          "published": {
+            "bytes": 276,
+            "sha256": "fd7afc9c29aa3712b13fb98bcc07bba5744898e52938687a643313b8618d86ac"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/condition/conditions.csv",
+          "source_locator": "targets/gefitinib/context/raw/condition/conditions.csv",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1547,
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          "published": {
+            "bytes": 1547,
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/condition/input-audit.json",
+          "source_locator": "targets/gefitinib/context/raw/condition/input-audit.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 917,
+            "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+          },
+          "published": {
+            "bytes": 917,
+            "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/condition/input.json",
+          "source_locator": "targets/gefitinib/context/raw/condition/input.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          },
+          "published": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/condition/protocol.json",
+          "source_locator": "targets/gefitinib/context/raw/condition/protocol.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 255,
+            "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+          },
+          "published": {
+            "bytes": 255,
+            "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/input-audit.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/input-audit.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 491,
+            "sha256": "8f57e184db3e95acd83f98edfb2d8a0c7598c76e8f0ee744bfb24073f3c207de"
+          },
+          "published": {
+            "bytes": 491,
+            "sha256": "8f57e184db3e95acd83f98edfb2d8a0c7598c76e8f0ee744bfb24073f3c207de"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/input.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/input.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          },
+          "published": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/protocol.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/protocol.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 572,
+            "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc"
+          },
+          "published": {
+            "bytes": 572,
+            "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/results.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/results.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 2778,
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          },
+          "published": {
+            "bytes": 2778,
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/yield/input.json",
+          "source_locator": "targets/gefitinib/context/raw/yield/input.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          },
+          "published": {
+            "bytes": 385,
+            "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/yield/protocol.json",
+          "source_locator": "targets/gefitinib/context/raw/yield/protocol.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 2062,
+            "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+          },
+          "published": {
+            "bytes": 2062,
+            "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/yield/raw-predictions.json",
+          "source_locator": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 1125,
+            "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+          },
+          "published": {
+            "bytes": 1125,
+            "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+          }
+        },
+        {
+          "path": "gefitinib/context/raw/route/input.json",
+          "source_locator": "targets/gefitinib/context/raw/route/input.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 416,
+            "sha256": "b8284ef0a51220c35db24b73e7aaac49e3c271d6c3a4ef059b06bd8cfd46fa3b"
+          },
+          "published": {
+            "bytes": 321,
+            "sha256": "f1fa83ec3b396b5c4c8854e78fabd1c2d5e4c3de65820ebe28d70a41d4858dd0"
+          },
+          "derivation": "Removed the machine-local asset-manifest path. Retained the submitted target and search request."
+        },
+        {
+          "path": "gefitinib/context/raw/condition/manifest.json",
+          "source_locator": "targets/gefitinib/context/raw/condition/manifest.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1633,
+            "sha256": "12f9ee66d292b3903b38003287a5e8afe0204485353b7e3df852f0c0a1c4e57a"
+          },
+          "published": {
+            "bytes": 1542,
+            "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+          },
+          "derivation": "Removed the machine-local model path. Retained versions, settings and model fingerprints."
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/manifest.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/manifest.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 5206,
+            "sha256": "efe670893edf1e32e790fad1170721806ad664dabf65a364942f86a0bc14e985"
+          },
+          "published": {
+            "bytes": 4980,
+            "sha256": "252dc0ce8b534fd813803b59c5b3ba9a064e20b320bcbfa303a794791d2114b5"
+          },
+          "derivation": "Removed the machine-local source checkout path. Retained source-file fingerprints and model parameters."
+        },
+        {
+          "path": "gefitinib/context/raw/route/result.json",
+          "source_locator": "targets/gefitinib/context/raw/route/result.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 2686,
+            "sha256": "e2f8f6460010bf4ddb81ce108c8bf5a4efed6fc68db993142edaa01fb67e163f"
+          },
+          "published": {
+            "bytes": 1537,
+            "sha256": "a8e9b517d8d7e39940ff6e2de0bfdab35b6456af7dcbb9bd3f805ee9c8f76a17"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory. Rebound the input fingerprint to the portable input."
+        },
+        {
+          "path": "gefitinib/context/raw/condition/process.json",
+          "source_locator": "targets/gefitinib/context/raw/condition/process.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1093,
+            "sha256": "831b1e5fba76cc2ef5d1b764a1db34ef33ec7028b73facf29f8dc82b9cffd360"
+          },
+          "published": {
+            "bytes": 797,
+            "sha256": "ab5c4aae7fe867efa0ac9e30eaffcb5a6cf095377447cccf0bb78ae44a098228"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory."
+        },
+        {
+          "path": "gefitinib/context/raw/askcos/process.json",
+          "source_locator": "targets/gefitinib/context/raw/askcos/process.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 1441,
+            "sha256": "284be060f2bc0a2956fd78af20fc2e36a3db300a845aa41fa59da71c2bb2ee02"
+          },
+          "published": {
+            "bytes": 856,
+            "sha256": "6fe1a767b9ba7bcf5fbd5a45504120a1a7341e09222a18a80c69ac12c7b5f40d"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory."
+        },
+        {
+          "path": "gefitinib/context/raw/yield/manifest.json",
+          "source_locator": "targets/gefitinib/context/raw/yield/manifest.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 1729,
+            "sha256": "7f05015cbb81b3e81f1ef2afa99f5c27e79898ae60272dba53ea6279dcaa5e51"
+          },
+          "published": {
+            "bytes": 861,
+            "sha256": "2f91d975ff28d387a493fdca194b2e346821bb2130c5bf31ae3d0ea5a7ce1049"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory. Removed interpreter, external input and checkpoint paths."
+        },
+        {
+          "path": "gefitinib/context/solar-context.json",
+          "source_locator": "targets/gefitinib/context/solar-context.json",
+          "producer": {
+            "tool": "build_report_context.py and merge_auxiliary.py",
+            "version_or_revision": "context schema 1"
+          },
+          "original": {
+            "bytes": 37814,
+            "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+          },
+          "published": {
+            "bytes": 31797,
+            "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+          },
+          "derivation": "Removed local model, asset and interpreter paths. Rebound compact completion records and the raw inventory to the public artifacts. Preserved target and selected route records."
+        },
+        {
+          "path": "gefitinib/context/evidence.json",
+          "source_locator": "targets/gefitinib/context/evidence.json",
+          "producer": {
+            "tool": "context_evidence.py and merge_auxiliary.py",
+            "version_or_revision": "evidence schema 1"
+          },
+          "original": {
+            "bytes": 4842,
+            "sha256": "f79e7696247dcc9f311b87dddf33a3ab1497cad9f7fe67eb8d01db72230a253d"
+          },
+          "published": {
+            "bytes": 4842,
+            "sha256": "f79e7696247dcc9f311b87dddf33a3ab1497cad9f7fe67eb8d01db72230a253d"
+          }
+        },
+        {
+          "path": "gefitinib/figures/step-01.png",
+          "source_locator": "targets/gefitinib/figures/step-01.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 31734,
+            "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+          },
+          "published": {
+            "bytes": 31734,
+            "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+          }
+        },
+        {
+          "path": "gefitinib/figures/step-02.png",
+          "source_locator": "targets/gefitinib/figures/step-02.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 36352,
+            "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+          },
+          "published": {
+            "bytes": 36352,
+            "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+          }
+        },
+        {
+          "path": "gefitinib/figures/target.png",
+          "source_locator": "targets/gefitinib/figures/target.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 35602,
+            "sha256": "109f9d869b6f889ffe43e9605ad4aef7d4240ac737e2e69ae08cd0821d9592d3"
+          },
+          "published": {
+            "bytes": 35602,
+            "sha256": "109f9d869b6f889ffe43e9605ad4aef7d4240ac737e2e69ae08cd0821d9592d3"
+          }
+        },
+        {
+          "path": "gefitinib/figures/target.sdf",
+          "source_locator": "targets/gefitinib/figures/target.sdf",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 2760,
+            "sha256": "18782f052c639295236510f73cbc16ceeba3f4855726f2783028574f61345a5e"
+          },
+          "published": {
+            "bytes": 2760,
+            "sha256": "18782f052c639295236510f73cbc16ceeba3f4855726f2783028574f61345a5e"
+          }
+        },
+        {
+          "path": "gefitinib/figures/manifest.json",
+          "source_locator": "targets/gefitinib/figures/manifest.json",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 1068,
+            "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+          },
+          "published": {
+            "bytes": 1037,
+            "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8"
+          },
+          "derivation": "Rebound context_sha256 to the portable context. Figure and SDF bytes and hashes are original."
+        }
+      ]
+    },
+    "linezolid": {
+      "original_job_manifest": {
+        "bytes": 71409,
+        "sha256": "b931fc4e32f0290f2ded983738ed08003b1857e533d9a5b0222d43de23a70c3e"
+      },
+      "step_ids": [
+        "route-0.root.r0.m0.r0",
+        "route-0.root.r0.m1.r0",
+        "route-0.root.r0"
+      ],
+      "artifacts": [
+        {
+          "path": "linezolid/context/raw/route/effective.json",
+          "source_locator": "targets/linezolid/context/raw/route/effective.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 1172,
+            "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+          },
+          "published": {
+            "bytes": 1172,
+            "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/route/routes.json",
+          "source_locator": "targets/linezolid/context/raw/route/routes.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 74712,
+            "sha256": "cc7cf0dc16b707c28f4d7fb76cb24603f105caec35789a53dadc0ccb368d0f8b"
+          },
+          "published": {
+            "bytes": 74712,
+            "sha256": "cc7cf0dc16b707c28f4d7fb76cb24603f105caec35789a53dadc0ccb368d0f8b"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/route/search-stats.json",
+          "source_locator": "targets/linezolid/context/raw/route/search-stats.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 164,
+            "sha256": "22221aa9540080f28e961d8a3b85f145f77cda79d848e2473c656d287f88ca9a"
+          },
+          "published": {
+            "bytes": 164,
+            "sha256": "22221aa9540080f28e961d8a3b85f145f77cda79d848e2473c656d287f88ca9a"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/route/statistics.json",
+          "source_locator": "targets/linezolid/context/raw/route/statistics.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 809,
+            "sha256": "9ce37748d1caae5be3135f01e9fe05cf4f68f2c05744316f463e50549809b145"
+          },
+          "published": {
+            "bytes": 809,
+            "sha256": "9ce37748d1caae5be3135f01e9fe05cf4f68f2c05744316f463e50549809b145"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/route/target.json",
+          "source_locator": "targets/linezolid/context/raw/route/target.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 274,
+            "sha256": "40a5713046b92e1a79e29938edaeba869e392040aab546abd458a7d683528a44"
+          },
+          "published": {
+            "bytes": 274,
+            "sha256": "40a5713046b92e1a79e29938edaeba869e392040aab546abd458a7d683528a44"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/condition/conditions.csv",
+          "source_locator": "targets/linezolid/context/raw/condition/conditions.csv",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 2583,
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          "published": {
+            "bytes": 2583,
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/condition/input-audit.json",
+          "source_locator": "targets/linezolid/context/raw/condition/input-audit.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1250,
+            "sha256": "be9be8c9c21843fbac3d45fc0ad07fad9a76e437b10e3ecbb5c9b2f052c34b24"
+          },
+          "published": {
+            "bytes": 1250,
+            "sha256": "be9be8c9c21843fbac3d45fc0ad07fad9a76e437b10e3ecbb5c9b2f052c34b24"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/condition/input.json",
+          "source_locator": "targets/linezolid/context/raw/condition/input.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          },
+          "published": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/condition/protocol.json",
+          "source_locator": "targets/linezolid/context/raw/condition/protocol.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 255,
+            "sha256": "7c050c6fe1604ba9a4095a221fab18098cab3ef5e48a3142041c8600dcbc1c26"
+          },
+          "published": {
+            "bytes": 255,
+            "sha256": "7c050c6fe1604ba9a4095a221fab18098cab3ef5e48a3142041c8600dcbc1c26"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/askcos/input-audit.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/input-audit.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 674,
+            "sha256": "d24b4c8e269ea671f120deaa20ca3554295055b9bbb980a1bbaf8c21407c6c8d"
+          },
+          "published": {
+            "bytes": 674,
+            "sha256": "d24b4c8e269ea671f120deaa20ca3554295055b9bbb980a1bbaf8c21407c6c8d"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/askcos/input.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/input.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          },
+          "published": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/askcos/protocol.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/protocol.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 572,
+            "sha256": "ddbc9510f2dcaa11dce5c999bfced46e61a24e0c2049c823f8079bd8e50e1017"
+          },
+          "published": {
+            "bytes": 572,
+            "sha256": "ddbc9510f2dcaa11dce5c999bfced46e61a24e0c2049c823f8079bd8e50e1017"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/askcos/results.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/results.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 3963,
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          },
+          "published": {
+            "bytes": 3963,
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/yield/input.json",
+          "source_locator": "targets/linezolid/context/raw/yield/input.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          },
+          "published": {
+            "bytes": 515,
+            "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/yield/protocol.json",
+          "source_locator": "targets/linezolid/context/raw/yield/protocol.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 2202,
+            "sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692"
+          },
+          "published": {
+            "bytes": 2202,
+            "sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/yield/raw-predictions.json",
+          "source_locator": "targets/linezolid/context/raw/yield/raw-predictions.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 1625,
+            "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+          },
+          "published": {
+            "bytes": 1625,
+            "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+          }
+        },
+        {
+          "path": "linezolid/context/raw/route/input.json",
+          "source_locator": "targets/linezolid/context/raw/route/input.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 416,
+            "sha256": "c3ac0594bee2aa1478931aaa733e400db2094faeb29ad08b01b4677a1582e13e"
+          },
+          "published": {
+            "bytes": 321,
+            "sha256": "db4d338d4f1b4f67743e706410c0e4847aa4dd9c9dd04c1c25fd182d36baa3e5"
+          },
+          "derivation": "Removed the machine-local asset-manifest path. Retained the submitted target and search request."
+        },
+        {
+          "path": "linezolid/context/raw/condition/manifest.json",
+          "source_locator": "targets/linezolid/context/raw/condition/manifest.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1633,
+            "sha256": "12f9ee66d292b3903b38003287a5e8afe0204485353b7e3df852f0c0a1c4e57a"
+          },
+          "published": {
+            "bytes": 1542,
+            "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+          },
+          "derivation": "Removed the machine-local model path. Retained versions, settings and model fingerprints."
+        },
+        {
+          "path": "linezolid/context/raw/askcos/manifest.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/manifest.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 5206,
+            "sha256": "efe670893edf1e32e790fad1170721806ad664dabf65a364942f86a0bc14e985"
+          },
+          "published": {
+            "bytes": 4980,
+            "sha256": "252dc0ce8b534fd813803b59c5b3ba9a064e20b320bcbfa303a794791d2114b5"
+          },
+          "derivation": "Removed the machine-local source checkout path. Retained source-file fingerprints and model parameters."
+        },
+        {
+          "path": "linezolid/context/raw/route/result.json",
+          "source_locator": "targets/linezolid/context/raw/route/result.json",
+          "producer": {
+            "tool": "AiZynthFinder",
+            "version_or_revision": "4.4.1"
+          },
+          "original": {
+            "bytes": 2690,
+            "sha256": "cf63be5b30e2208028d0ea4786792e3a26178c10e9cdc9b90b5530adf82d8954"
+          },
+          "published": {
+            "bytes": 1541,
+            "sha256": "ba2e837736ae303bd91a8f3fbf5515eeb4a0ba440844a73d29948971ba055842"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory. Rebound the input fingerprint to the portable input."
+        },
+        {
+          "path": "linezolid/context/raw/condition/process.json",
+          "source_locator": "targets/linezolid/context/raw/condition/process.json",
+          "producer": {
+            "tool": "Parrot",
+            "version_or_revision": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+          },
+          "original": {
+            "bytes": 1095,
+            "sha256": "e0642090a75705f5517bfae210adc4ea4444dc8995994f9a0ed0910b273d013f"
+          },
+          "published": {
+            "bytes": 799,
+            "sha256": "2f749f60a68609f5d0302a82791119d75078b4644df14fa4f6ecb5942cb5ea03"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory."
+        },
+        {
+          "path": "linezolid/context/raw/askcos/process.json",
+          "source_locator": "targets/linezolid/context/raw/askcos/process.json",
+          "producer": {
+            "tool": "ASKCOS v2 FP-small",
+            "version_or_revision": "fp-small-20191118"
+          },
+          "original": {
+            "bytes": 1441,
+            "sha256": "db6b113a7ace8678d1c6467d77c99c76018f9f680eca33ffa0f814dd673f1579"
+          },
+          "published": {
+            "bytes": 856,
+            "sha256": "3f73cb969b9241bf0f572568b2984a8bd09c18c8fe447441f507d031dfe842b2"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory."
+        },
+        {
+          "path": "linezolid/context/raw/yield/manifest.json",
+          "source_locator": "targets/linezolid/context/raw/yield/manifest.json",
+          "producer": {
+            "tool": "Yield-BERT",
+            "version_or_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+          },
+          "original": {
+            "bytes": 1729,
+            "sha256": "08f4f72a7a09802197b738e0036bbaf6bd077f42c1cb5c0b587f75de7deb805e"
+          },
+          "published": {
+            "bytes": 861,
+            "sha256": "fff01150d18dcc2e7335ca751d92521e6a35c4d6c09dd0877396dec924b61a18"
+          },
+          "derivation": "Projected the recorded completion. Retained status and counts and rebuilt the included artifact inventory. Removed interpreter, external input and checkpoint paths."
+        },
+        {
+          "path": "linezolid/context/solar-context.json",
+          "source_locator": "targets/linezolid/context/solar-context.json",
+          "producer": {
+            "tool": "build_report_context.py and merge_auxiliary.py",
+            "version_or_revision": "context schema 1"
+          },
+          "original": {
+            "bytes": 47142,
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          "published": {
+            "bytes": 40848,
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          },
+          "derivation": "Removed local model, asset and interpreter paths. Rebound compact completion records and the raw inventory to the public artifacts. Preserved target and selected route records."
+        },
+        {
+          "path": "linezolid/context/evidence.json",
+          "source_locator": "targets/linezolid/context/evidence.json",
+          "producer": {
+            "tool": "context_evidence.py and merge_auxiliary.py",
+            "version_or_revision": "evidence schema 1"
+          },
+          "original": {
+            "bytes": 6507,
+            "sha256": "97b42abd1361880063b38ec5090ffc6f092632515b27fadb2d2802600fbbbeff"
+          },
+          "published": {
+            "bytes": 6507,
+            "sha256": "97b42abd1361880063b38ec5090ffc6f092632515b27fadb2d2802600fbbbeff"
+          }
+        },
+        {
+          "path": "linezolid/figures/step-01.png",
+          "source_locator": "targets/linezolid/figures/step-01.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 19091,
+            "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf"
+          },
+          "published": {
+            "bytes": 19091,
+            "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf"
+          }
+        },
+        {
+          "path": "linezolid/figures/step-02.png",
+          "source_locator": "targets/linezolid/figures/step-02.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 20726,
+            "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3"
+          },
+          "published": {
+            "bytes": 20726,
+            "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3"
+          }
+        },
+        {
+          "path": "linezolid/figures/step-03.png",
+          "source_locator": "targets/linezolid/figures/step-03.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 29323,
+            "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc"
+          },
+          "published": {
+            "bytes": 29323,
+            "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc"
+          }
+        },
+        {
+          "path": "linezolid/figures/target.png",
+          "source_locator": "targets/linezolid/figures/target.png",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 29268,
+            "sha256": "d741b4a70a6664fe4b743e871fae218f16879126b97af93e647588ca7dba27b7"
+          },
+          "published": {
+            "bytes": 29268,
+            "sha256": "d741b4a70a6664fe4b743e871fae218f16879126b97af93e647588ca7dba27b7"
+          }
+        },
+        {
+          "path": "linezolid/figures/target.sdf",
+          "source_locator": "targets/linezolid/figures/target.sdf",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 2151,
+            "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+          },
+          "published": {
+            "bytes": 2151,
+            "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+          }
+        },
+        {
+          "path": "linezolid/figures/manifest.json",
+          "source_locator": "targets/linezolid/figures/manifest.json",
+          "producer": {
+            "tool": "render_context.py (RDKit)",
+            "version_or_revision": "2026.03.6"
+          },
+          "original": {
+            "bytes": 1379,
+            "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+          },
+          "published": {
+            "bytes": 1335,
+            "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f"
+          },
+          "derivation": "Rebound context_sha256 to the portable context. Figure and SDF bytes and hashes are original."
+        }
+      ]
+    }
+  }
+}

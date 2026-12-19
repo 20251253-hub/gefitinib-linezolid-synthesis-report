@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "target": {
+    "name": "linezolid",
+    "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1"
+  },
+  "runs": [
+    {
+      "run_id": "route",
+      "model": "AiZynthFinder",
+      "model_version": "4.4.1",
+      "status": "success",
+      "source": "raw/route/routes.json",
+      "sha256": "cc7cf0dc16b707c28f4d7fb76cb24603f105caec35789a53dadc0ccb368d0f8b"
+    },
+    {
+      "run_id": "conditions",
+      "model": "Parrot",
+      "model_version": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+      "status": "success",
+      "source": "raw/condition/conditions.csv",
+      "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+    },
+    {
+      "run_id": "askcos",
+      "model": "ASKCOS v2 FP-small",
+      "model_version": "fp-small-20191118",
+      "status": "success",
+      "source": "raw/askcos/results.json",
+      "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+    },
+    {
+      "run_id": "yield",
+      "model": "Yield-BERT",
+      "model_version": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "status": "unsupported",
+      "source": "raw/yield/raw-predictions.json",
+      "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "reactants": [
+        "CC(=O)OC(C)=O",
+        "NC[C@H]1CNC(=O)O1"
+      ],
+      "product": "CC(=O)NC[C@H]1CNC(=O)O1",
+      "reaction_class": "0.0 Unrecognized"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "reactants": [
+        "C1COCCN1",
+        "Fc1ccc(Br)cc1F"
+      ],
+      "product": "Fc1cc(Br)ccc1N1CCOCC1",
+      "reaction_class": "0.0 Unrecognized"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "reactants": [
+        "CC(=O)NC[C@H]1CNC(=O)O1",
+        "Fc1cc(Br)ccc1N1CCOCC1"
+      ],
+      "product": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+      "reaction_class": "0.0 Unrecognized"
+    }
+  ],
+  "estimates": [
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 295.9920273005962,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/0/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 293.7347631275654,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/1/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 286.124921965599,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/2/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 366.3623567461967,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/0/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 407.9854067802429,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/1/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 413.2976394295692,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/2/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 365.95601533055304,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/2/candidates/0/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 361.76303690671915,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/2/candidates/1/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 366.471927934885,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/2/candidates/2/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m0.r0",
+      "run_id": "yield",
+      "quantity": "yield",
+      "value": null,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0",
+      "rationale": "Exact-input exploratory diagnostics do not establish applicability."
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "yield",
+      "quantity": "yield",
+      "value": null,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1",
+      "rationale": "Exact-input exploratory diagnostics do not establish applicability."
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "yield",
+      "quantity": "yield",
+      "value": null,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/2",
+      "rationale": "Exact-input exploratory diagnostics do not establish applicability."
+    }
+  ],
+  "failures": []
+}

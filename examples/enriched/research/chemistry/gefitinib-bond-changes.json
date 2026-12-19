@@ -1,0 +1,119 @@
+{
+  "schema": "gefitinib-selected-route-bond-changes-v1",
+  "source_bundle": "Portable saved gefitinib core context",
+  "scope": "Selected route graph connectivity. Experimental mechanism and selectivity are outside this derivation.",
+  "validation": {
+    "rdkit_version": "2026.03.6",
+    "index_basis": "Zero-based atom and component indexes from exact source SMILES, before canonicalization.",
+    "checks": [
+      "Manifest SHA-256",
+      "Exact reaction SMILES across selected context and writer index",
+      "Bond edit reconstructed canonical product in both rows",
+      "Element counts and G2 anilino NH retention"
+    ]
+  },
+  "records": [
+    {
+      "step": "G1",
+      "step_id": "gefitinib:route-0.root.r0.m1.r0",
+      "source": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96",
+        "locator": "/selected_route/steps/0/reaction_smiles"
+      },
+      "reaction_smiles": "Nc1ccc(F)c(Cl)c1.COc1cc2ncnc(Cl)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "transformation": "quinazoline_C4_anilino_substitution",
+      "displaced_bond": {
+        "identity": "quinazoline C4–Cl",
+        "reactant_component_index": 1,
+        "atom_indices": [
+          8,
+          9
+        ]
+      },
+      "formed_bond": {
+        "identity": "quinazoline C4–aniline N",
+        "product_atom_indices_C_then_heteroatom": [
+          8,
+          9
+        ],
+        "nucleophile_reactant_component_index": 0,
+        "nucleophile_atom_index": 0
+      },
+      "preserved_features": [
+        "aniline-derived aryl Cl and F",
+        "quinazoline C6 phenol"
+      ],
+      "element_counts": {
+        "Cl": {
+          "reactants": 2,
+          "product": 1
+        },
+        "F": {
+          "reactants": 1,
+          "product": 1
+        },
+        "N": {
+          "reactants": 3,
+          "product": 3
+        },
+        "O": {
+          "reactants": 2,
+          "product": 2
+        }
+      }
+    },
+    {
+      "step": "G2",
+      "step_id": "gefitinib:route-0.root.r0",
+      "source": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96",
+        "locator": "/selected_route/steps/1/reaction_smiles"
+      },
+      "reaction_smiles": "ClCCCN1CCOCC1.COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "transformation": "phenolic_O_alkylation",
+      "displaced_bond": {
+        "identity": "terminal primary alkyl C–Cl",
+        "reactant_component_index": 0,
+        "atom_indices": [
+          1,
+          0
+        ]
+      },
+      "formed_bond": {
+        "identity": "quinazoline C6 phenolic O–terminal alkyl C",
+        "product_atom_indices_C_then_heteroatom": [
+          22,
+          21
+        ],
+        "nucleophile_reactant_component_index": 1,
+        "nucleophile_atom_index": 21
+      },
+      "preserved_features": [
+        "quinazoline C4–anilino NH bond and the anilino N–H",
+        "aniline-derived aryl Cl and F",
+        "morpholine ring"
+      ],
+      "element_counts": {
+        "Cl": {
+          "reactants": 2,
+          "product": 1
+        },
+        "F": {
+          "reactants": 1,
+          "product": 1
+        },
+        "N": {
+          "reactants": 4,
+          "product": 4
+        },
+        "O": {
+          "reactants": 3,
+          "product": 3
+        }
+      }
+    }
+  ],
+  "source_path_base": "assembled job root"
+}
