@@ -17,7 +17,7 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 2. `job/report-facts/`의 정리된 근거를 읽는다. 표적 요약은 `gefitinib.json`과 `linezolid.json`에, 절별 근거는 `job/report-facts/research-sections/`에 있다. `research-facts.json`은 같은 내용을 한 파일로 모은 사본이므로 절별 파일과 둘 중 하나만 읽는다.
 3. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다.
 4. 원시 모델 출력이 필요하면 `job/targets/<표적>/context/raw/` 아래의 해당 파일만 연다. 전부 읽을 필요는 없다.
-5. 보고서는 Markdown 한 문서로 쓰고 아래의 보고서 내용과 형식 규칙을 모두 적용한다.
+5. 보고서는 Markdown 한 문서로 쓰고 아래의 보고서 내용과 형식 규칙을 모두 적용한다. 파일을 쓸 수 있는 환경이면 저장소를 고치지 말고 새 작업 폴더에 `report.md`로 저장한 뒤 그 경로를 알린다. 파일을 쓸 수 없는 환경이면 보고서 전문을 그대로 답변에 담는다. 어느 쪽이든 보고서를 여러 조각으로 나눠 내보내지 않는다.
 
 이 경로에서는 해시 검증기와 작업 전용 읽기·쓰기 도구를 호출하지 않는다. 선언된 근거에 없는 값을 채워 넣지 않는 규칙, 문헌 실측값과 모델 출력과 해석을 구분하는 규칙은 그대로 지킨다.
 
