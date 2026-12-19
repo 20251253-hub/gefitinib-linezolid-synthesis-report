@@ -17,8 +17,8 @@
   "reference_records": [],
   "files": {
     "skills/synthesis-report/SKILL.md": {
-      "sha256": "6b814cf0384e6cb8cd9a5369d180071eee009d7f1bba2b670fd59bcded7921b5",
-      "bytes": 60195
+      "sha256": "988f10569440824817b390ce4939962da986e23b5f84452f1ed8425ddfcfc875",
+      "bytes": 60012
     },
     "references/aizynth-replay-pins.txt": {
       "sha256": "74794442d59da93394e1683ea6df025e4408362f730680143ab8a6a60ddf0061",
