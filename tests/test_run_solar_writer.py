@@ -583,6 +583,26 @@ class SolarWriterTests(unittest.TestCase):
         self.assertEqual(result["rate_limit_event"]["attempt"], 1)
         self.assertLess(result["elapsed_seconds"], 5)
 
+    def test_substitute_opencode_version_is_recorded_in_the_protocol(self):
+        self.bundle()
+        pinned = writer.VERSION
+        try:
+            self.assertEqual(writer.main(["--job", str(self.source), "--out", str(self.out),
+                                          "--prepare-only", "--opencode-version", "2.5.1"]), 0)
+            self.assertEqual(writer.VERSION_OUTPUTS, ("2.5.1", "opencode v2.5.1"))
+            protocol = json.loads((self.out / "protocol.json").read_bytes())
+            self.assertEqual(protocol["required_harness_version"], "2.5.1")
+        finally:
+            writer.set_harness_version(pinned)
+        self.assertEqual(writer.VERSION_OUTPUTS, (pinned, f"opencode v{pinned}"))
+
+    def test_malformed_opencode_version_is_rejected_before_any_change(self):
+        self.bundle()
+        self.assertEqual(writer.main(["--job", str(self.source), "--out", str(self.out),
+                                      "--prepare-only", "--opencode-version", "latest"]), 1)
+        self.assertEqual(writer.VERSION, "2.0.18")
+        self.assertFalse(self.out.exists())
+
     def test_rejects_unindexed_supplemental_image_selection(self):
         self.bundle()
         with self.assertRaisesRegex(ValueError, "declared in research facts"):

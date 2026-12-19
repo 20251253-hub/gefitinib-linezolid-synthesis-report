@@ -22,6 +22,28 @@ Solar Pro 4가 `skills/synthesis-report/SKILL.md`를 읽고 저장된 예측 근
 
 버전과 체크포인트 식별자는 [모델 출처](references/models.md)와 보고서 방법 절에 있다.
 
+## 보고서 재현
+
+Windows에서 저장소를 받은 뒤 **`run-report.cmd`를 더블클릭**한다. 준비·검증·작성·내보내기가 이어서 실행되고, 결과는 `runs/report-<시각>/`에 저장된다. 같은 일을 명령으로 하려면 아래와 같다.
+
+```powershell
+python scripts/run_report.py                       # 준비와 검증까지
+python scripts/run_report.py --opencode <실행 파일> # 작성과 DOCX/PDF 내보내기까지
+```
+
+실행기가 흔한 설치 위치에서 OpenCode를 찾고, 그 실행 파일이 보고하는 버전을 그대로 사용한다. 못 찾으면 준비와 검증까지만 하고 다음에 할 일을 알려준다.
+
+| 단계 | 하는 일 | 필요한 것 |
+| --- | --- | --- |
+| 1 | 저장된 경로·조건·수율 근거로 작업 준비 | Python 3.12 이상 |
+| 2 | 선언 입력 223개의 크기·SHA-256 검증 | 없음 |
+| 3 | Solar Pro 4가 skill을 읽고 보고서 작성 | 본인의 승인된 Upstage 연결이 설정된 네이티브 OpenCode |
+| 4 | DOCX와 PDF 내보내기 | `python-docx`, `pypdf`, 데스크톱 Word |
+
+Word가 없으면 `--skip-pdf`로 DOCX까지만 만든다. 3단계는 실행자 본인의 Upstage 계정과 사용 한도를 사용한다. 한도에 걸리면 즉시 멈추고 `writer/attempt-status.json`에 기록을 남기므로, 한도가 풀린 뒤 새 출력 폴더로 다시 실행한다.
+
+표적은 게피티닙과 리네졸리드로 고정되어 있고, 두 약물의 경로·조건·수율 근거는 저장소에 들어 있다. 다른 물질로 처음부터 예측하려면 모델 환경을 따로 설치하고 [실행 순서](references/pipeline.md)를 따른다.
+
 ## 저장소 구성
 
 모델 환경과 가중치는 검증 후 재사용할 수 있다. 실행마다 입력, 설정, 원시 출력을 새로 기록한다.

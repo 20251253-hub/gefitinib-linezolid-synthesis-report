@@ -31,6 +31,19 @@ else:
 SCRIPTS = Path(__file__).resolve().parent
 VERSION = "2.0.18"
 VERSION_OUTPUTS = (VERSION, f"opencode v{VERSION}")
+
+
+def set_harness_version(version):
+    """Accept a native OpenCode build other than the pinned VERSION.
+
+    Only the pinned build is verified. A substitute is recorded in the run's
+    protocol as required_harness_version so the report states what it used.
+    """
+    global VERSION, VERSION_OUTPUTS
+    VERSION = version
+    VERSION_OUTPUTS = (version, f"opencode v{version}")
+
+
 MODEL = "upstage/solar-pro4"
 TEMPERATURE = 0.2
 AGENT = "synthesis-writer"
@@ -706,8 +719,11 @@ def main(argv=None):
     parser.add_argument("--job", type=Path, required=True, help="Fresh prepared source job")
     parser.add_argument("--out", type=Path, required=True, help="New run directory outside the source job")
     action = parser.add_mutually_exclusive_group(required=True)
-    action.add_argument("--opencode", type=Path, help="Local OpenCode 2.0.18 executable")
+    action.add_argument("--opencode", type=Path, help=f"Local OpenCode {VERSION} executable")
     action.add_argument("--prepare-only", action="store_true", help="Prepare a runtime for offline inspection")
+    parser.add_argument("--opencode-version", default=VERSION, metavar="VERSION",
+                        help=f"Accept this native OpenCode version instead of the pinned {VERSION}. "
+                             "Only the pinned version is verified; record any substitute with the run.")
     parser.add_argument("--variant", choices=APPROVED_VARIANTS, default="default")
     parser.add_argument("--required-image", action="append", default=[], metavar="JOB_RELATIVE_PATH",
                         help="Select a declared supplemental image for required embedding; repeat as needed")
@@ -720,6 +736,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         require(args.timeout > 0, "Timeout must be positive")
+        if args.opencode_version != VERSION:
+            require(re.fullmatch(r"\d+\.\d+\.\d+", args.opencode_version), "Invalid OpenCode version")
+            set_harness_version(args.opencode_version)
         require(not args.check_pdf or os.name == "nt" or args.prepare_only, "PDF checks require Windows and Word")
         exe = None
         if args.opencode:
