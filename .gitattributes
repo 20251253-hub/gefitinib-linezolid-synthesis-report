@@ -1,4 +1,6 @@
 * text=auto eol=lf
+report/** -text
+*.zip binary
 *.png binary
 *.jpg binary
 *.jpeg binary
