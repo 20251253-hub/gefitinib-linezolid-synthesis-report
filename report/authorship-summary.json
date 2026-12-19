@@ -1,0 +1,59 @@
+{
+  "schema": "pi-maintainer-authorship-summary-v1",
+  "evidence_type": "maintainer summary",
+  "public_replay_available": false,
+  "scope": "Verified against retained private run records. This summary does not provide independently replayable public proof.",
+  "private_records_retained": true,
+  "scientific_acceptance": "independent_science_passed",
+  "model": {
+    "harness": "pi",
+    "requested_model": "solar-pro4",
+    "provider": "upstage-direct",
+    "thinking": "high",
+    "temperature": 0.2,
+    "locally_reported_model": "solar-pro4-260806",
+    "exact_provider_snapshot_verified": false
+  },
+  "authorship": {
+    "skill_sha256": "40bbadd65a358414350aed48c1b5af39c6f5e257fcb00cd2577b30ea3bd62c89",
+    "report_markdown_sha256": "4f8d26a4142d87951de96ff0b4fd6509f331eea0a83b35346b9e379277983834",
+    "report_bytes": 30267,
+    "successful_writes": 1,
+    "successful_edits": 11,
+    "failed_mutation_attempts": 1,
+    "private_exact_replay_verified": true
+  },
+  "inputs": {
+    "declared_inputs": 223,
+    "job_manifest_sha256": "40b5bba5072f815116b148c9207064ee28a1b596361e8f2c5a6a93b49bc6e2d5"
+  },
+  "draft_review": {
+    "same_session_guide_delivered": true,
+    "whole_starting_draft_read": true,
+    "fresh_whole_draft_read": true,
+    "root_manifest_read_during_review": "not reread during review",
+    "evidence_contract": "enriched-review-evidence-v1",
+    "qualifying_full_section_rereads": 11,
+    "attempted_rechecks_denied_until_required_reads": 1,
+    "successful_review_edits": 0,
+    "fresh_final_check_passed": true,
+    "reminders": 0
+  },
+  "export": {
+    "pdf_pages": 18,
+    "required_images": 9,
+    "each_required_image_once": true,
+    "visual_review": {
+      "pages_reviewed": 18,
+      "required_figures_seen": 9,
+      "record_sha256": "934fbb04553eeda330dc0e00fedf28a534dc8d8a018367b1e0552b50551e54ce"
+    }
+  },
+  "independent_science_review": {
+    "verdict": "pass_science",
+    "record_sha256": "8efdce975be933f4d437492d5a3866983a36623b779c6af48a65999721bde7b3",
+    "material_factual_errors": 0,
+    "missing_required_science": 0,
+    "other_findings": 5
+  }
+}

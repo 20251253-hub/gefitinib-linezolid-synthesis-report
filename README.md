@@ -1,6 +1,26 @@
-# AI 신약 유기합성 기말 프로젝트
+# AI 신약 유기합성 기말 프로젝트 — 게피티닙·리네졸리드
 
-개발 중. 게피티닙·리네졸리드를 예비 대상으로 합성 경로, 조건, 수율 예측의 근거와 한계를 기록하고 Solar Pro 4가 skill을 읽어 보고서를 작성하는 흐름을 구축한다.
+Solar Pro 4가 `skills/synthesis-report/SKILL.md`를 읽고 저장된 예측 근거로 합성 보고서를 작성한다. 사람은 보고서 본문을 수정하지 않는다.
+
+## 제출 보고서
+
+- [보고서 PDF](report/report.pdf) · [DOCX](report/report.docx) — 18쪽, 구조 그림 9개
+- [작성 기록 요약](report/authorship-summary.json) · [묶음 해시](report/submission-manifest.json)
+- [작성 당시 소스 스냅샷](report/source-snapshot.zip) · [파일별 해시](report/source-manifest.json)
+
+이 보고서는 Pi 1.7.0에서 Solar Pro 4(`solar-pro4-260806`, thinking high, temperature 0.2)가 선언 입력 223개를 읽고 작성했다. 독립 과학 검토에서 중대한 사실 오류 0건, 필수 과학 정보 누락 0건, 비차단 지적 5건을 기록했다.
+
+### 스킬 버전 주의
+
+보고서를 작성한 스킬은 소스 스냅샷 안의 `40bbadd65a358414350aed48c1b5af39c6f5e257fcb00cd2577b30ea3bd62c89`이다. 저장소 현재 위치의 `skills/synthesis-report/SKILL.md`는 그 뒤 분량·표 사용·문체 지침을 개선한 `a7f7e0a88f9514c8759c3e430dfb6488c6bb07d6c7c33042b56f19aa8589c1c8`이다. 현재 스킬로 재현하면 같은 근거를 쓰더라도 문장과 분량이 보고서와 달라진다. 작성 당시 그대로 재현하려면 스냅샷 안의 스킬을 사용한다.
+
+### 합성 경로 예측에 사용한 모델
+
+[AiZynthFinder](https://github.com/MolecularAI/aizynthfinder) · [SynthEx](https://github.com/schwallergroup/synthex/tree/submission) · [ASKCOS context_recommender](https://gitlab.com/mlpds_mit/askcosv2/context_recommender) · [Parrot](https://github.com/wangxr0526/Parrot) · [rxn_yields](https://github.com/rxn4chemistry/rxn_yields) · [DRFP](https://github.com/reymond-group/drfp)
+
+버전과 체크포인트 식별자는 [모델 출처](references/models.md)와 보고서 방법 절에 있다.
+
+## 저장소 구성
 
 모델 환경과 가중치는 검증 후 재사용할 수 있다. 실행마다 입력, 설정, 원시 출력을 새로 기록한다.
 

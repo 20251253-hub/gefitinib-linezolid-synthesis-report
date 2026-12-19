@@ -1,0 +1,47 @@
+{
+  "schema": "organic-synthesis-submission-candidate-v1",
+  "status": "scientifically_reviewed_candidate",
+  "model": "solar-pro4",
+  "harness": "pi",
+  "run": "170",
+  "skill_sha256": "40bbadd65a358414350aed48c1b5af39c6f5e257fcb00cd2577b30ea3bd62c89",
+  "authored_markdown_sha256": "4f8d26a4142d87951de96ff0b4fd6509f331eea0a83b35346b9e379277983834",
+  "authored_markdown_included": false,
+  "scientific_review": {
+    "verdict": "pass_science",
+    "material_factual_errors": 0,
+    "missing_required_science": 0
+  },
+  "nonblocking_review_findings": 5,
+  "pdf_pages": 18,
+  "required_images": 9,
+  "declared_inputs": 223,
+  "authored_prose_manually_modified": false,
+  "published_to_github": false,
+  "files": {
+    "authorship-summary.json": {
+      "bytes": 2113,
+      "sha256": "1fccad90e6737955bed9e08c70c43a77d735e011607a5709f336bbdfd4774fd7"
+    },
+    "README.md": {
+      "bytes": 3151,
+      "sha256": "743ae5f1fb190dfd158f62ab2060fc4ad13ac8de1acd2b14602b93e7d59a4e86"
+    },
+    "report.docx": {
+      "bytes": 446831,
+      "sha256": "87cb93ef4a218afe83c011f10d95ca161108c6c146dc9f8a371619250d65adc6"
+    },
+    "report.pdf": {
+      "bytes": 721000,
+      "sha256": "4eb4c1d45fe2df6fb0aca5e49ec4200cde016b5e901d6aff7e309a58f2533984"
+    },
+    "source-manifest.json": {
+      "bytes": 44232,
+      "sha256": "cbdd1055345a50f247ec9c83992c61c0614f3c227bda9ceb8cdd1c742441322d"
+    },
+    "source.zip": {
+      "bytes": 1132063,
+      "sha256": "f1463a1964ac84598a2b47ae631fa3b9b96cd7a472a99d1a6b031dab6f9a713b"
+    }
+  }
+}
