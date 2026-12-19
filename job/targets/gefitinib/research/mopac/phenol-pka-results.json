@@ -1,0 +1,241 @@
+{
+  "schema": "mopac-saved-results-v1",
+  "step": "G2",
+  "structure": {
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+    "inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+    "formal_charge_e": 0
+  },
+  "method": {
+    "version": "23.2.5",
+    "distribution": {
+      "url": "https://github.com/openmopac/mopac/releases/download/v23.2.5/mopac-23.2.5-win.zip",
+      "sha256": "d55b19edb043b7b467863ddeaae0c7eabf6b90b7c223598b246626d180930771",
+      "size_bytes": 9490187,
+      "license": "Apache-2.0"
+    }
+  },
+  "pka": {
+    "source": "phenol-pka.out (original, excluded)",
+    "table_row_one_based": 249,
+    "value": 8.167,
+    "oxygen_one_based": 22,
+    "hydrogen_one_based": 33,
+    "hamiltonian": "PM6",
+    "solvent_model": "aqueous COSMO",
+    "dielectric": 78.4,
+    "input_charge_e": 0,
+    "process": {
+      "returncode": 0,
+      "elapsed_seconds": 3.575977700005751
+    },
+    "normal_termination": true,
+    "scf_achieved": true,
+    "geometry_converged": true,
+    "optimizer": "EF",
+    "final_gradient_norm": 0.94135,
+    "gradient_cutoff": 1
+  },
+  "formal_charge_diagnostic": {
+    "source": "charge-check.out (original, excluded)",
+    "result": "NO CHARGES FOUND.",
+    "input_formal_charge_e": 0,
+    "normal_termination": true,
+    "diagnostic_only": true,
+    "process": {
+      "returncode": 0,
+      "elapsed_seconds": 0.2690087000373751
+    },
+    "source_sha256": "1b1004bc825ee9da232d7945628b2be371056f42abb29b77f3da8bfa85f11c8b"
+  },
+  "partial_charges": {
+    "table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+    "first_atom_row_one_based": 374,
+    "units": "e",
+    "atoms": [
+      {
+        "atom_one_based": 1,
+        "element": "C",
+        "partial_charge_e": -0.176356
+      },
+      {
+        "atom_one_based": 2,
+        "element": "O",
+        "partial_charge_e": -0.38038
+      },
+      {
+        "atom_one_based": 3,
+        "element": "C",
+        "partial_charge_e": 0.231566
+      },
+      {
+        "atom_one_based": 4,
+        "element": "C",
+        "partial_charge_e": -0.341913
+      },
+      {
+        "atom_one_based": 5,
+        "element": "C",
+        "partial_charge_e": 0.290117
+      },
+      {
+        "atom_one_based": 6,
+        "element": "N",
+        "partial_charge_e": -0.431333
+      },
+      {
+        "atom_one_based": 7,
+        "element": "C",
+        "partial_charge_e": 0.231955
+      },
+      {
+        "atom_one_based": 8,
+        "element": "N",
+        "partial_charge_e": -0.502338
+      },
+      {
+        "atom_one_based": 9,
+        "element": "C",
+        "partial_charge_e": 0.412
+      },
+      {
+        "atom_one_based": 10,
+        "element": "N",
+        "partial_charge_e": -0.384794
+      },
+      {
+        "atom_one_based": 11,
+        "element": "C",
+        "partial_charge_e": 0.211641
+      },
+      {
+        "atom_one_based": 12,
+        "element": "C",
+        "partial_charge_e": -0.245321
+      },
+      {
+        "atom_one_based": 13,
+        "element": "C",
+        "partial_charge_e": -0.143115
+      },
+      {
+        "atom_one_based": 14,
+        "element": "C",
+        "partial_charge_e": 0.107614
+      },
+      {
+        "atom_one_based": 15,
+        "element": "F",
+        "partial_charge_e": -0.122906
+      },
+      {
+        "atom_one_based": 16,
+        "element": "C",
+        "partial_charge_e": -0.000278
+      },
+      {
+        "atom_one_based": 17,
+        "element": "Cl",
+        "partial_charge_e": -0.037082
+      },
+      {
+        "atom_one_based": 18,
+        "element": "C",
+        "partial_charge_e": -0.195426
+      },
+      {
+        "atom_one_based": 19,
+        "element": "C",
+        "partial_charge_e": -0.280597
+      },
+      {
+        "atom_one_based": 20,
+        "element": "C",
+        "partial_charge_e": -0.166457
+      },
+      {
+        "atom_one_based": 21,
+        "element": "C",
+        "partial_charge_e": 0.176596
+      },
+      {
+        "atom_one_based": 22,
+        "element": "O",
+        "partial_charge_e": -0.448498
+      },
+      {
+        "atom_one_based": 23,
+        "element": "H",
+        "partial_charge_e": 0.163141
+      },
+      {
+        "atom_one_based": 24,
+        "element": "H",
+        "partial_charge_e": 0.148282
+      },
+      {
+        "atom_one_based": 25,
+        "element": "H",
+        "partial_charge_e": 0.148105
+      },
+      {
+        "atom_one_based": 26,
+        "element": "H",
+        "partial_charge_e": 0.202512
+      },
+      {
+        "atom_one_based": 27,
+        "element": "H",
+        "partial_charge_e": 0.188168
+      },
+      {
+        "atom_one_based": 28,
+        "element": "H",
+        "partial_charge_e": 0.279147
+      },
+      {
+        "atom_one_based": 29,
+        "element": "H",
+        "partial_charge_e": 0.165859
+      },
+      {
+        "atom_one_based": 30,
+        "element": "H",
+        "partial_charge_e": 0.174243
+      },
+      {
+        "atom_one_based": 31,
+        "element": "H",
+        "partial_charge_e": 0.217088
+      },
+      {
+        "atom_one_based": 32,
+        "element": "H",
+        "partial_charge_e": 0.168031
+      },
+      {
+        "atom_one_based": 33,
+        "element": "H",
+        "partial_charge_e": 0.340732
+      }
+    ]
+  },
+  "source_lines_one_based": {
+    "22": " *                 CHARGE ON SYSTEM = 0",
+    "218": "     GRADIENT =  0.94135 IS LESS THAN CUTOFF =  1.00000",
+    "229": "     SCF FIELD WAS ACHIEVED                                   ",
+    "245": "                          pKa for hydroxyl hydrogens",
+    "247": "                      Sorted by pKa       Sorted by atom",
+    "248": "                      Atom      pKa       Atom      pKa",
+    "249": "                        33      8.167       33      8.167",
+    "371": "              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+    "395": "   22          O          -0.448498        6.4485     1.81020     4.63830",
+    "406": "   33          H           0.340732        0.6593     0.65927",
+    "452": " * JOB ENDED NORMALLY *"
+  },
+  "limitations": [
+    "Single conformer and site-specific model estimate.",
+    "An aqueous pKa cannot quantify conversion in the DMF candidate from Parrot.",
+    "The pilot supplies no reaction rate or yield estimate."
+  ]
+}

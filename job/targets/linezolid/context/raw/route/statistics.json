@@ -1,0 +1,27 @@
+{
+  "target": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+  "search_time": 24.11164402961731,
+  "first_solution_time": 4.244189500808716,
+  "first_solution_iteration": 5,
+  "number_of_nodes": 428,
+  "max_transforms": 6,
+  "max_children": 20,
+  "number_of_routes": 126,
+  "number_of_solved_routes": 46,
+  "top_score": 0.994039853898894,
+  "is_solved": true,
+  "number_of_steps": 2,
+  "number_of_precursors": 4,
+  "number_of_precursors_in_stock": 4,
+  "precursors_in_stock": "CC(=O)OC(C)=O, NC[C@H]1CNC(=O)O1, C1COCCN1, Fc1ccc(Br)cc1F",
+  "precursors_not_in_stock": "",
+  "precursors_availability": "zinc;zinc;zinc;zinc",
+  "policy_used_counts": {
+    "uspto": 427
+  },
+  "profiling": {
+    "expansion_calls": 322,
+    "reactants_generations": 2049,
+    "iterations": 100
+  }
+}

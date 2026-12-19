@@ -1,0 +1,537 @@
+{
+  "supplementary_assessment": {
+    "closing_layout_contract": "assessment-table-single-sentence-v1",
+    "criteria": {
+      "model_applicability": {
+        "actual_outputs": {
+          "Yield_BERT": {
+            "completion_applicability_and_validation_references": [
+              {
+                "locator": "/yield_run",
+                "source_id": "gefitinib_context"
+              },
+              {
+                "locator": "/yield_run",
+                "source_id": "linezolid_context"
+              }
+            ],
+            "evidence_status_references": [
+              {
+                "locator": "/runs/3/status",
+                "source_id": "gefitinib_evidence"
+              },
+              {
+                "locator": "/runs/3/status",
+                "source_id": "linezolid_evidence"
+              }
+            ],
+            "input_references": [
+              {
+                "locator": "",
+                "source_id": "gefitinib_yield_input"
+              },
+              {
+                "locator": "",
+                "source_id": "linezolid_yield_input"
+              }
+            ],
+            "output_kind": "exploratory_model_percent",
+            "output_references": [
+              {
+                "locator": "/selected_route/steps/0/yield_diagnostic",
+                "source_id": "gefitinib_context"
+              },
+              {
+                "locator": "/selected_route/steps/1/yield_diagnostic",
+                "source_id": "gefitinib_context"
+              },
+              {
+                "locator": "/selected_route/steps/0/yield_diagnostic",
+                "source_id": "linezolid_context"
+              },
+              {
+                "locator": "/selected_route/steps/1/yield_diagnostic",
+                "source_id": "linezolid_context"
+              },
+              {
+                "locator": "/selected_route/steps/2/yield_diagnostic",
+                "source_id": "linezolid_context"
+              }
+            ],
+            "status": {
+              "component_order": "exactly_as_submitted",
+              "conditions_or_scale_in_input": false,
+              "raw_process": "completed",
+              "step_applicability": "unknown",
+              "submitted_input_format": "reactants>>products",
+              "validated_yield_percent": null,
+              "yield_evidence": "unsupported"
+            }
+          }
+        },
+        "check_scope": {
+          "comparison": {
+            "experimental_conditions_scope": "recorded_experimental_conditions",
+            "kind": "current_exploratory_prediction_vs_experimental_yield",
+            "measurement_scope": "same_yield_endpoint",
+            "reaction_scope": "same_reaction_and_product",
+            "status": "not_established_by_current_declared_evidence"
+          },
+          "component_order": "exactly_as_submitted",
+          "conditions_or_scale_in_input": false,
+          "input_references": [
+            {
+              "locator": "",
+              "source_id": "gefitinib_yield_input"
+            },
+            {
+              "locator": "",
+              "source_id": "linezolid_yield_input"
+            }
+          ],
+          "model": "Yield_BERT",
+          "scope": "current_declared_exploratory_runs",
+          "submitted_input_format": "reactants>>products",
+          "validation_references": [
+            {
+              "locator": "/yield_run",
+              "source_id": "gefitinib_context"
+            },
+            {
+              "locator": "/yield_run",
+              "source_id": "linezolid_context"
+            },
+            {
+              "locator": "/runs/3/status",
+              "source_id": "gefitinib_evidence"
+            },
+            {
+              "locator": "/runs/3/status",
+              "source_id": "linezolid_evidence"
+            }
+          ]
+        },
+        "evidence_selection": "single_representative_applicability_case",
+        "label": "모델 적용 범위",
+        "rationale_question": "각 모델의 출력은 어떤 판단에 참고할 수 있으며 그 적용 범위는 어디까지인가?"
+      },
+      "purification_burden": {
+        "check_scope": {
+          "check": "Obtain a complete purification-solvent inventory on a consistent product-mass basis, retaining already reported recovery masses and individual solvent quantities.",
+          "does_not_assert_reported_mass_absent": true,
+          "status": "future_comparison_proposal"
+        },
+        "comparison_scope": "qualitative",
+        "evidence_selection": "representative_not_exhaustive",
+        "interpretation_limits": {
+          "cross_batch_mass_ranking": "Different batch scales prevent ranking purification efficiency by recovered mass alone.",
+          "isolated_masses": "Reported for separate literature batches, not current model runs.",
+          "solvent_scope": "Distinguish recorded individual solvent quantities from a comparable complete purification-solvent inventory."
+        },
+        "label": "정제 부담",
+        "operations": [
+          {
+            "final_purification": {
+              "method": "crystallization",
+              "solvent": "toluene",
+              "solvent_volume_ml": null,
+              "volume_status": "unreported"
+            },
+            "isolated_mass_g": 29.5,
+            "isolated_material": "gefitinib",
+            "operation": "crystallization",
+            "references": [
+              {
+                "locator": "line 23",
+                "source_id": "g2_literature"
+              },
+              {
+                "locator": "/experiments/G2",
+                "source_id": "recovery_detail"
+              }
+            ],
+            "report_step": "G2",
+            "reported_reaction_solvent": {
+              "material": "DMF",
+              "status": "reported",
+              "volume_ml": 500
+            },
+            "reported_workup_liquids": [
+              {
+                "material": "crushed ice/water",
+                "operation": "receive reaction mixture",
+                "status": "unreported",
+                "volume_ml": null
+              },
+              {
+                "material": "ethyl acetate",
+                "ml_per_portion": 150,
+                "operation": "extract reaction mixture",
+                "operation_total_ml": 600,
+                "portions": 4,
+                "status": "portions reported, operation total calculated"
+              },
+              {
+                "material": "brine",
+                "ml_per_portion": 100,
+                "operation": "wash combined organic layers",
+                "operation_total_ml": 200,
+                "portions": 2,
+                "status": "portions reported, operation total calculated"
+              }
+            ],
+            "source_record": "Knesl, Röseling and Jordis, compound 3",
+            "standardized_total_purification_solvent_ml": null,
+            "standardized_total_reason": "Crystallization solvent volume is unreported. A broader workup-plus-purification volume is also incomplete because the crushed ice/water quantity is unreported."
+          },
+          {
+            "final_purification": {
+              "eluent_components_in_ratio_order": [
+                "ethyl acetate",
+                "petroleum ether"
+              ],
+              "eluent_volume_ml": null,
+              "method": "silica-gel column chromatography",
+              "petroleum_ether_boiling_range_c": [
+                60,
+                90
+              ],
+              "reported_eluent_ratio": "2:1",
+              "volume_status": "unreported"
+            },
+            "isolated_mass_g": 1.31,
+            "isolated_material": "linezolid",
+            "operation": "column chromatography",
+            "references": [
+              {
+                "locator": "line 19",
+                "source_id": "l3_literature"
+              },
+              {
+                "locator": "/experiments/L3",
+                "source_id": "recovery_detail"
+              }
+            ],
+            "report_step": "L3",
+            "reported_solvent_use": {
+              "material": "1,4-dioxane",
+              "role": "Solvent for the ligand solution added to the reaction",
+              "status": "reported",
+              "volume_ml": 10
+            },
+            "reported_workup_liquids": [
+              {
+                "material": "dichloromethane",
+                "ml_per_portion": 50,
+                "operation": "wash after diatomaceous-earth filtration",
+                "operation_total_ml": 100,
+                "portions": 2,
+                "status": "portions reported, operation total calculated"
+              }
+            ],
+            "source_record": "CN102850288A Example 1 [0021–0022]",
+            "standardized_total_purification_solvent_ml": null,
+            "standardized_total_reason": "Column eluent volume is unreported. Its ratio gives composition, and the 50 mL vessel label gives flask capacity."
+          }
+        ],
+        "rationale_question": "문헌에 기록된 분리·회수 작업은 공정 부담을 어떤 범위에서 비교하게 해 주는가?"
+      },
+      "route_efficiency": {
+        "label": "경로 효율성",
+        "protection_or_deprotection": {
+          "burden_assessed": false,
+          "documentation_status": "not_documented_in_reviewed_selected_route_records",
+          "references": [
+            {
+              "locator": "/selected_route/steps",
+              "source_id": "gefitinib_context"
+            },
+            {
+              "locator": "/selected_route/steps",
+              "source_id": "linezolid_context"
+            }
+          ]
+        },
+        "rationale_question": "반응 수와 최장 의존 깊이, 분기 구조는 준비해야 할 작업을 어떻게 구분하는가?",
+        "routes": [
+          {
+            "max_depth": 2,
+            "reaction_count": 2,
+            "references": [
+              {
+                "locator": "/selected_route/reaction_count",
+                "source_id": "gefitinib_context"
+              },
+              {
+                "locator": "/selected_route/max_depth",
+                "source_id": "gefitinib_context"
+              }
+            ],
+            "steps": [
+              {
+                "depends_on": [],
+                "reference": {
+                  "locator": "/selected_route/steps/0",
+                  "source_id": "gefitinib_context"
+                },
+                "report_step": "G1",
+                "step_id": "route-0.root.r0.m1.r0"
+              },
+              {
+                "depends_on": [
+                  "G1"
+                ],
+                "reference": {
+                  "locator": "/selected_route/steps/1",
+                  "source_id": "gefitinib_context"
+                },
+                "report_step": "G2",
+                "step_id": "route-0.root.r0"
+              }
+            ],
+            "target": "gefitinib",
+            "topology": "serial"
+          },
+          {
+            "max_depth": 2,
+            "reaction_count": 3,
+            "references": [
+              {
+                "locator": "/selected_route/reaction_count",
+                "source_id": "linezolid_context"
+              },
+              {
+                "locator": "/selected_route/max_depth",
+                "source_id": "linezolid_context"
+              }
+            ],
+            "steps": [
+              {
+                "depends_on": [],
+                "reference": {
+                  "locator": "/selected_route/steps/0",
+                  "source_id": "linezolid_context"
+                },
+                "report_step": "L1",
+                "step_id": "route-0.root.r0.m0.r0"
+              },
+              {
+                "depends_on": [],
+                "reference": {
+                  "locator": "/selected_route/steps/1",
+                  "source_id": "linezolid_context"
+                },
+                "report_step": "L2",
+                "step_id": "route-0.root.r0.m1.r0"
+              },
+              {
+                "depends_on": [
+                  "L1",
+                  "L2"
+                ],
+                "reference": {
+                  "locator": "/selected_route/steps/2",
+                  "source_id": "linezolid_context"
+                },
+                "report_step": "L3",
+                "step_id": "route-0.root.r0"
+              }
+            ],
+            "target": "linezolid",
+            "topology": "parallel_convergent"
+          }
+        ]
+      },
+      "selectivity": {
+        "check_scope": {
+          "competing_product": {
+            "n_alkylation_site": "exocyclic_anilino_nitrogen",
+            "product_class": "N_O_dialkylated",
+            "source_label": "14′"
+          },
+          "measurement_gap": {
+            "assigned_major_product": "14′",
+            "denominator_product": "14",
+            "measurement": "quantitative_product_ratio",
+            "numerator_product": "14′",
+            "references": [
+              {
+                "locator": "line 14",
+                "source_id": "g2_literature"
+              },
+              {
+                "locator": "line 15",
+                "source_id": "g2_literature"
+              }
+            ],
+            "reported_observation": "qualitative_TLC_major_product_assignment",
+            "source_record": "Sousa Table II.4 entry 1",
+            "status": "not_reported_for_representative_experiment"
+          },
+          "product_identity_reference": {
+            "locator": "line 9",
+            "source_id": "g2_literature"
+          },
+          "report_step": "G2",
+          "target_product": {
+            "exocyclic_anilino_nh_retained": true,
+            "identity": "gefitinib",
+            "product_class": "C6_O_alkylated",
+            "source_label": "14"
+          }
+        },
+        "evidence_selection": "one_representative_experiment_not_total_literature_evidence",
+        "label": "선택성",
+        "observations": [
+          {
+            "applicability": "specific_literature_experiment",
+            "assigned_major_product": "N,O-dialkylate (14′)",
+            "evidence_kind": "reported_qualitative_assignment",
+            "isolated_yield_reported": false,
+            "method": "TLC",
+            "quantitative_product_ratio_reported": false,
+            "references": [
+              {
+                "locator": "line 14",
+                "source_id": "g2_literature"
+              },
+              {
+                "locator": "line 15",
+                "source_id": "g2_literature"
+              }
+            ],
+            "report_step": "G2",
+            "source_record": "Sousa Table II.4 entry 1"
+          }
+        ],
+        "proposed_check": {
+          "denominator_product": "14",
+          "denominator_product_identity": "gefitinib",
+          "evidence_references": [
+            {
+              "locator": "line 9",
+              "source_id": "g2_literature"
+            },
+            {
+              "locator": "line 14",
+              "source_id": "g2_literature"
+            },
+            {
+              "locator": "line 15",
+              "source_id": "g2_literature"
+            }
+          ],
+          "measurement": "quantitative_product_ratio",
+          "numerator_product": "14′",
+          "origin": "maintainer_derived",
+          "sample_basis": "reaction_mixture_before_workup",
+          "source_record": "Sousa Table II.4 entry 1",
+          "status": "future_proposal"
+        },
+        "rationale_question": "검토 중인 변환에서 목표 결합 형성과 경쟁 생성물 관찰을 어떻게 구분할 수 있는가?",
+        "representative_case": {
+          "measurement_gap": {
+            "measurement": "quantitative_product_ratio",
+            "references": [
+              {
+                "locator": "line 14",
+                "source_id": "g2_literature"
+              },
+              {
+                "locator": "line 15",
+                "source_id": "g2_literature"
+              }
+            ],
+            "status": "not_reported_for_representative_experiment"
+          },
+          "observed_measurement": {
+            "assigned_major_product": "N,O-dialkylate (14′)",
+            "evidence_kind": "reported_qualitative_assignment",
+            "method": "TLC",
+            "references": [
+              {
+                "locator": "line 14",
+                "source_id": "g2_literature"
+              },
+              {
+                "locator": "line 15",
+                "source_id": "g2_literature"
+              }
+            ]
+          },
+          "product_pair": {
+            "denominator_product": {
+              "exocyclic_anilino_nh_retained": true,
+              "identity": "gefitinib",
+              "product_class": "C6_O_alkylated",
+              "source_label": "14"
+            },
+            "numerator_product": {
+              "n_alkylation_site": "exocyclic_anilino_nitrogen",
+              "product_class": "N_O_dialkylated",
+              "source_label": "14′"
+            },
+            "reference": {
+              "locator": "line 9",
+              "source_id": "g2_literature"
+            }
+          },
+          "report_step": "G2",
+          "source_record": "Sousa Table II.4 entry 1"
+        }
+      }
+    },
+    "schema": "supplementary-assessment-facts-v1",
+    "scope": "maintainer-derived categorical evidence for the selected gefitinib and linezolid routes",
+    "sources": {
+      "g2_literature": {
+        "path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+        "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+      },
+      "gefitinib_context": {
+        "original_source": {
+          "path": "targets/gefitinib/context/solar-context.json",
+          "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+        },
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+      },
+      "gefitinib_evidence": {
+        "path": "targets/gefitinib/context/evidence.json",
+        "sha256": "f79e7696247dcc9f311b87dddf33a3ab1497cad9f7fe67eb8d01db72230a253d"
+      },
+      "gefitinib_yield_input": {
+        "path": "targets/gefitinib/context/raw/yield/input.json",
+        "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+      },
+      "l3_literature": {
+        "path": "targets/gefitinib/research/literature/linezolid-patent-precedent.md",
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+      },
+      "linezolid_context": {
+        "original_source": {
+          "path": "targets/linezolid/context/solar-context.json",
+          "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+        },
+        "path": "targets/linezolid/context/solar-context.json",
+        "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+      },
+      "linezolid_evidence": {
+        "path": "targets/linezolid/context/evidence.json",
+        "sha256": "97b42abd1361880063b38ec5090ffc6f092632515b27fadb2d2802600fbbbeff"
+      },
+      "linezolid_yield_input": {
+        "path": "targets/linezolid/context/raw/yield/input.json",
+        "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+      },
+      "recovery_detail": {
+        "original_source": {
+          "path": "report-facts/purification-recoveries.json",
+          "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19"
+        },
+        "path": "targets/gefitinib/research/literature/purification-recoveries.json",
+        "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19"
+      }
+    }
+  }
+}

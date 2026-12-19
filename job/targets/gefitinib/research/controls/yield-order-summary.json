@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "pairs": 5,
+  "source_sha256": "fb0010705e2d82c9c6c2d7f0be5065ebb5a8406339a151ffa4102f41a50ca071",
+  "min_abs_difference_pp": 2.125437224313522,
+  "max_abs_difference_pp": 9.495035546065274,
+  "interpretation": "Serialization sensitivity in five selected reactions; not prediction accuracy or physical yield change",
+  "results": [
+    {
+      "target": "gefitinib",
+      "step_id": "root.r0.m1.r0",
+      "original_percent": 62.21335482503514,
+      "reversed_percent": 60.08791760072162,
+      "reversed_minus_original_pp": -2.125437224313522,
+      "absolute_difference_pp": 2.125437224313522
+    },
+    {
+      "target": "gefitinib",
+      "step_id": "root.r0",
+      "original_percent": 49.7113231619507,
+      "reversed_percent": 40.21628761588543,
+      "reversed_minus_original_pp": -9.495035546065274,
+      "absolute_difference_pp": 9.495035546065274
+    },
+    {
+      "target": "linezolid",
+      "step_id": "root.r0.m0.r0",
+      "original_percent": 68.11863712542868,
+      "reversed_percent": 59.830345639357006,
+      "reversed_minus_original_pp": -8.288291486071671,
+      "absolute_difference_pp": 8.288291486071671
+    },
+    {
+      "target": "linezolid",
+      "step_id": "root.r0.m1.r0",
+      "original_percent": 62.91284412303016,
+      "reversed_percent": 58.82708690865252,
+      "reversed_minus_original_pp": -4.085757214377644,
+      "absolute_difference_pp": 4.085757214377644
+    },
+    {
+      "target": "linezolid",
+      "step_id": "root.r0",
+      "original_percent": 51.32932249722148,
+      "reversed_percent": 47.51730466098367,
+      "reversed_minus_original_pp": -3.812017836237814,
+      "absolute_difference_pp": 3.812017836237814
+    }
+  ]
+}

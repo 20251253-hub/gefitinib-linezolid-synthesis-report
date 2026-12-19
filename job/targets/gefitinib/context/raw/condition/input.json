@@ -1,0 +1,12 @@
+[
+  {
+    "target": "gefitinib",
+    "step_id": "route-0.root.r0.m1.r0",
+    "reaction_smiles": "Nc1ccc(F)c(Cl)c1.COc1cc2ncnc(Cl)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+  },
+  {
+    "target": "gefitinib",
+    "step_id": "route-0.root.r0",
+    "reaction_smiles": "ClCCCN1CCOCC1.COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O>>COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  }
+]

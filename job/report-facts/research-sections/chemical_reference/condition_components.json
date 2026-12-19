@@ -1,0 +1,326 @@
+{
+  "chemical_reference": {
+    "condition_components": [
+      {
+        "name": "2-propanol",
+        "smiles": "CC(C)O",
+        "sources": [
+          {
+            "locator": "CSV line 2, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "formulation_and_role": "unknown",
+        "name": "hydrogen chloride structure",
+        "smiles": "Cl",
+        "sources": [
+          {
+            "locator": "CSV line 4, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "diethyl ether",
+        "smiles": "CCOCC",
+        "sources": [
+          {
+            "locator": "#/0/candidates/2/reagents/CCOCC",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "ethanol",
+        "smiles": "CCO",
+        "sources": [
+          {
+            "locator": "CSV line 3, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "name": "tetrabutylammonium iodide (TBAI)",
+        "smiles": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+        "sources": [
+          {
+            "locator": "#/1/candidates/0/reagents/CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "N,N-dimethylformamide (DMF)",
+        "smiles": "CN(C)C=O",
+        "sources": [
+          {
+            "locator": "CSV line 17, column solvent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "potassium carbonate",
+        "smiles": "O=C(O[K])O[K]",
+        "sources": [
+          {
+            "locator": "#/1/candidates/0/reagents/O=C(O[K])O[K]",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "water",
+        "smiles": "O",
+        "sources": [
+          {
+            "locator": "#/1/candidates/1/reagents/O",
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          }
+        ]
+      },
+      {
+        "name": "potassium carbonate",
+        "smiles": "O=C([O-])[O-].[K+].[K+]",
+        "sources": [
+          {
+            "locator": "CSV line 17, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          }
+        ]
+      },
+      {
+        "name": "dichloromethane (DCM)",
+        "smiles": "ClCCl",
+        "sources": [
+          {
+            "locator": "CSV line 19, column reagent1",
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "pyridine",
+        "smiles": "c1ccncc1",
+        "sources": [
+          {
+            "locator": "CSV line 3, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "triethylamine",
+        "smiles": "CCN(CC)CC",
+        "sources": [
+          {
+            "locator": "CSV line 2, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "original_source": {
+              "locator": "line 29",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "ethyl acetate",
+        "smiles": "CCOC(C)=O",
+        "sources": [
+          {
+            "locator": "#/1/candidates/1/reagents/CCOC(C)=O",
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        ]
+      },
+      {
+        "name": "dimethyl sulfoxide (DMSO)",
+        "smiles": "CS(C)=O",
+        "sources": [
+          {
+            "locator": "CSV line 18, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "acetonitrile",
+        "smiles": "CC#N",
+        "sources": [
+          {
+            "locator": "CSV line 19, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "N,N-diisopropylethylamine (DIPEA)",
+        "smiles": "CCN(C(C)C)C(C)C",
+        "sources": [
+          {
+            "locator": "CSV line 19, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "original_source": {
+              "locator": "line 19",
+              "path": "targets/gefitinib/research/002/condition-property-review.md",
+              "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+            },
+            "path": "targets/gefitinib/research/literature/condition-property-review.md",
+            "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+          }
+        ]
+      },
+      {
+        "name": "1,4-dioxane",
+        "smiles": "C1COCCO1",
+        "sources": [
+          {
+            "locator": "CSV line 32, column solvent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "tripotassium phosphate",
+        "smiles": "O=P(O[K])(O[K])O[K]",
+        "sources": [
+          {
+            "locator": "#/2/candidates/0/reagents/O=P(O[K])(O[K])O[K]",
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        ]
+      },
+      {
+        "name": "copper(I) iodide representation",
+        "smiles": "[Cu]I",
+        "sources": [
+          {
+            "locator": "CSV line 33, column catalyst1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          {
+            "locator": "#/2/candidates/0/reagents/[Cu]I",
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          }
+        ]
+      },
+      {
+        "identity_interpretation": "unresolved; retain exact token",
+        "name": null,
+        "smiles": "I[Cu]I",
+        "sources": [
+          {
+            "locator": "CSV line 32, column catalyst1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      },
+      {
+        "name": "(1R,2R)-cyclohexane-1,2-diamine",
+        "smiles": "N[C@@H]1CCCC[C@H]1N",
+        "sources": [
+          {
+            "locator": "CSV line 32, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ],
+        "structure_validation": {
+          "cip": [
+            "R",
+            "R"
+          ],
+          "inchi_key": "SSJXIUAHEKJCMH-PHDIDXHHSA-N",
+          "rdkit_version": "2026.03.6"
+        }
+      },
+      {
+        "name": "N,N'-dimethylethane-1,2-diamine",
+        "smiles": "CNCCNC",
+        "sources": [
+          {
+            "locator": "CSV line 34, column reagent1",
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "chemical_reference": {
+    "reaction_figures": [
+      {
+        "image": "targets/gefitinib/figures/step-01.png",
+        "product_after_arrow_smiles": [
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+        ],
+        "reactants_left_to_right_smiles": [
+          "Nc1ccc(F)c(Cl)c1",
+          "COc1cc2ncnc(Cl)c2cc1O"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/0/reaction_smiles",
+            "original_source": {
+              "locator": "/selected_route/steps/0/reaction_smiles",
+              "path": "targets/gefitinib/context/solar-context.json",
+              "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+            },
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+          },
+          {
+            "locator": "/steps/0",
+            "original_source": {
+              "locator": "/steps/0",
+              "path": "targets/gefitinib/figures/manifest.json",
+              "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+            },
+            "path": "targets/gefitinib/figures/manifest.json",
+            "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/gefitinib/figures/step-01.png",
+            "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+          }
+        ],
+        "step": "G1",
+        "step_id": "gefitinib:route-0.root.r0.m1.r0"
+      },
+      {
+        "image": "targets/gefitinib/figures/step-02.png",
+        "product_after_arrow_smiles": [
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "ClCCCN1CCOCC1",
+          "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/1/reaction_smiles",
+            "original_source": {
+              "locator": "/selected_route/steps/1/reaction_smiles",
+              "path": "targets/gefitinib/context/solar-context.json",
+              "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+            },
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+          },
+          {
+            "locator": "/steps/1",
+            "original_source": {
+              "locator": "/steps/1",
+              "path": "targets/gefitinib/figures/manifest.json",
+              "sha256": "7da33911c934f68990f5b7ef49a1da9a29c6fdd13f94336d8836f887009a19c5"
+            },
+            "path": "targets/gefitinib/figures/manifest.json",
+            "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/gefitinib/figures/step-02.png",
+            "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+          }
+        ],
+        "step": "G2",
+        "step_id": "gefitinib:route-0.root.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-01.png",
+        "product_after_arrow_smiles": [
+          "CC(=O)NC[C@H]1CNC(=O)O1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "CC(=O)OC(C)=O",
+          "NC[C@H]1CNC(=O)O1"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/0/reaction_smiles",
+            "original_source": {
+              "locator": "/selected_route/steps/0/reaction_smiles",
+              "path": "targets/linezolid/context/solar-context.json",
+              "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+            },
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          },
+          {
+            "locator": "/steps/0",
+            "original_source": {
+              "locator": "/steps/0",
+              "path": "targets/linezolid/figures/manifest.json",
+              "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+            },
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-01.png",
+            "sha256": "fcea70ba5ea758917fdfd6c2379b352c0e44104e71e1e036a7e165783c8dc2bf"
+          }
+        ],
+        "step": "L1",
+        "step_id": "linezolid:route-0.root.r0.m0.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-02.png",
+        "product_after_arrow_smiles": [
+          "Fc1cc(Br)ccc1N1CCOCC1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "C1COCCN1",
+          "Fc1ccc(Br)cc1F"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/1/reaction_smiles",
+            "original_source": {
+              "locator": "/selected_route/steps/1/reaction_smiles",
+              "path": "targets/linezolid/context/solar-context.json",
+              "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+            },
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          },
+          {
+            "locator": "/steps/1",
+            "original_source": {
+              "locator": "/steps/1",
+              "path": "targets/linezolid/figures/manifest.json",
+              "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+            },
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-02.png",
+            "sha256": "4645a81bfad2f8c1e0f7aa7d4add442abf7c9b27ed7c641017c6fb95ddc9ffa3"
+          }
+        ],
+        "step": "L2",
+        "step_id": "linezolid:route-0.root.r0.m1.r0"
+      },
+      {
+        "image": "targets/linezolid/figures/step-03.png",
+        "product_after_arrow_smiles": [
+          "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1"
+        ],
+        "reactants_left_to_right_smiles": [
+          "CC(=O)NC[C@H]1CNC(=O)O1",
+          "Fc1cc(Br)ccc1N1CCOCC1"
+        ],
+        "sources": [
+          {
+            "locator": "/selected_route/steps/2/reaction_smiles",
+            "original_source": {
+              "locator": "/selected_route/steps/2/reaction_smiles",
+              "path": "targets/linezolid/context/solar-context.json",
+              "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+            },
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          },
+          {
+            "locator": "/steps/2",
+            "original_source": {
+              "locator": "/steps/2",
+              "path": "targets/linezolid/figures/manifest.json",
+              "sha256": "ee8c7c0e5340ec11c1b0c79d7d570cd22873a26d577c3893126c5b643a2cc8c5"
+            },
+            "path": "targets/linezolid/figures/manifest.json",
+            "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f"
+          },
+          {
+            "locator": "entire PNG; left-to-right reactant order before the arrow",
+            "path": "targets/linezolid/figures/step-03.png",
+            "sha256": "0e950623cecbf2e2069bc077fefea3f5178c0be64ed41231295da1896b09c4cc"
+          }
+        ],
+        "step": "L3",
+        "step_id": "linezolid:route-0.root.r0"
+      }
+    ]
+  }
+}

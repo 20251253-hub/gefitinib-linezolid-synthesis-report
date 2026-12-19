@@ -1,0 +1,16 @@
+{
+  "target_substituent_positions": {
+    "gefitinib": {
+      "quinazoline_C4": "anilino group",
+      "quinazoline_C6": "O-(3-morpholinopropyl)",
+      "quinazoline_C7": "methoxy",
+      "source": "gefitinib_context"
+    },
+    "linezolid": {
+      "C5_stereochemistry": "S",
+      "oxazolidinone_C5": "acetamidomethyl side chain",
+      "oxazolidinone_N3": "aryl group",
+      "source": "linezolid_context"
+    }
+  }
+}

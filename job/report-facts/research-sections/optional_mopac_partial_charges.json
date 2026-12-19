@@ -1,0 +1,40 @@
+{
+  "optional_mopac_partial_charges": {
+    "formal_charge_e": 0,
+    "geometry_converged": true,
+    "gradient_cutoff": 1.0,
+    "gradient_norm": 0.94135,
+    "interpretation_limit": "These fractional partial charges are distinct from formal charges and from the pKa routine's reparameterized charges. They do not establish DMF acidity, N/O selectivity, or a kinetic barrier.",
+    "locator": "lines 3-14",
+    "method": "MOPAC 23.2.5, one-conformer PM6, aqueous COSMO epsilon 78.4",
+    "output_relationship": "The ordinary PM6 charges O22 -0.448498 e and H33 +0.340732 e and the pKa value 8.167 are reported in the same saved phenol-pka.out output. A separate MOPAC execution for these two ordinary partial charges is not established by these records. This does not describe the internal calculation sequence or the separate charged-site diagnostic.",
+    "partial_charge_table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+    "partial_charges": [
+      {
+        "atom_one_based": 22,
+        "charge_e": -0.448498,
+        "element": "O",
+        "raw_line": 395
+      },
+      {
+        "atom_one_based": 33,
+        "charge_e": 0.340732,
+        "element": "H",
+        "raw_line": 406
+      }
+    ],
+    "phenolic_oh_pka": 8.167,
+    "raw_locators": {
+      "charge_table": 371,
+      "formal_charge": 22,
+      "gradient_convergence": 218,
+      "pka": 249
+    },
+    "raw_source": "mopac_raw",
+    "source": "mopac",
+    "step": "G2",
+    "structure_inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+    "structure_role": "neutral phenolic intermediate",
+    "target": "gefitinib"
+  }
+}

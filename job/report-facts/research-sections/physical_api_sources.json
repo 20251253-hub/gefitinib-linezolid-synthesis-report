@@ -1,0 +1,15 @@
+{
+  "physical_api_sources": {
+    "acetic_anhydride_bp_source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4",
+    "acetic_anhydride_vp_source": "https://www.osha.gov/sites/default/files/methods/osha-102.pdf",
+    "linezolid_mp": {
+      "primary": "US5688792A Example5 step7",
+      "url": "https://patents.google.com/patent/US5688792A/en",
+      "value_c": [
+        181.5,
+        182.5
+      ]
+    },
+    "source": "properties"
+  }
+}

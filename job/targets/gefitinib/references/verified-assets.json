@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "kind": "derived_local_verification_inventory",
+  "as_of_date_kst": "2026-12-01",
+  "scope": "Setup reference derived from observed Windows x64 CPU environments, local verification records and public upstream sources. This is not an original run manifest, dependency lockfile or clean-install validation.",
+  "fresh_install_verified": false,
+  "checksum_convention": "SHA-256 refers to the stored bytes described by each entry. A publisher checksum or partial remote comparison is identified separately.",
+  "environments": {
+    "aizynthfinder": {
+      "python": "3.12.10",
+      "packages": {
+        "aizynthfinder": "4.4.1",
+        "dask": "2024.8.2",
+        "networkx": "2.8.8",
+        "numpy": "1.26.4",
+        "onnxruntime": "1.23.2",
+        "pandas": "2.3.3",
+        "psutil": "7.2.2",
+        "pyyaml": "6.0.3",
+        "rdchiral": "1.1.0",
+        "rdkit": "2023.9.6",
+        "requests": "2.34.2",
+        "tables": "3.11.1"
+      }
+    },
+    "parrot": {
+      "python": "3.8.20",
+      "packages": {
+        "altair": "4.2.0",
+        "datasets": "2.8.0",
+        "fsspec": "2022.11.0",
+        "gdown": "5.2.0",
+        "huggingface-hub": "0.11.1",
+        "numpy": "1.21.6",
+        "pandarallel": "1.6.3",
+        "pandas": "1.3.5",
+        "protobuf": "3.20.1",
+        "pyarrow": "10.0.1",
+        "pyyaml": "6.0.3",
+        "rdkit": "2023.9.6",
+        "rxnfp": "0.1.0",
+        "scikit-learn": "0.23.1",
+        "scipy": "1.4.1",
+        "simpletransformers": "0.63.6",
+        "streamlit": "1.16.0",
+        "tokenizers": "0.12.1",
+        "torch": "1.13.1",
+        "transformers": "4.18.0",
+        "wandb": "0.13.7"
+      }
+    },
+    "askcos_v2": {
+      "python": "3.11.18",
+      "packages": {
+        "h5py": "3.16.0",
+        "keras": "2.15.0",
+        "numpy": "1.26.4",
+        "protobuf": "4.25.9",
+        "rdkit": "2023.9.6",
+        "scipy": "1.11.4",
+        "tensorflow": "2.15.1",
+        "tensorflow-intel": "2.15.1"
+      }
+    },
+    "yield_bert": {
+      "python": "3.8.20",
+      "packages": {
+        "numpy": "1.21.6",
+        "openpyxl": "3.1.5",
+        "pandas": "1.3.5",
+        "rdkit": "2023.9.6",
+        "rxn-yields": "0.0.1",
+        "rxnfp": "0.0.7",
+        "simpletransformers": "0.34.4",
+        "tokenizers": "0.7.0",
+        "torch": "1.5.1+cpu",
+        "transformers": "2.11.0",
+        "wandb": "0.9.1"
+      }
+    },
+    "drfp_rf": {
+      "python": "3.12.10",
+      "packages": {
+        "drfp": "0.3.7",
+        "joblib": "1.6.0",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "rdkit": "2026.9.1",
+        "scikit-learn": "1.7.2",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.7.0"
+      }
+    }
+  },
+  "models": {
+    "aizynthfinder": {
+      "environment_id": "aizynthfinder",
+      "source_revision": "9859f5bc6c04c342b828aff20001504c238d7ac1",
+      "package_url": "https://pypi.org/project/aizynthfinder/4.4.1/",
+      "download_source": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/tools/download_public_data.py#L10-L35",
+      "license_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/LICENSE",
+      "observed_onnx_provider": "CPUExecutionProvider",
+      "assets": [
+        {
+          "role": "expansion_model",
+          "name": "uspto_model.onnx",
+          "download_url": "https://zenodo.org/records/7797465/files/uspto_model.onnx?download=1",
+          "size_bytes": 91518243,
+          "sha256": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+          "publisher_md5": "b466a436b6a8eceaba8c14ef5e2a88c8",
+          "publisher_metadata_url": "https://zenodo.org/api/records/7797465",
+          "publisher_record_license": "CC-BY-4.0",
+          "verification": "local_sha256_matches_run_manifest_size_and_md5_match_publisher_metadata"
+        },
+        {
+          "role": "templates",
+          "name": "uspto_unique_templates.csv.gz",
+          "download_url": "https://zenodo.org/records/7341155/files/uspto_unique_templates.csv.gz?download=1",
+          "size_bytes": 3313598,
+          "sha256": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+          "publisher_md5": "e8fb29d4dcd54073658000e212b7845a",
+          "publisher_metadata_url": "https://zenodo.org/api/records/7341155",
+          "publisher_record_license": "CC-BY-4.0",
+          "verification": "local_sha256_matches_run_manifest_size_and_md5_match_publisher_metadata"
+        },
+        {
+          "role": "filter_model",
+          "name": "uspto_filter_model.onnx",
+          "download_url": "https://zenodo.org/records/7797465/files/uspto_filter_model.onnx?download=1",
+          "size_bytes": 16788859,
+          "sha256": "ad29aa32bdfcbe37065045546493806cf04899c55386c438905d83fb14bb6320",
+          "publisher_md5": "ab0df54b62a0aeceecd68051f8dc3f2e",
+          "publisher_metadata_url": "https://zenodo.org/api/records/7797465",
+          "publisher_record_license": "CC-BY-4.0",
+          "verification": "local_sha256_matches_run_manifest_size_and_md5_match_publisher_metadata"
+        },
+        {
+          "role": "stock",
+          "name": "zinc_stock.hdf5",
+          "download_url": "https://ndownloader.figshare.com/files/23086469",
+          "size_bytes": 663232280,
+          "sha256": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d",
+          "publisher_md5": "00de71724ec1d4a8463c1b0d8a5d0941",
+          "publisher_metadata_url": "https://api.figshare.com/v2/articles/12334577",
+          "publisher_record_license": "MIT (Figshare record)",
+          "verification": "local_sha256_matches_run_manifest_size_and_md5_match_publisher_metadata"
+        }
+      ]
+    },
+    "parrot_uspto_condition": {
+      "environment_id": "parrot",
+      "source_revision": "0fb2325567e21011589641544e32427c8244e2a9",
+      "download_source": "https://github.com/wangxr0526/Parrot/blob/0fb2325567e21011589641544e32427c8244e2a9/README.md#L60-L74",
+      "license_url": "https://github.com/wangxr0526/Parrot/blob/0fb2325567e21011589641544e32427c8244e2a9/LICENSE",
+      "checkpoint_or_dataset_redistribution_license_verified": false,
+      "assets": [
+        {
+          "role": "checkpoint_archive",
+          "name": "Parrot_train_in_USPTO_Condition_enhance.zip",
+          "download_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "size_bytes": 100979102,
+          "sha256": "ecd8d06cf76a66f8d59cc0259d90f9a8083f0851ff693fda4d09554b8b35610c",
+          "verification": "local_sha256_remote_size_zip_directory_and_last_65536_bytes_match"
+        },
+        {
+          "role": "label_mapping_source_archive",
+          "name": "USPTO_condition_final.zip",
+          "download_url": "https://drive.google.com/uc?id=1aX70qzZrJ9TZ9KpqnvUVR8WBxiTwXOsI",
+          "size_bytes": 535725467,
+          "verification": "remote_size_from_range_response_full_archive_sha256_unverified"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "pytorch_model.bin",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/pytorch_model.bin",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/pytorch_model.bin",
+          "size_bytes": 40247861,
+          "sha256": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared",
+          "publisher_zip_crc32": "80f1f160"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "config.json",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/config.json",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/config.json",
+          "size_bytes": 20881,
+          "sha256": "8c5bf2b88086ae435cfb6fe276eaf1802bdd46fe97da18310abcd85f94101091",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "model_args.json",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/model_args.json",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/model_args.json",
+          "size_bytes": 3206,
+          "sha256": "274677187cb6646af7ab980d68c09312525d1162b06d4bd5ac52e8818a7a7ef0",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "vocab.txt",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/vocab.txt",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/vocab.txt",
+          "size_bytes": 2159,
+          "sha256": "376446c56a4b09c80fd716aacd3e191320e405e3b463863ab7e28af9bf252b45",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "special_tokens_map.json",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/special_tokens_map.json",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/special_tokens_map.json",
+          "size_bytes": 112,
+          "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared"
+        },
+        {
+          "role": "checkpoint_member",
+          "name": "tokenizer_config.json",
+          "install_path_in_upstream_checkout": "outputs/Parrot_train_in_USPTO_Condition_enhance/tokenizer_config.json",
+          "archive_url": "https://drive.google.com/uc?id=1gFV2KdVKaLCTeb3nrzopyYHXbM0G_cr_",
+          "archive_member": "Parrot_train_in_USPTO_Condition_enhance/tokenizer_config.json",
+          "size_bytes": 421,
+          "sha256": "bf72b6c92f7c94460222457a6b71d9ac3fff17b12c7675745ba1db1785e369f1",
+          "verification": "local_sha256_matches_run_manifest_remote_zip_directory_compared"
+        },
+        {
+          "role": "label_mapping",
+          "name": "USPTO_condition_alldata_idx.pkl",
+          "install_path_in_upstream_checkout": "dataset/source_dataset/USPTO_condition_final/USPTO_condition_alldata_idx.pkl",
+          "archive_url": "https://drive.google.com/uc?id=1aX70qzZrJ9TZ9KpqnvUVR8WBxiTwXOsI",
+          "archive_member": "USPTO_condition_final/USPTO_condition_alldata_idx.pkl",
+          "size_bytes": 9660,
+          "sha256": "aa8c4327b7a3729039cdba40e58ed51243a430f9f10aea67a2be552c0ce899f4",
+          "verification": "remote_range_extracted_member_matches_local_and_run_manifest_sha256"
+        }
+      ]
+    },
+    "askcos_v2_fp_small": {
+      "environment_id": "askcos_v2",
+      "source_revision": "6c5155f5e09e94b2da0d9f29ba2cd0bb91fb72f4",
+      "checkpoint_id": "fp-small-20191118",
+      "download_source": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender/-/blob/6c5155f5e09e94b2da0d9f29ba2cd0bb91fb72f4/scripts/download_trained_models.sh#L12-19",
+      "license_url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender/-/blob/6c5155f5e09e94b2da0d9f29ba2cd0bb91fb72f4/LICENSE",
+      "weights_license_statement": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender/-/blob/6c5155f5e09e94b2da0d9f29ba2cd0bb91fb72f4/README.md#L2",
+      "archive": {
+        "name": "v2.tar.gz",
+        "download_instructions_url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender/-/blob/6c5155f5e09e94b2da0d9f29ba2cd0bb91fb72f4/scripts/download_trained_models.sh#L12-19",
+        "size_bytes": 2233152940,
+        "sha256": "128fa5ef4a03f7bae971c1b72be563dfe3c8b7f0636c46a873d7b1d6431e82bc",
+        "verification": "local_sha256_matches_download_record_remote_size_and_last_65536_bytes_match"
+      },
+      "selected_archive_prefixes": [
+        "v2/stage0/",
+        "v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/",
+        "v2/stage2/50_temperature_regression_fp_baseline_fp2048/",
+        "v2/stage3/50_amount_regression_fp_baseline_fp2048/",
+        "v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/"
+      ],
+      "selected_extracted_size_bytes": 1910042450,
+      "assets": [
+        {
+          "archive_member": "v2/stage0/feature-statistics-final-s-natom50.pickle",
+          "size_bytes": 822,
+          "sha256": "d9d7b41ef821bdc3524e819e04c57fa21a8dac565c3e667c5bbc693c1ec4833a",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage0/reagent_conv_rules.json",
+          "size_bytes": 11063,
+          "sha256": "a9bed7a50c2f4992d036998e0196a8ca30a8cc677451d7282f23059f73a27005",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage0/reagents_list_minocc100.json",
+          "size_bytes": 27640,
+          "sha256": "e4764a9f3db404b5e9d74bc0df8da90594a3091eddc31b8446dd0366fa7a66c6",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/saved_model.pb",
+          "size_bytes": 296745,
+          "sha256": "b8d1aa1304583eecb6b1572405ef7636e9fd2877d515e0530e02feadc47ee459",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001",
+          "size_bytes": 667803299,
+          "sha256": "0a10eaec63f62d201278a2bb8047e8a1fdaa7ae03bad47990578a5d786ceb12e",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage1/fp_multicategorical_50_input_reagents_fplength2048_fpradius3/model-densegraph-04-4.27.hdf5.final-tf.20191118/variables/variables.index",
+          "size_bytes": 3730,
+          "sha256": "c15962169c133bd33ba191e9ac25ab8152450de975e5d7c5de51de8b19dde864",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/saved_model.pb",
+          "size_bytes": 279274,
+          "sha256": "ca2e4d981d337bf190514424f58d9a0d5ed629e25e0363e9978fa8cb36a4dfb3",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001",
+          "size_bytes": 529071089,
+          "sha256": "18ee027284e3c7ef8fe70623be075d70c6a13f99ddefa598a9d5f57c62873959",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage2/50_temperature_regression_fp_baseline_fp2048/model-densegraph-40-0.02.hdf5.final-tf.20191118/variables/variables.index",
+          "size_bytes": 3718,
+          "sha256": "3f13b02b796945405603092180ac76d40745d664e6bb5fd6ad79ebac82e706a5",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/saved_model.pb",
+          "size_bytes": 365529,
+          "sha256": "da01b08013a7c1c783179d4c797ec9be82d5095c5f6365ecf4fad079ae5e525d",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001",
+          "size_bytes": 44079147,
+          "sha256": "b67f8b5d2bf19789581b052a5d4ce1c5c6d02b5758333a4797e2c6f5b83ffe93",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_reactant_regression_fp_baseline_fp2048_dense512/model-densegraph-04-0.05.hdf5.final-tf.20191118/variables/variables.index",
+          "size_bytes": 1915,
+          "sha256": "c40a3ca9f1802a97f70c9ad5fccd6b276a8da79aa2eca9d85ae7500d66b411de",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/saved_model.pb",
+          "size_bytes": 290946,
+          "sha256": "7c4187275584e5b0fc8b369c6c29d293a080cc6d8d2cc7f8cb6f3c74638d7151",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/variables/variables.data-00000-of-00001",
+          "size_bytes": 667803595,
+          "sha256": "0317c31f1b7c5b99ae31f23f6f8b77407a0ddb9daa7509c362aba5bd53c9ab2e",
+          "verification": "local_extracted_asset_manifest_sha256"
+        },
+        {
+          "archive_member": "v2/stage3/50_amount_regression_fp_baseline_fp2048/model-densegraph-48-0.00.hdf5.final-tf.20191118/variables/variables.index",
+          "size_bytes": 3938,
+          "sha256": "ec2b5cba0493f7b6acec6767cd487ff96168f605d6694093446e2ec151b7f7d3",
+          "verification": "local_extracted_asset_manifest_sha256"
+        }
+      ]
+    },
+    "yield_bert_uspto": {
+      "environment_id": "yield_bert",
+      "source_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "checkpoint_id": "uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2",
+      "checkpoint_url": "https://github.com/rxn4chemistry/rxn_yields/tree/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2",
+      "license_url": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/LICENSE",
+      "assets": [
+        {
+          "role": "runner_checkpoint_file",
+          "name": "pytorch_model.bin",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2/pytorch_model.bin",
+          "size_bytes": 26749031,
+          "sha256": "09b0e7d29dfc6745c4b44dd818f8947dbe2ce83dd82dbf14f1bf65b2bab13f1f",
+          "git_blob_sha1": "719e9f8005295723fba1647cb87334ffaa734d77",
+          "verification": "local_download_record_at_pinned_upstream_blob"
+        },
+        {
+          "role": "runner_checkpoint_file",
+          "name": "config.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2/config.json",
+          "size_bytes": 547,
+          "sha256": "0016d8b032186bf307c9df89db3d2a8885137c81f4bdf2843f5cdb836d6aaa02",
+          "git_blob_sha1": "988251106436393503882c4bd9db29dec48741eb",
+          "verification": "local_download_record_at_pinned_upstream_blob"
+        },
+        {
+          "role": "runner_checkpoint_file",
+          "name": "model_args.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2/model_args.json",
+          "size_bytes": 1709,
+          "sha256": "0662d4c634dc2cc1335569796fabe23b1d8f08ba705d69c933d192bc17e1b666",
+          "git_blob_sha1": "bacb66c5dfa6cb0fce3077e87f938fc47d6ce847",
+          "verification": "local_download_record_at_pinned_upstream_blob"
+        },
+        {
+          "role": "runner_checkpoint_file",
+          "name": "vocab.txt",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2/vocab.txt",
+          "size_bytes": 3525,
+          "sha256": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd",
+          "git_blob_sha1": "aef4e92087b2a4ea91420f38ba938e7ead9f4dbd",
+          "verification": "local_download_record_at_pinned_upstream_blob"
+        }
+      ],
+      "training_split": {
+        "name": "milligram_train_random_split.tsv",
+        "upstream_relative_path": "data/uspto/milligram_train_random_split.tsv",
+        "download_url": "https://ibm.ent.box.com/index.php?rm=box_download_shared_file&shared_name=p08w6nysh4ua0nqie04qnspe0unri0ll&file_id=f_683197754004",
+        "public_file_page_url": "https://ibm.ent.box.com/v/uspto-yields-data/file/683197754004",
+        "size_bytes": 42758932,
+        "sha256": "b9209e815d69d2bd20bf64974fa4f0b7eb5fca5404bcfae509938a4d76ee434c",
+        "verification": "full_public_training_file_streamed_and_hashed"
+      },
+      "test_split": {
+        "name": "milligram_test_random_split.tsv",
+        "upstream_relative_path": "data/uspto/milligram_test_random_split.tsv",
+        "source_name": "yields_below_200622.tsv",
+        "source_folder_url": "https://ibm.ent.box.com/v/uspto-yields-data",
+        "source_size_bytes": 181079897,
+        "row_filter": "random_split == 'test'",
+        "preprocessing_url": "https://rxn4chemistry.github.io/rxn_yields/uspto_data_exploration/#prepare-the-data",
+        "verification": "publisher_preprocessing_inspected_generated_test_file_not_verified"
+      },
+      "normalization": {
+        "training_rows": 241632,
+        "training_label_scale": [
+          0,
+          1
+        ],
+        "training_mean": 0.5682449635048635,
+        "training_sample_std": 0.2665823839605277,
+        "ddof": 1,
+        "percent_from_output": "100 * (z * training_sample_std + training_mean)",
+        "training_source_url": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py#L90-L99"
+      }
+    },
+    "yield_bert_bh_control": {
+      "environment_id": "yield_bert",
+      "source_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "checkpoint_id": "FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "checkpoint_url": "https://github.com/rxn4chemistry/rxn_yields/tree/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "evaluation_url": "https://rxn4chemistry.github.io/rxn_yields/results_evaluation_of_buchwald_hartwig_yields_prediction/",
+      "license_url": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/LICENSE",
+      "reference_sheet": "FullCV_01",
+      "reference_row_zero_based": 2768,
+      "assets": [
+        {
+          "role": "checkpoint_file",
+          "name": "pytorch_model.bin",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/pytorch_model.bin",
+          "size_bytes": 26748635,
+          "sha256": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+          "git_blob_sha1": "333e53dcd202ea6bdae161de385e995f7f42479e",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob"
+        },
+        {
+          "role": "checkpoint_file",
+          "name": "config.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/config.json",
+          "size_bytes": 547,
+          "sha256": "63ca5bb5c99914e7361389684a582970fad5e798d0f97395d69223baa518e36f",
+          "git_blob_sha1": "dfe222fc076148ca514c7692c1d05bbf2909fe80",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob",
+          "local_windows_checkout": {
+            "size_bytes": 573,
+            "sha256": "2e6349a3db30283ec707fbc2b1f6359c04a35530cff2fea38f3b56d48648b777"
+          }
+        },
+        {
+          "role": "checkpoint_file",
+          "name": "model_args.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/model_args.json",
+          "size_bytes": 1782,
+          "sha256": "d86d59c08f7ec7f2bdf022f9456b8e98efe6f6dc807f63e2eacefc3e9e6ad1b8",
+          "git_blob_sha1": "237dc117e197941072086ef09efb9066fe17057b",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob"
+        },
+        {
+          "role": "checkpoint_file",
+          "name": "vocab.txt",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/vocab.txt",
+          "size_bytes": 3525,
+          "sha256": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd",
+          "git_blob_sha1": "aef4e92087b2a4ea91420f38ba938e7ead9f4dbd",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob",
+          "local_windows_checkout": {
+            "size_bytes": 4116,
+            "sha256": "99e9ad4949844c56205ed51dc62edaecb69787d63c6c74d607116c93eb2a5738"
+          }
+        },
+        {
+          "role": "checkpoint_file",
+          "name": "special_tokens_map.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/special_tokens_map.json",
+          "size_bytes": 112,
+          "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+          "git_blob_sha1": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob"
+        },
+        {
+          "role": "checkpoint_file",
+          "name": "tokenizer_config.json",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10/tokenizer_config.json",
+          "size_bytes": 44,
+          "sha256": "b5b2e89ec50e3dd87bb0d0193ebfc353fa2788c54cca663b7f2d3e6c6ff647f6",
+          "git_blob_sha1": "5c24c1ba238514cd80bc8f5b0f93b6280c02b68a",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob"
+        },
+        {
+          "role": "control_workbook",
+          "name": "Dreher_and_Doyle_input_data.xlsx",
+          "download_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+          "size_bytes": 2134762,
+          "sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+          "git_blob_sha1": "36487d7ed4f9d5c0d24d3684d7a219a75be5e64f",
+          "verification": "local_bytes_verified_against_pinned_upstream_git_blob"
+        }
+      ]
+    },
+    "drfp_az_rf": {
+      "environment_id": "drfp_rf",
+      "dataset_revision": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+      "assets": [
+        {
+          "role": "benchmark_input",
+          "name": "az_no_rdkit.csv",
+          "download_url": "https://raw.githubusercontent.com/reymond-group/drfp/f3b713446a3c869d56d1f40ae4884e5ade796c83/data/az/az_no_rdkit.csv",
+          "size_bytes": 462767,
+          "sha256": "885a4b9e880ca5f88880d2ba43d4b81d468af8040ff2f20136dbc4539414b551",
+          "verification": "full_public_file_size_and_sha256_match_local_run_manifest"
+        }
+      ],
+      "replay_scope": "Prior local benchmark runner, saved forest and row-level evidence are outside this distribution."
+    }
+  }
+}

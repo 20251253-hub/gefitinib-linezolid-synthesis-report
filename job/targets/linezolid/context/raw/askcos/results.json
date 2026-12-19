@@ -1,0 +1,137 @@
+[
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m0.r0",
+    "reaction_smiles": "CC(=O)OC(C)=O.NC[C@H]1CNC(=O)O1>>CC(=O)NC[C@H]1CNC(=O)O1",
+    "status": "success",
+    "candidates": [
+      {
+        "reagents_score": 0.08953845240261815,
+        "temperature": 295.9920273005962,
+        "reagents": {
+          "c1ccncc1": 19.374536514282227
+        },
+        "reactants": {
+          "CC(=O)OC(C)=O": 1.3185324668884277,
+          "NC[C@H]1CNC(=O)O1": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.030850931326462907,
+        "temperature": 293.7347631275654,
+        "reagents": {
+          "O": 203.02801513671875,
+          "c1ccncc1": 18.122440338134766
+        },
+        "reactants": {
+          "CC(=O)OC(C)=O": 1.3401083946228027,
+          "NC[C@H]1CNC(=O)O1": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.029983671217432704,
+        "temperature": 286.124921965599,
+        "reagents": {
+          "ClCCl": 51.263084411621094,
+          "CCN(CC)CC": 1.4667731523513794
+        },
+        "reactants": {
+          "CC(=O)OC(C)=O": 1.2090542316436768,
+          "NC[C@H]1CNC(=O)O1": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m1.r0",
+    "reaction_smiles": "C1COCCN1.Fc1ccc(Br)cc1F>>Fc1cc(Br)ccc1N1CCOCC1",
+    "status": "success",
+    "candidates": [
+      {
+        "reagents_score": 0.009793153544331584,
+        "temperature": 366.3623567461967,
+        "reagents": {
+          "CN(C)C=O": 8.398552894592285,
+          "O": 239.4973602294922,
+          "O=C(O[K])O[K]": 1.0707499980926514
+        },
+        "reactants": {
+          "C1COCCN1": 1.996842861175537,
+          "Fc1ccc(Br)cc1F": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.009666870102418363,
+        "temperature": 407.9854067802429,
+        "reagents": {
+          "O": 245.30081176757812,
+          "CCOC(C)=O": 59.11628723144531,
+          "CS(C)=O": 20.406208038330078
+        },
+        "reactants": {
+          "C1COCCN1": 3.3255209922790527,
+          "Fc1ccc(Br)cc1F": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.005721559486086689,
+        "temperature": 413.2976394295692,
+        "reagents": {
+          "CCOC(C)=O": 87.14552307128906,
+          "CS(C)=O": 17.49325180053711
+        },
+        "reactants": {
+          "C1COCCN1": 3.421966075897217,
+          "Fc1ccc(Br)cc1F": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0",
+    "reaction_smiles": "CC(=O)NC[C@H]1CNC(=O)O1.Fc1cc(Br)ccc1N1CCOCC1>>CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "status": "success",
+    "candidates": [
+      {
+        "reagents_score": 0.07343502918883536,
+        "temperature": 365.95601533055304,
+        "reagents": {
+          "C1COCCO1": 50.701900482177734,
+          "O=P(O[K])(O[K])O[K]": 2.3440322875976562,
+          "[Cu]I": 0.23163166642189026
+        },
+        "reactants": {
+          "CC(=O)NC[C@H]1CNC(=O)O1": 1.1578519344329834,
+          "Fc1cc(Br)ccc1N1CCOCC1": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.060343833137011936,
+        "temperature": 361.76303690671915,
+        "reagents": {
+          "O=C(O[K])O[K]": 3.564330577850342,
+          "C1COCCO1": 49.62871551513672,
+          "[Cu]I": 0.22557592391967773
+        },
+        "reactants": {
+          "CC(=O)NC[C@H]1CNC(=O)O1": 1.1418641805648804,
+          "Fc1cc(Br)ccc1N1CCOCC1": 1.0
+        }
+      },
+      {
+        "reagents_score": 0.03911322456364971,
+        "temperature": 366.471927934885,
+        "reagents": {
+          "O=P(O[K])(O[K])O[K]": 2.444272041320801,
+          "[Cu]I": 0.2616554796695709
+        },
+        "reactants": {
+          "CC(=O)NC[C@H]1CNC(=O)O1": 1.1502306461334229,
+          "Fc1cc(Br)ccc1N1CCOCC1": 1.0
+        }
+      }
+    ]
+  }
+]

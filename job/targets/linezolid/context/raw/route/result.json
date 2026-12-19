@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at_utc": "2026-11-30T18:08:34.222515+00:00",
+  "runner": {
+    "bytes": 14710,
+    "sha256": "70c9aa1e2fec47ea9c7304d497213be66a9e8194c965b472e0396af26bbc2e55"
+  },
+  "input": {
+    "bytes": 321,
+    "sha256": "db4d338d4f1b4f67743e706410c0e4847aa4dd9c9dd04c1c25fd182d36baa3e5"
+  },
+  "stage": "finished",
+  "summary": {
+    "iterations": 100,
+    "search_seconds": 24.11164402961731,
+    "max_observed_transforms": 6,
+    "exported_routes": 14,
+    "exported_stock_solved_routes": 14,
+    "tree_stock_solved_terminal_nodes": 46
+  },
+  "return_code": 0,
+  "finished_at_utc": "2026-11-30T18:10:02.766158+00:00",
+  "elapsed_seconds": 88.532,
+  "warnings": [],
+  "artifacts": {
+    "effective.json": {
+      "bytes": 1172,
+      "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+    },
+    "input.json": {
+      "bytes": 321,
+      "sha256": "db4d338d4f1b4f67743e706410c0e4847aa4dd9c9dd04c1c25fd182d36baa3e5"
+    },
+    "routes.json": {
+      "bytes": 74712,
+      "sha256": "cc7cf0dc16b707c28f4d7fb76cb24603f105caec35789a53dadc0ccb368d0f8b"
+    },
+    "search-stats.json": {
+      "bytes": 164,
+      "sha256": "22221aa9540080f28e961d8a3b85f145f77cda79d848e2473c656d287f88ca9a"
+    },
+    "statistics.json": {
+      "bytes": 809,
+      "sha256": "9ce37748d1caae5be3135f01e9fe05cf4f68f2c05744316f463e50549809b145"
+    },
+    "target.json": {
+      "bytes": 274,
+      "sha256": "40a5713046b92e1a79e29938edaeba869e392040aab546abd458a7d683528a44"
+    }
+  }
+}

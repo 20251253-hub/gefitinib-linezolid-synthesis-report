@@ -1,0 +1,21 @@
+{
+  "source": "accessibility-probe.json",
+  "source_sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5",
+  "conformer_count": 5,
+  "selected_conformer": 4,
+  "all_mmff_converged": true,
+  "nearest_heavy_atom_indices": [
+    3,
+    4
+  ],
+  "distance_range_angstrom": [
+    1.7036480238174494,
+    2.8085934838343345
+  ],
+  "limitations": [
+    "Same arbitrary3Angstrom point definition for all conformers",
+    "Hydrogens are excluded from nearest-heavy-atom calculation",
+    "Not complete nucleophile steric overlap, no solvent or transition state",
+    "MMFF conformer energies are not reaction activation energies"
+  ]
+}

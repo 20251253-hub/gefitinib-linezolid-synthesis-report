@@ -1,0 +1,6 @@
+{
+  "url": "https://episuite.dev/api/download",
+  "sha256": "8e6237f32761bab2a3413b374655400d98c4ab83e6e701a2318a85dcc9b05642",
+  "bytes": 41392647,
+  "checksum_origin": "locally computed; matches independent same-session retrieval, not publisher signature"
+}

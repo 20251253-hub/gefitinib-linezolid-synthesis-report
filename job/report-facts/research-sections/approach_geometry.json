@@ -1,0 +1,90 @@
+{
+  "approach_geometry": {
+    "calculation_tool": "RDKit ETKDGv3/MMFF94 prepared the conformers. An independent coordinate-analysis script calculated the probe distances. BIOVIA Discovery Studio 2025 Visualizer rendered RDKit/MMFF conformer 4 in CPK and Stick styles.",
+    "conformer_distance_rows": [
+      {
+        "conformer_id": 3,
+        "nearest_other_heavy_atom_angstrom": 1.703648
+      },
+      {
+        "conformer_id": 4,
+        "nearest_other_heavy_atom_angstrom": 2.808593
+      }
+    ],
+    "discovery_studio_rendering": {
+      "rendered_conformer_id": 4,
+      "sources": [
+        {
+          "locator": "line 5",
+          "path": "targets/gefitinib/research/geometry/approach.md",
+          "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+        },
+        {
+          "locator": "/source, /source_sha256, /images",
+          "original_source": {
+            "locator": "/source, /source_sha256, /images",
+            "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+            "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+          },
+          "path": "targets/gefitinib/research/geometry/native-image-export.json",
+          "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+        }
+      ],
+      "styles": [
+        "CPK",
+        "Stick"
+      ]
+    },
+    "distance_definition": "virtual point to nearest other heavy atom",
+    "ds_comparison": "same conformer; CPK and Stick rendering",
+    "independent_distance_probe": {
+      "comparison_conformer_ids": [
+        3,
+        4
+      ],
+      "computed_conformer_count": 5,
+      "computed_conformer_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "molecular_form": "isolated neutral free base",
+      "sources": [
+        {
+          "locator": "/records, /method",
+          "original_source": {
+            "locator": "/records, /method",
+            "path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+            "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+          },
+          "path": "targets/gefitinib/research/geometry/accessibility-probe.json",
+          "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+        },
+        {
+          "locator": "line 7",
+          "path": "targets/gefitinib/research/geometry/approach.md",
+          "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+        }
+      ]
+    },
+    "optimizer": {
+      "actual_iterations_recorded": false,
+      "embedding": "ETKDGv3",
+      "force_field": "MMFF94",
+      "max_iterations_per_conformer": 1000,
+      "molecular_form": "isolated neutral free base",
+      "seed": 42,
+      "source": {
+        "locator": "line 3",
+        "path": "targets/gefitinib/research/geometry/approach.md",
+        "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+      }
+    },
+    "source": "approach_geometry",
+    "structure": "ClCCCN1CCOCC1",
+    "virtual_point": "3 Angstrom from reactive C2 opposite C2-to-Cl1 vector",
+    "virtual_point_formula": "P = C2 - 3 angstrom * (Cl1 - C2) / norm(Cl1 - C2); opposite chlorine, not toward chlorine"
+  }
+}

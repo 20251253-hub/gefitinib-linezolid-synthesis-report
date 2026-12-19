@@ -1,0 +1,12 @@
+| 단계 | 원문·위치 | 기질 관계 | 조건 | 결과·측정 범위 |
+| --- | --- | --- | --- | --- |
+| G1 | [원문](https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=88) Sousa §IV.3.4 |  | 2-propanol under reflux for 16 h | 페놀 중간체 21 분리 수율 93% · 457.5 mg (1.43 mmol) |
+| G1 | [원문](https://patents.google.com/patent/WO2008125867A2/en) WO2008125867A2 Example 1 |  | methanol reflux 6 h; HCl workup; toluene/methanol treatment; salt form unresolved | Formula I 고체 분리 수율 70% · 분리물의 염 형태 미확정 |
+| G2 | [원문](https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46) Sousa Table II.4 entry 1 |  | DMF, K2CO3, 80 °C, 24 h; 1.5 equiv 22, 2 equiv base | TLC 주생성물 할당 N,O-다이알킬화물(14′) · 분리 수율·정량 생성물 비율 미보고 |
+| G2 | [원문](https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46) Sousa Table II.4 entry 5 |  | tert-butanol reflux 24 h; 1.1 equiv 22; K2CO3 2 equiv | 게피티닙 분리 수율 70% · N,O-다이알킬화물(14′) 흔적 |
+| G2 | [원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/) Knesl et al. Molecules 2006 11(4), 286–297, compound 3, p 296 |  | DMF; K2CO3, 80 °C, 12 h, Ar | 게피티닙 29.5 g · 분리 수율 76% · HPLC 순도 >99% · 톨루엔 결정화 정제 |
+| G2 | [원문](https://patents.google.com/patent/WO2015188318A1/en) WO2015188318A1 Example 5 |  | DMF, K2CO3 2 equivalents, 85 C, 6 h, N2; salt precipitation and basification | 게피티닙 분리 수율 87% · 순도 96.7% |
+| G2 | [원문](https://patents.google.com/patent/WO2013180403A1/en) WO2013180403A1 Comparative Example 2-1 |  | DMF/K2CO3, approximately 80 C, approximately 5 h | 회수 분말 HPLC 조성(게피티닙 65%, N,O-다이알킬화물 30%) |
+| L1 | [원문](https://patents.google.com/patent/EP2899185B1/en) EP2899185B1 Example 25 |  | Aqueous HCl/DCM hydrolysis at room temperature; neutralize to about pH 7; add Ac2O at room temperature for 1 h; ethyl acetate recrystallization. Combined sequence, not current L1 alone. | 가수분해·아세틸화 2단계 리네졸리드 분리 수율 84% · 생성물 ee >98%(키랄 크로마토그래피) |
+| L2 | [원문](https://patents.google.com/patent/EP2899185B1/en) EP2899185B1 Example 16 |  | Reflux in morpholine; starting-material disappearance in a 29 h sample; acidification and ethanol recrystallization. Difluorobenzoic acid analogue, not current L2 substrate. | 디플루오로벤조산 유사체 반응의 생성물 분리 수율 77% · 29시간 시료의 출발물질 소실은 별도 관찰 |
+| L3 | [원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6) CN102850288A Example 1 [0021–0022] |  | CuI, K2CO3, (±)-1,2-cyclohexanediamine, 1,4-dioxane, N2, 110 °C, 20 h | 리네졸리드 1.31 g · 분리 수율 88% · 컬럼 크로마토그래피 정제 · 생성물 ee 미제공 |

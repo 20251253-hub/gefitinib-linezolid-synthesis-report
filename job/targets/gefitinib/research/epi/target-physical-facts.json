@@ -1,0 +1,125 @@
+{
+  "target_physical_properties": {
+    "method": {
+      "tool": "EPI Suite CLI",
+      "version": "1.1.0",
+      "module": "mpbpvp",
+      "input": "SMILES only",
+      "value_type": "ESTIMATED",
+      "normal_boiling_point": true,
+      "vapor_pressure_temperature_c": 25,
+      "source": "epi_protocol",
+      "version_source": "properties",
+      "version_locator": "line 3"
+    },
+    "gefitinib": {
+      "inchikey": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "estimated_structure_form": "neutral free base",
+      "epi_estimates": {
+        "melting_point_c": 238.6974639892578,
+        "normal_boiling_point_c": 555.8720703125,
+        "vapor_pressure_mmhg_at_25_c": 5.05224028937576e-12,
+        "source": "epi_raw",
+        "locator": "/results/4"
+      },
+      "literature": {
+        "melting_point": {
+          "range_c": [
+            193,
+            195
+          ],
+          "solid_form": "anhydrous crystalline Form I",
+          "method": "Buchi melting-point apparatus",
+          "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+          "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+          "additional_dsc_peak_c": 194.2,
+          "additional_dsc_conditions": "sealed aluminum pan, 10 °C/min, nitrogen",
+          "additional_dsc_locator": "paragraphs [0060]-[0061] and Figure 2a",
+          "source": "properties",
+          "locator": "line 22"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "linezolid": {
+      "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "estimated_structure_form": "neutral (S) API",
+      "epi_estimates": {
+        "melting_point_c": 221.7044677734375,
+        "normal_boiling_point_c": 519.493896484375,
+        "vapor_pressure_mmhg_at_25_c": 6.921313969292317e-11,
+        "source": "epi_raw",
+        "locator": "/results/11"
+      },
+      "literature": {
+        "melting_point": {
+          "range_c": [
+            181.5,
+            182.5
+          ],
+          "sample_description": "off-white solid",
+          "solid_form": "unspecified",
+          "method": "unspecified",
+          "primary_url": "https://patents.google.com/patent/US5688792A/en",
+          "primary_locator": "US5688792A, Example 5, step 7",
+          "source": "properties",
+          "locator": "line 23"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "interpretation_limits": {
+      "api_bp_and_vp": "Screening estimates with unverified measured counterparts.",
+      "solid_form": "The SMILES-only estimate does not specify a crystal form.",
+      "desktop_parity": "Windows EPA EPI Suite v4.11 equivalence is unverified.",
+      "mp_bp_vp_scope": "Pure-substance properties alone do not establish solution precipitation, actual boiling before decomposition, or reaction performance."
+    }
+  },
+  "optional_mopac_partial_charges": {
+    "target": "gefitinib",
+    "step": "G2",
+    "structure_role": "neutral phenolic intermediate",
+    "structure_inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+    "method": "MOPAC 23.2.5, one-conformer PM6, aqueous COSMO epsilon 78.4",
+    "formal_charge_e": 0,
+    "phenolic_oh_pka": 8.167,
+    "gradient_norm": 0.94135,
+    "gradient_cutoff": 1,
+    "geometry_converged": true,
+    "partial_charge_table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+    "partial_charges": [
+      {
+        "atom_one_based": 22,
+        "element": "O",
+        "charge_e": -0.448498,
+        "raw_line": 395
+      },
+      {
+        "atom_one_based": 33,
+        "element": "H",
+        "charge_e": 0.340732,
+        "raw_line": 406
+      }
+    ],
+    "source": "mopac",
+    "locator": "lines 3-14",
+    "raw_source": "mopac_raw",
+    "raw_locators": {
+      "formal_charge": 22,
+      "gradient_convergence": 218,
+      "pka": 249,
+      "charge_table": 371
+    },
+    "interpretation_limit": "These fractional partial charges are distinct from formal charges and from the pKa routine's reparameterized charges. They do not establish DMF acidity, N/O selectivity, or a kinetic barrier."
+  },
+  "source_keys": [
+    "properties",
+    "epi_raw",
+    "epi_protocol",
+    "mopac",
+    "mopac_raw"
+  ],
+  "source_index": "../facts-template.json"
+}

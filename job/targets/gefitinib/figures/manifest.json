@@ -1,0 +1,33 @@
+{
+  "context_sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96",
+  "rdkit_version": "2026.03.6",
+  "target": {
+    "image": "target.png",
+    "sdf": "target.sdf",
+    "inchikey": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+    "chiral_centers": []
+  },
+  "steps": [
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "image": "step-01.png",
+      "depends_on": [],
+      "forward_order": 1
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "image": "step-02.png",
+      "depends_on": [
+        "route-0.root.r0.m1.r0"
+      ],
+      "forward_order": 2
+    }
+  ],
+  "interpretation": "Predicted connectivity, not an experimentally verified synthesis",
+  "outputs": {
+    "step-01.png": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09",
+    "step-02.png": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153",
+    "target.png": "109f9d869b6f889ffe43e9605ad4aef7d4240ac737e2e69ae08cd0821d9592d3",
+    "target.sdf": "18782f052c639295236510f73cbc16ceeba3f4855726f2783028574f61345a5e"
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "context": "context/solar-context.json",
+  "evidence": "context/evidence.json",
+  "evidence_status": "validated",
+  "figure_manifest": "figures/manifest.json",
+  "files": {
+    "context/evidence.json": {
+      "bytes": 4842,
+      "sha256": "f79e7696247dcc9f311b87dddf33a3ab1497cad9f7fe67eb8d01db72230a253d"
+    },
+    "context/raw/askcos/input-audit.json": {
+      "bytes": 491,
+      "sha256": "8f57e184db3e95acd83f98edfb2d8a0c7598c76e8f0ee744bfb24073f3c207de"
+    },
+    "context/raw/askcos/input.json": {
+      "bytes": 385,
+      "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+    },
+    "context/raw/askcos/manifest.json": {
+      "bytes": 4980,
+      "sha256": "252dc0ce8b534fd813803b59c5b3ba9a064e20b320bcbfa303a794791d2114b5"
+    },
+    "context/raw/askcos/process.json": {
+      "bytes": 856,
+      "sha256": "6fe1a767b9ba7bcf5fbd5a45504120a1a7341e09222a18a80c69ac12c7b5f40d"
+    },
+    "context/raw/askcos/protocol.json": {
+      "bytes": 572,
+      "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc"
+    },
+    "context/raw/askcos/results.json": {
+      "bytes": 2778,
+      "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+    },
+    "context/raw/condition/conditions.csv": {
+      "bytes": 1547,
+      "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+    },
+    "context/raw/condition/input-audit.json": {
+      "bytes": 917,
+      "sha256": "f0cc1a1a7d2c01b92b47c8ca11ea502a86cdf8fb9777c2bdd172393b979bc968"
+    },
+    "context/raw/condition/input.json": {
+      "bytes": 385,
+      "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+    },
+    "context/raw/condition/manifest.json": {
+      "bytes": 1542,
+      "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+    },
+    "context/raw/condition/process.json": {
+      "bytes": 797,
+      "sha256": "ab5c4aae7fe867efa0ac9e30eaffcb5a6cf095377447cccf0bb78ae44a098228"
+    },
+    "context/raw/condition/protocol.json": {
+      "bytes": 255,
+      "sha256": "6fcdfe3d0fe7972a85c4e1daff8bb1904ca58666b8b9300f015af14c390ae653"
+    },
+    "context/raw/route/effective.json": {
+      "bytes": 1172,
+      "sha256": "227bdb5e2509524537e564a8ac22e04815d949cb5610946f894750d4c49c98c2"
+    },
+    "context/raw/route/input.json": {
+      "bytes": 321,
+      "sha256": "f1fa83ec3b396b5c4c8854e78fabd1c2d5e4c3de65820ebe28d70a41d4858dd0"
+    },
+    "context/raw/route/result.json": {
+      "bytes": 1537,
+      "sha256": "a8e9b517d8d7e39940ff6e2de0bfdab35b6456af7dcbb9bd3f805ee9c8f76a17"
+    },
+    "context/raw/route/routes.json": {
+      "bytes": 39265,
+      "sha256": "6885abf707dd653edb295fde6b51b14d5cc67609bc8fa25010f8f572935da716"
+    },
+    "context/raw/route/search-stats.json": {
+      "bytes": 166,
+      "sha256": "1ab998fba7f3ce84cb1af2477d29e9d9ea78dc8627e47ae011688a09b5847158"
+    },
+    "context/raw/route/statistics.json": {
+      "bytes": 801,
+      "sha256": "4f1e340b6047010c312d5cf068db93fa6f4dd3a30f5877eb97e57db2a86ed6d3"
+    },
+    "context/raw/route/target.json": {
+      "bytes": 276,
+      "sha256": "fd7afc9c29aa3712b13fb98bcc07bba5744898e52938687a643313b8618d86ac"
+    },
+    "context/raw/yield/input.json": {
+      "bytes": 385,
+      "sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+    },
+    "context/raw/yield/manifest.json": {
+      "bytes": 861,
+      "sha256": "2f91d975ff28d387a493fdca194b2e346821bb2130c5bf31ae3d0ea5a7ce1049"
+    },
+    "context/raw/yield/protocol.json": {
+      "bytes": 2062,
+      "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+    },
+    "context/raw/yield/raw-predictions.json": {
+      "bytes": 1125,
+      "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+    },
+    "context/solar-context.json": {
+      "bytes": 31797,
+      "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+    },
+    "figures/manifest.json": {
+      "bytes": 1037,
+      "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8"
+    },
+    "figures/step-01.png": {
+      "bytes": 31734,
+      "sha256": "9f740488822a15780746360c24d6b8a13bc03284c9c89162f0ce4a39e383bd09"
+    },
+    "figures/step-02.png": {
+      "bytes": 36352,
+      "sha256": "47e82827880b744a1da81ec7a7462c450b36b052d5ae5a2e12249dc0fa5fa153"
+    },
+    "figures/target.png": {
+      "bytes": 35602,
+      "sha256": "109f9d869b6f889ffe43e9605ad4aef7d4240ac737e2e69ae08cd0821d9592d3"
+    },
+    "figures/target.sdf": {
+      "bytes": 2760,
+      "sha256": "18782f052c639295236510f73cbc16ceeba3f4855726f2783028574f61345a5e"
+    },
+    "references/aizynth-replay-pins.txt": {
+      "bytes": 3418,
+      "sha256": "74794442d59da93394e1683ea6df025e4408362f730680143ab8a6a60ddf0061"
+    },
+    "references/aizynth-replay.json": {
+      "bytes": 7307,
+      "sha256": "dec08d2a5327e15be5a42fbcb19a85992e5f5272ffe20974a3d2625e5cb67aea"
+    },
+    "references/askcos-replay-pins.txt": {
+      "bytes": 1006,
+      "sha256": "d0cf90f4b34ca849bd91441a39ad203da03a20a7e7c18f424f0de33054961dfd"
+    },
+    "references/askcos-replay.json": {
+      "bytes": 5222,
+      "sha256": "8cde2ebc27fc170497676f9ae8a9beee9257bb236fe5e1a201de0bfe53ff6e5c"
+    },
+    "references/askcos-replay.md": {
+      "bytes": 7511,
+      "sha256": "f387017ef6c368e73adf1bb387eee68323fb4e1a344856ca8b7145429a003276"
+    },
+    "references/askcos-runner.md": {
+      "bytes": 3946,
+      "sha256": "0186a592b2ff94a305aafb388d2ccca3130c596db63e2ec3c6bf658f2496fc28"
+    },
+    "references/authorship-excerpt.md": {
+      "bytes": 4799,
+      "sha256": "35872d3449f5756b905c7924255d18cb452768bcb1d2a78362cc56189abfe0a7"
+    },
+    "references/auxiliary-merge.md": {
+      "bytes": 4024,
+      "sha256": "096ecb497fc7b7bdaeb1612a880e8262128ae9447c28886be245af33139312d3"
+    },
+    "references/combined-solar-job.md": {
+      "bytes": 3806,
+      "sha256": "04dc08052d0523d934983626b69f984f30a793c2f679aeaf8e27f6f3c969e413"
+    },
+    "references/condition-runner.md": {
+      "bytes": 2734,
+      "sha256": "b7c8aca0c5009af7cf789b48949705922f5b9b3206b02ab517b11152ac485bf1"
+    },
+    "references/context-builder.md": {
+      "bytes": 6495,
+      "sha256": "f39521fe1b26c23cd7d6639dabbcb339d5814e1dea173a19389a913d579af68a"
+    },
+    "references/draft-review.md": {
+      "bytes": 8182,
+      "sha256": "bc00ff3d848e06fd5b9835ba402e7f76941b1b59e7262cc4e2b39b2fa4194971"
+    },
+    "references/drfp-evaluator.md": {
+      "bytes": 3834,
+      "sha256": "82c84301bd484611fc2f5bef54e340f5f0396fe4089eb93b8d29bfdbe2ab9670"
+    },
+    "references/enriched-examples.md": {
+      "bytes": 14752,
+      "sha256": "8837c5c6dbb6dd6ae45a05b28cabe4b762641f5eb6839715f141e961f11208c6"
+    },
+    "references/evidence-schema.md": {
+      "bytes": 4977,
+      "sha256": "95fbe5c91e51f245d0e71fe7dd506dd338cb10b492ce9d50ee1bad604fef3e69"
+    },
+    "references/model-setup.md": {
+      "bytes": 23940,
+      "sha256": "d74e004bd91657150b1beb4b2d2e321578df42a77e097fa78411b2744b1f9417"
+    },
+    "references/models.md": {
+      "bytes": 1499,
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+    },
+    "references/parrot-replay-pins.txt": {
+      "bytes": 2886,
+      "sha256": "14020b609c3cfeed1855f1b64170602ba37df7e8343504051d39a06a0eff0903"
+    },
+    "references/parrot-replay-windows-cp38-download.txt": {
+      "bytes": 31527,
+      "sha256": "91d17d1811e1cfc346d6438e9c6cdcf6fe2b29a451f53e6cdd30673a5e68b089"
+    },
+    "references/parrot-replay.json": {
+      "bytes": 10488,
+      "sha256": "f09f02ceb1f0f4ec3b298b804886ac1873654b898dfaaac2c3e17607b1a184ca"
+    },
+    "references/parrot-replay.md": {
+      "bytes": 19414,
+      "sha256": "5ba88722cc0a0c2f512bf2410ff3595540b8f629ecd8637451233116a54ab244"
+    },
+    "references/pi-harness.md": {
+      "bytes": 23380,
+      "sha256": "0682923e58eda7b6b1c707c9c5c23a0f02b6c3c91b39fa75d861701b993eb495"
+    },
+    "references/pipeline.md": {
+      "bytes": 10102,
+      "sha256": "8048eb4c95b202a9c1eb0dd5d5bd5647a22dde0bd515eb9f481c6aa8d3a3f4f8"
+    },
+    "references/report-export.md": {
+      "bytes": 7241,
+      "sha256": "04216f031df5830bda3e999db760b6ebc34176e14d4129605ccef30b191c9947"
+    },
+    "references/report-facts.md": {
+      "bytes": 3770,
+      "sha256": "6a212a8d7f2cd27a81fc4ca0b430f1973b719817ff37f6a0927a805cecb16fea"
+    },
+    "references/report-outline.md": {
+      "bytes": 4411,
+      "sha256": "8e820ee8e182cea43f02e89c4cb9b38c9a8c611deb8b69dbd51a6fdfc9a07517"
+    },
+    "references/route-runner.md": {
+      "bytes": 4042,
+      "sha256": "6c74eb84112c238cf9307e52889c97a436261c3123c4d55c9cd64fe58178bb94"
+    },
+    "references/solar-access-audit.md": {
+      "bytes": 2992,
+      "sha256": "93748563e2047d47a911d33268a92643256ea5bf1d5e37dcd9cb3fd5096e87cf"
+    },
+    "references/solar-input-verification.md": {
+      "bytes": 1230,
+      "sha256": "c22f7f9cbfc63232a9ef1265ed27f0b3a12f242774ab5f1833b4279abf25d8c5"
+    },
+    "references/solar-job.md": {
+      "bytes": 7957,
+      "sha256": "67901c5904a5b2ff2979d63913eaeb93c5a63e01776a13676af29a9af5985880"
+    },
+    "references/solar-writer.md": {
+      "bytes": 9668,
+      "sha256": "90b52a99fd06fca1e36ef409b0373673e22af2c0e555b903a2965b26677afdc2"
+    },
+    "references/target-input.md": {
+      "bytes": 8429,
+      "sha256": "199afae2725fd6b5df1123977ee195ae84a605a3f98f6685b63018a445b6637e"
+    },
+    "references/verified-assets.json": {
+      "bytes": 28874,
+      "sha256": "2544df7c91858dbf1af5f21d4832605cad70b8c5a5622cd0a51b2382991ca489"
+    },
+    "references/yield-replay-pins.txt": {
+      "bytes": 1554,
+      "sha256": "753dbeba856289cb79cf9895760a7a9a15f43bfc1ceb068b21f17208eadd3857"
+    },
+    "references/yield-replay.json": {
+      "bytes": 38943,
+      "sha256": "2b9c924b30a2571f23e1c00a244a99fe636a37e2feaf6061751f4afd58949de8"
+    },
+    "references/yield-replay.md": {
+      "bytes": 10451,
+      "sha256": "3f902d19a2f869a4e3c3f7fb82f73a644b264cdb8dcf4790d02f3d8a51252b4e"
+    },
+    "references/yield-runner.md": {
+      "bytes": 4275,
+      "sha256": "de1dde0a7d500e6c3a936d7e94a7100caeeb3e6b79d6dc9d196667dc26a6773f"
+    },
+    "research/chemistry/gefitinib-bond-changes.json": {
+      "bytes": 3537,
+      "sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1"
+    },
+    "research/controls/drfp-control.md": {
+      "bytes": 788,
+      "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f"
+    },
+    "research/controls/drfp-metrics.json": {
+      "bytes": 1080,
+      "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14"
+    },
+    "research/controls/drfp-protocol.json": {
+      "bytes": 1637,
+      "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+    },
+    "research/controls/drfp-split-assignments.csv": {
+      "bytes": 7134,
+      "sha256": "e35b0a2cd158ce871b7700ab216448d8a6000eb0200bb254d60a85484aea5388"
+    },
+    "research/controls/drfp-split-summary.json": {
+      "bytes": 217,
+      "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11"
+    },
+    "research/controls/drfp-versions.json": {
+      "bytes": 219,
+      "sha256": "1e36c16ed1a3aaf014edfb59b9b9136560764212f558b7de498f9c5f00c5b275"
+    },
+    "research/controls/harness-comparison.json": {
+      "bytes": 3873,
+      "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1"
+    },
+    "research/controls/uspto-control.json": {
+      "bytes": 5075,
+      "sha256": "9d3021c5dddc05f4fb9f0cc668ca375f394bbb7bef9657fb4dd19b1e02591e78"
+    },
+    "research/controls/uspto-control.md": {
+      "bytes": 514,
+      "sha256": "3d613fc39148f0eb2ee43cdfc2f4f113b97705848d52bbf1f1e62e42359ba876"
+    },
+    "research/controls/yield-order-input.json": {
+      "bytes": 1742,
+      "sha256": "aabf4f819250a87c75dcc8acea4debe78986cd369178d91227131425d92e56b1"
+    },
+    "research/controls/yield-order-summary.json": {
+      "bytes": 1762,
+      "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4"
+    },
+    "research/epi/acquisition.json": {
+      "bytes": 264,
+      "sha256": "a572867c147eb2b2327e79c50f6bc75a400729932849c750f2e458861314769b"
+    },
+    "research/epi/control-input.json": {
+      "bytes": 52,
+      "sha256": "7b3e37a0eeee85fcadb56ce34f4bb3377565dfa2f440e2c38903ab730088fab8"
+    },
+    "research/epi/control-result.json": {
+      "bytes": 674,
+      "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9"
+    },
+    "research/epi/input.json": {
+      "bytes": 1272,
+      "sha256": "0f690c6833b1a77749fbe0fc978352b87021d8cd139f5cfad9397bc760bfa809"
+    },
+    "research/epi/protocol.json": {
+      "bytes": 331,
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44"
+    },
+    "research/epi/raw-output.json": {
+      "bytes": 8612,
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+    },
+    "research/epi/structures.json": {
+      "bytes": 4528,
+      "sha256": "f8c60a676d1dedeb192529976e72baca5c2e6888a5d55d0c286158eac7642c5d"
+    },
+    "research/epi/target-physical-facts.json": {
+      "bytes": 4324,
+      "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+    },
+    "research/geometry/accessibility-probe.json": {
+      "bytes": 12876,
+      "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+    },
+    "research/geometry/approach.md": {
+      "bytes": 1393,
+      "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+    },
+    "research/geometry/conformer-probe-comparison.csv": {
+      "bytes": 478,
+      "sha256": "d80f9fbd26c7bd3e0f27db19ff23cdbfe873b27c2417e4b32b8238971f80e1d1"
+    },
+    "research/geometry/conformer-probe-summary.json": {
+      "bytes": 668,
+      "sha256": "079018779cb3846490c5c2b4c3bad7c871e85e2ebded46ed3c66ed9e76cf9765"
+    },
+    "research/geometry/electrophile-3d.sdf": {
+      "bytes": 2175,
+      "sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e"
+    },
+    "research/geometry/electrophile-conformers.sdf": {
+      "bytes": 11025,
+      "sha256": "d2d43daa5e77c4a57f54c00ef47185b4551e40ce5f23a57080b0c79f0f80190c"
+    },
+    "research/geometry/electrophile-cpk-export.png": {
+      "bytes": 145996,
+      "sha256": "4d13e5d845859fd7421b9edf41f1b0e44552f49334951bab595ced5ee495286e"
+    },
+    "research/geometry/electrophile-stick-export.png": {
+      "bytes": 68742,
+      "sha256": "b35f062e696d1e57e22587802ee48af6d4c866e378a729483e29a7e4dfd53982"
+    },
+    "research/geometry/native-image-export.json": {
+      "bytes": 1185,
+      "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+    },
+    "research/literature/condition-property-review.md": {
+      "bytes": 16071,
+      "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+    },
+    "research/literature/gefitinib-selectivity-case.md": {
+      "bytes": 10182,
+      "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+    },
+    "research/literature/linezolid-patent-precedent.md": {
+      "bytes": 3709,
+      "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+    },
+    "research/literature/property-comparison.md": {
+      "bytes": 12889,
+      "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5"
+    },
+    "research/literature/purification-recoveries.json": {
+      "bytes": 5061,
+      "sha256": "54aaaf0d3a244c61326866105d0daa0cc61107e11b5b9a92d0ba6bc27f6a8d19"
+    },
+    "research/literature/target-literature-review.md": {
+      "bytes": 14180,
+      "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7"
+    },
+    "research/mopac/optimized.sdf": {
+      "bytes": 2910,
+      "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18"
+    },
+    "research/mopac/phenol-pka-results.json": {
+      "bytes": 6216,
+      "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+    },
+    "research/mopac/phenol-pka.mop": {
+      "bytes": 1551,
+      "sha256": "15ac16fa3738d1df0a61c1e21a3934f54ddc1edd813d907697b18fe053223830"
+    },
+    "research/mopac/pka-protocol.json": {
+      "bytes": 151,
+      "sha256": "8864abcc6ff87d1229b6764ffebdc1a690c6e2172edb5bfe705356a8356533ce"
+    },
+    "research/mopac/preparation.json": {
+      "bytes": 1336,
+      "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a"
+    },
+    "research/mopac/review.md": {
+      "bytes": 2837,
+      "sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d"
+    },
+    "research/source-locators.json": {
+      "bytes": 62443,
+      "sha256": "6b278b94dfb78d93ffd70ae23183a2ef187683a191ffe8b58289446b50633c21"
+    },
+    "skills/synthesis-report/SKILL.md": {
+      "bytes": 52678,
+      "sha256": "bd7d2d34708761c79cec31b189a2a0baf1ad043d696e921d3d79b178e36fab05"
+    },
+    "task.md": {
+      "bytes": 16356,
+      "sha256": "b1d48e7a28b1b080b054818d197db3bc0e414a32a55f312b12f33858724ce1a1"
+    }
+  },
+  "format": "solar-report-job",
+  "job_mode": "report",
+  "max_pdf_pages": 20,
+  "reference_records": [],
+  "requested_model": "Solar Pro 4",
+  "requested_output": "report.md",
+  "research_local_links": "not_applicable",
+  "research_references": [
+    "research/controls/drfp-control.md",
+    "research/controls/uspto-control.md",
+    "research/geometry/approach.md",
+    "research/literature/condition-property-review.md",
+    "research/literature/gefitinib-selectivity-case.md",
+    "research/literature/linezolid-patent-precedent.md",
+    "research/literature/property-comparison.md",
+    "research/literature/target-literature-review.md",
+    "research/mopac/review.md"
+  ],
+  "schema_version": 1,
+  "skill": "skills/synthesis-report/SKILL.md",
+  "status": "prepared",
+  "task": "task.md"
+}

@@ -1,0 +1,40 @@
+{
+  "physical_control": {
+    "comparison_display": {
+      "headers": [
+        "물질·항목",
+        "추정값·단위",
+        "실측값·단위",
+        "원 출처"
+      ],
+      "rows": [
+        [
+          "acetic anhydride·정상 BP",
+          "52.62 °C",
+          "약 139 °C",
+          "[원문](https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4)"
+        ],
+        [
+          "acetic anhydride·25°C 증기압",
+          "264.18 mmHg",
+          "약 5 mmHg",
+          "[원문](https://www.osha.gov/sites/default/files/methods/osha-102.pdf)"
+        ]
+      ],
+      "table_contract": "physical-control-rows-v1"
+    },
+    "instruction": "Show paired estimated and measured numbers with units in one concise row; do not infer software defect.",
+    "normal_bp_c": {
+      "epi_estimate": 52.618,
+      "literature_approx": 139,
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C108247&Mask=4"
+    },
+    "source": "properties",
+    "substance": "acetic anhydride",
+    "vp_mmhg_at25c": {
+      "epi_estimate": 264.176,
+      "literature_approx": 5,
+      "url": "https://www.osha.gov/sites/default/files/methods/osha-102.pdf"
+    }
+  }
+}

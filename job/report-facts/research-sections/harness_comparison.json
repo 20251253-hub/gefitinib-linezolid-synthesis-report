@@ -1,0 +1,221 @@
+{
+  "harness_comparison": {
+    "caveats": {
+      "causalHarnessEffectEstablished": false,
+      "historicalWireParityVerified": false,
+      "tokenAccountingVerifiedComparable": false,
+      "toolSchemaMatched": false
+    },
+    "controls": {
+      "effort": "high",
+      "matched_declared_inputs": 293,
+      "model": "solar-pro4"
+    },
+    "coverage": {
+      "api_epi_estimates_with_units": {
+        "openCode": 0,
+        "pi": 6,
+        "total": 6
+      },
+      "auxiliary_method_attribution": {
+        "openCode": 1,
+        "pi": 2,
+        "total": 2
+      },
+      "current_exploratory_yield_values": {
+        "openCode": 5,
+        "pi": 5,
+        "total": 5
+      },
+      "declared_image_paths": {
+        "openCode": 9,
+        "pi": 9,
+        "total": 9
+      },
+      "depicted_bond_changes": {
+        "openCode": 5,
+        "pi": 5,
+        "total": 5
+      },
+      "literature_step_source_assignments": {
+        "openCode": 10,
+        "pi": 10,
+        "total": 10
+      },
+      "original_reversed_order_probe_pairs": {
+        "openCode": 2,
+        "pi": 5,
+        "total": 5
+      },
+      "required_rank1_condition_content": {
+        "openCode": 10,
+        "pi": 9,
+        "total": 10
+      },
+      "required_rank1_condition_content_with_current_local_locator": {
+        "openCode": 10,
+        "pi": 4,
+        "total": 10
+      },
+      "target_topology_records": {
+        "openCode": 2,
+        "pi": 2,
+        "total": 2
+      }
+    },
+    "coverage_rows": [
+      {
+        "metric": "api_epi_estimates_with_units",
+        "table_cells": [
+          "EPI 추정값과 단위",
+          "0 / 6",
+          "6 / 6"
+        ]
+      },
+      {
+        "metric": "auxiliary_method_attribution",
+        "table_cells": [
+          "보조 분석 도구 귀속",
+          "1 / 2",
+          "2 / 2"
+        ]
+      },
+      {
+        "metric": "current_exploratory_yield_values",
+        "table_cells": [
+          "현재 탐색 수율",
+          "5 / 5",
+          "5 / 5"
+        ]
+      },
+      {
+        "metric": "declared_image_paths",
+        "table_cells": [
+          "선언된 이미지 경로",
+          "9 / 9",
+          "9 / 9"
+        ]
+      },
+      {
+        "metric": "depicted_bond_changes",
+        "table_cells": [
+          "묘사된 결합 변화",
+          "5 / 5",
+          "5 / 5"
+        ]
+      },
+      {
+        "metric": "literature_step_source_assignments",
+        "table_cells": [
+          "문헌 단계 출처 할당",
+          "10 / 10",
+          "10 / 10"
+        ]
+      },
+      {
+        "metric": "original_reversed_order_probe_pairs",
+        "table_cells": [
+          "원순서·역순서 쌍",
+          "2 / 5",
+          "5 / 5"
+        ]
+      },
+      {
+        "metric": "required_rank1_condition_content",
+        "table_cells": [
+          "필수 1순위 조건",
+          "10 / 10",
+          "9 / 10"
+        ]
+      },
+      {
+        "metric": "required_rank1_condition_content_with_current_local_locator",
+        "table_cells": [
+          "필수 1순위 조건과 출처 위치",
+          "10 / 10",
+          "4 / 10"
+        ]
+      },
+      {
+        "metric": "target_topology_records",
+        "table_cells": [
+          "표적 경로 연결",
+          "2 / 2",
+          "2 / 2"
+        ]
+      }
+    ],
+    "kind": "one historical matched-input authoring comparison",
+    "method": {
+      "characteristics": "Tool-call and turn/message counters describe each harness and use its own recorded trace fields.",
+      "latency": "Wall time in seconds from the user request to the final assistant response in each transcript.",
+      "science": "The recorded rubric counts coverage of required facts and citations. Both drafts required scientific corrections. Counts are not a scientific acceptance verdict.",
+      "usage": "Recorded per-harness token categories are historical. The accounting conventions and wire requests were not established as equivalent."
+    },
+    "results": {
+      "openCode": {
+        "completed_tool_calls": 30,
+        "images": 9,
+        "pdf_pages": 14,
+        "scientific_verdict": "corrections_required",
+        "wall_seconds": 142.848
+      },
+      "pi": {
+        "completed_tool_calls": 41,
+        "images": 9,
+        "pdf_pages": 15,
+        "scientific_verdict": "corrections_required",
+        "wall_seconds": 130.386
+      }
+    },
+    "scope": "Historical matched-input comparison of separate OpenCode and Pi executions, with one session and transcript per harness. The historical pair is distinct from this job. Both drafts required corrections. Unverified wire, tool-schema and token-accounting parity preclude a causal or cost comparison.",
+    "source": {
+      "locator": "whole compact numeric and method record",
+      "path": "targets/gefitinib/research/controls/harness-comparison.json",
+      "sha256": "f67e471a8f2dce06bd0aab20e500e8704e1cb2ed00b95832631ed7e85c56a4b1"
+    },
+    "table_contract": "harness-comparison-three-column-v1",
+    "table_rows": [
+      [
+        "일치 확인된 입력 수",
+        293,
+        293
+      ],
+      [
+        "모델",
+        "solar-pro4",
+        "solar-pro4"
+      ],
+      [
+        "추론 설정",
+        "high",
+        "high"
+      ],
+      [
+        "요청부터 최종 응답까지 시간 (초)",
+        142.848,
+        130.386
+      ],
+      [
+        "PDF 쪽 수",
+        14,
+        15
+      ],
+      [
+        "그림 수",
+        9,
+        9
+      ],
+      [
+        "완료된 도구 호출 수",
+        30,
+        41
+      ],
+      [
+        "과학 검토 결과",
+        "corrections_required",
+        "corrections_required"
+      ]
+    ]
+  }
+}

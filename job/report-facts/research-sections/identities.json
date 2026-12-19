@@ -1,0 +1,69 @@
+{
+  "identities": [
+    {
+      "connectivity": "The free primary amine is on a one-carbon side chain, not directly on the ring carbon.",
+      "korean": "(5S) 아미노메틸 옥사졸리디논",
+      "name": "(5S) aminomethyl oxazolidinone",
+      "smiles": "NC[C@H]1CNC(=O)O1",
+      "source": "conditions",
+      "step": "L1 feed"
+    },
+    {
+      "korean": "아세트산 무수물",
+      "name": "acetic anhydride",
+      "smiles": "CC(=O)OC(C)=O",
+      "source": "conditions",
+      "step": "L1"
+    },
+    {
+      "name": "1-bromo-3,4-difluorobenzene",
+      "nitrogen_atoms": 0,
+      "smiles": "Fc1ccc(Br)cc1F",
+      "source": "conditions",
+      "step": "L2"
+    },
+    {
+      "name": "morpholine",
+      "smiles": "C1COCCN1",
+      "source": "conditions",
+      "step": "L2"
+    },
+    {
+      "display": "Prefer exact CNCCNC token; keep distinct from cyclic diamine tokens.",
+      "name": "N,N′-dimethylethane-1,2-diamine",
+      "smiles": "CNCCNC",
+      "source": "conditions",
+      "step": "L3 Parrot rank3"
+    },
+    {
+      "name": "4-(4-bromo-2-fluorophenyl)morpholine",
+      "retained_F_position": "meta to retained Br and ortho to the newly bonded morpholine nitrogen",
+      "site": "L2 replaces F para to Br; the second F and Br remain in the depicted product; experimental selectivity unverified",
+      "smiles": "Fc1cc(Br)ccc1N1CCOCC1",
+      "source": "cn",
+      "step": "L2 product / L3 aryl partner"
+    },
+    {
+      "korean": "3-클로로-4-플루오로아닐린",
+      "name": "3-chloro-4-fluoroaniline",
+      "smiles": "Nc1ccc(F)c(Cl)c1",
+      "source": "conditions",
+      "step": "G1 aniline feed"
+    },
+    {
+      "korean": "4-클로로-7-메톡시퀴나졸린-6-올",
+      "name": "4-chloro-7-methoxyquinazolin-6-ol",
+      "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+      "source": "conditions",
+      "step": "G1 quinazoline feed",
+      "substituents": "C4-Cl, C6-OH, C7-OMe"
+    },
+    {
+      "korean": "4-(3-클로로프로필)모르폴린 유리염기",
+      "name": "4-(3-chloropropyl)morpholine free base",
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "conditions",
+      "step": "G2 electrophile"
+    }
+  ]
+}

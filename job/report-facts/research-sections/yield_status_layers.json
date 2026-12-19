@@ -1,0 +1,10 @@
+{
+  "yield_status_layers": {
+    "conditions_or_scale_in_input": false,
+    "raw_process": "completed",
+    "step_applicability": "unknown",
+    "submitted_input": "reactants>>products; exact component order retained",
+    "validated_yield_percent": null,
+    "yield_evidence": "unsupported"
+  }
+}

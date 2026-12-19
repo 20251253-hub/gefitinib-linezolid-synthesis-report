@@ -1,0 +1,130 @@
+{
+  "chemical_reference": {
+    "route_search": [
+      {
+        "algorithm": "mcts",
+        "exclude_target_from_stock": true,
+        "exported_stock_solved_routes": 7,
+        "external_route_timeout_s": 180,
+        "iteration_limit": 100,
+        "max_transforms": 6,
+        "observed_iterations": 100,
+        "policies": {
+          "expansion": "uspto",
+          "filter": "uspto",
+          "stock": "zinc"
+        },
+        "return_first": false,
+        "route_display_direction": "forward_dependency_order",
+        "search_direction": "retrosynthetic",
+        "search_direction_source": {
+          "precursor_expansion_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/search/mcts/node.py#L460-L478",
+          "repository_commit": "9859f5bc6c04c342b828aff20001504c238d7ac1",
+          "tagged_readme_url": "https://github.com/MolecularAI/aizynthfinder/blob/v4.4.1/README.md",
+          "target_root_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/aizynthfinder.py#L261-L269",
+          "version_tag": "v4.4.1"
+        },
+        "search_time_limit_s": 60,
+        "seed": 42,
+        "selected_route_result": {
+          "max_depth": 2,
+          "reaction_count": 2,
+          "route_index": 0,
+          "stock_solved": true
+        },
+        "sources": [
+          {
+            "locator": "/route_run",
+            "original_source": {
+              "locator": "/route_run",
+              "path": "targets/gefitinib/context/solar-context.json",
+              "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+            },
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+          },
+          {
+            "locator": "/selected_route",
+            "original_source": {
+              "locator": "/selected_route",
+              "path": "targets/gefitinib/context/solar-context.json",
+              "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+            },
+            "path": "targets/gefitinib/context/solar-context.json",
+            "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+          }
+        ],
+        "stock_size": 17422831,
+        "target": "gefitinib",
+        "target_in_stock_after_prepare": false,
+        "timing": {
+          "route_wall_includes_condition_or_yield": false,
+          "route_wall_s": 93.64,
+          "search_within_route_s": 28.43384885787964
+        }
+      },
+      {
+        "algorithm": "mcts",
+        "exclude_target_from_stock": true,
+        "exported_stock_solved_routes": 14,
+        "external_route_timeout_s": 180,
+        "iteration_limit": 100,
+        "max_transforms": 6,
+        "observed_iterations": 100,
+        "policies": {
+          "expansion": "uspto",
+          "filter": "uspto",
+          "stock": "zinc"
+        },
+        "return_first": false,
+        "route_display_direction": "forward_dependency_order",
+        "search_direction": "retrosynthetic",
+        "search_direction_source": {
+          "precursor_expansion_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/search/mcts/node.py#L460-L478",
+          "repository_commit": "9859f5bc6c04c342b828aff20001504c238d7ac1",
+          "tagged_readme_url": "https://github.com/MolecularAI/aizynthfinder/blob/v4.4.1/README.md",
+          "target_root_url": "https://github.com/MolecularAI/aizynthfinder/blob/9859f5bc6c04c342b828aff20001504c238d7ac1/aizynthfinder/aizynthfinder.py#L261-L269",
+          "version_tag": "v4.4.1"
+        },
+        "search_time_limit_s": 60,
+        "seed": 42,
+        "selected_route_result": {
+          "max_depth": 2,
+          "reaction_count": 3,
+          "route_index": 0,
+          "stock_solved": true
+        },
+        "sources": [
+          {
+            "locator": "/route_run",
+            "original_source": {
+              "locator": "/route_run",
+              "path": "targets/linezolid/context/solar-context.json",
+              "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+            },
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          },
+          {
+            "locator": "/selected_route",
+            "original_source": {
+              "locator": "/selected_route",
+              "path": "targets/linezolid/context/solar-context.json",
+              "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+            },
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+          }
+        ],
+        "stock_size": 17422831,
+        "target": "linezolid",
+        "target_in_stock_after_prepare": false,
+        "timing": {
+          "route_wall_includes_condition_or_yield": false,
+          "route_wall_s": 88.532,
+          "search_within_route_s": 24.11164402961731
+        }
+      }
+    ]
+  }
+}

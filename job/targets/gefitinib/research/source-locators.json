@@ -1,0 +1,1818 @@
+{
+  "schema": "local-source-locators-v1",
+  "scope": "Original author-note link targets. Original paths and line addresses are provenance identifiers, including for material omitted from publication.",
+  "links": [
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 3,
+      "label": "Gefitinib step records",
+      "source": {
+        "namespace": "work-source",
+        "path": "evidence-pilot/gefitinib/evidence.json"
+      },
+      "sha256": "1f5ef6d62a687f06b7532898262a3e7fb51a3bbc5fdb14310cb08d5871cd3672",
+      "bytes": 6220,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 3,
+      "label": "Linezolid step records",
+      "source": {
+        "namespace": "work-source",
+        "path": "evidence-pilot/linezolid/evidence.json"
+      },
+      "sha256": "2f05a9529f1c46cbff38ae0af3fb76a16dbb313397cbaf3394e61f4a4fbafc58",
+      "bytes": 8650,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 15,
+      "label": "ASKCOS raw results",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 15,
+      "label": "Temperature protocol",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/protocol.json"
+      },
+      "sha256": "fae0137b8f6297c30ae1838d55442cd3bf9dd412da45c9fbd0d566245337e7de",
+      "bytes": 165,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 15,
+      "label": "ASKCOS manifest",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/manifest.json"
+      },
+      "sha256": "b889b94574d3663222b6b355c455f9bbe51e98d665e7472cd594f3119d2ffd2c",
+      "bytes": 3882,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 17,
+      "label": "Parrot raw CSV",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 17,
+      "label": "Parrot manifest",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/manifest.json"
+      },
+      "sha256": "f4d4fa698e6af9f6640be8a1d599c38c1a620b5169abc1ddc1ab0dd0daf1bbfe",
+      "bytes": 583,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 23,
+      "label": "Rank 1 · `/0/candidates/0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L9",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 23,
+      "label": "top-1 · L2",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L2",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 24,
+      "label": "Rank 2 · `/0/candidates/1`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L20",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 24,
+      "label": "top-2 · L3",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L3",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 25,
+      "label": "Rank 3 · `/0/candidates/2`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L32",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 25,
+      "label": "top-3 · L4",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L4",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 26,
+      "label": "Rank 1 · `/1/candidates/0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L52",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 26,
+      "label": "top-1 · L17",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L17",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 27,
+      "label": "Rank 2 · `/1/candidates/1`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L65",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 27,
+      "label": "top-2 · L18",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L18",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 28,
+      "label": "Rank 3 · `/1/candidates/2`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L79",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 28,
+      "label": "top-3 · L19",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L19",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 29,
+      "label": "Rank 1 · `/2/candidates/0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L99",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 29,
+      "label": "top-1 · L32",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L32",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 30,
+      "label": "Rank 2 · `/2/candidates/1`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L110",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 30,
+      "label": "top-2 · L33",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L33",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 31,
+      "label": "Rank 3 · `/2/candidates/2`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L122",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 31,
+      "label": "top-3 · L34",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L34",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 32,
+      "label": "Rank 1 · `/3/candidates/0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L142",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 32,
+      "label": "top-1 · L47",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L47",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 33,
+      "label": "Rank 2 · `/3/candidates/1`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L155",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 33,
+      "label": "top-2 · L48",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L48",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 34,
+      "label": "Rank 3 · `/3/candidates/2`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L168",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 34,
+      "label": "top-3 · L49",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L49",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 35,
+      "label": "Rank 1 · `/4/candidates/0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L188",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 35,
+      "label": "top-1 · L62",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L62",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 36,
+      "label": "Rank 2 · `/4/candidates/1`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L201",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 36,
+      "label": "top-2 · L63",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L63",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 37,
+      "label": "Rank 3 · `/4/candidates/2`",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L214",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 37,
+      "label": "top-3 · L64",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L64",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 43,
+      "label": "top-3",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L4",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 43,
+      "label": "top-8",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L9",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 43,
+      "label": "top-12",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L13",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 43,
+      "label": "Property comparison",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/property-comparison.md"
+      },
+      "sha256": "e9c5371539f2d0bb3304284e27d4a6c241fd1fdf5b187a937c4bb392b2c38980",
+      "bytes": 12951,
+      "replacement": "property-comparison.md"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 47,
+      "label": "top-4",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L20",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 47,
+      "label": "Property comparison",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/property-comparison.md"
+      },
+      "sha256": "e9c5371539f2d0bb3304284e27d4a6c241fd1fdf5b187a937c4bb392b2c38980",
+      "bytes": 12951,
+      "replacement": "property-comparison.md"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 51,
+      "label": "Property comparison",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/property-comparison.md"
+      },
+      "sha256": "e9c5371539f2d0bb3304284e27d4a6c241fd1fdf5b187a937c4bb392b2c38980",
+      "bytes": 12951,
+      "replacement": "property-comparison.md"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 55,
+      "label": "top-6",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L52",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 61,
+      "label": "Property comparison and calibration",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/property-comparison.md"
+      },
+      "sha256": "e9c5371539f2d0bb3304284e27d4a6c241fd1fdf5b187a937c4bb392b2c38980",
+      "bytes": 12951,
+      "replacement": "property-comparison.md"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 69,
+      "label": "L5",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L5",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 69,
+      "label": "L20",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L20",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 69,
+      "label": "L35",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L35",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 69,
+      "label": "L50",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L50",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 69,
+      "label": "L65",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L65",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 70,
+      "label": "L6",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L6",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 70,
+      "label": "L21",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L21",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 70,
+      "label": "L36",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L36",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 70,
+      "label": "L51",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L51",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 70,
+      "label": "L66",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L66",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 71,
+      "label": "L7",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L7",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 71,
+      "label": "L22",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L22",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 71,
+      "label": "L37",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L37",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 71,
+      "label": "L52",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L52",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 71,
+      "label": "L67",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L67",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 72,
+      "label": "L8",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L8",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 72,
+      "label": "L23",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L23",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 72,
+      "label": "L38",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L38",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 72,
+      "label": "L53",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L53",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 72,
+      "label": "L68",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L68",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 73,
+      "label": "L9",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L9",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 73,
+      "label": "L24",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L24",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 73,
+      "label": "L39",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L39",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 73,
+      "label": "L54",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L54",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 73,
+      "label": "L69",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L69",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 74,
+      "label": "L10",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L10",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 74,
+      "label": "L25",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L25",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 74,
+      "label": "L40",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L40",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 74,
+      "label": "L55",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L55",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 74,
+      "label": "L70",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L70",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 75,
+      "label": "L11",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L11",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 75,
+      "label": "L26",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L26",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 75,
+      "label": "L41",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L41",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 75,
+      "label": "L56",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L56",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 75,
+      "label": "L71",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L71",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 76,
+      "label": "L12",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L12",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 76,
+      "label": "L27",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L27",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 76,
+      "label": "L42",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L42",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 76,
+      "label": "L57",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L57",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 76,
+      "label": "L72",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L72",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 77,
+      "label": "L13",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L13",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 77,
+      "label": "L28",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L28",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 77,
+      "label": "L43",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L43",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 77,
+      "label": "L58",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L58",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 77,
+      "label": "L73",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L73",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 78,
+      "label": "L14",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L14",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 78,
+      "label": "L29",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L29",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 78,
+      "label": "L44",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L44",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 78,
+      "label": "L59",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L59",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 78,
+      "label": "L74",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L74",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 79,
+      "label": "L15",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L15",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 79,
+      "label": "L30",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L30",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 79,
+      "label": "L45",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L45",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 79,
+      "label": "L60",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L60",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 79,
+      "label": "L75",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L75",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 80,
+      "label": "L16",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L16",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 80,
+      "label": "L31",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L31",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 80,
+      "label": "L46",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L46",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 80,
+      "label": "L61",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L61",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/condition-property-review.md",
+      "note_line": 80,
+      "label": "L76",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L76",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 3,
+      "label": "Download manifest",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/download.json"
+      },
+      "sha256": "e796d3d7f87a722f980edb4026ec19e282bb4196a94602a345c0e6c35c5a67d8",
+      "bytes": 209,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 3,
+      "label": "Fig. II.11, p. 25",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-043.png"
+      },
+      "sha256": "27e06ad4fc68cc0f89fd76ab3957fc056a70eb55b4fc481e3fe2df7f59fff883",
+      "bytes": 175501,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 3,
+      "label": "Fig. II.12, p. 26",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-044.png"
+      },
+      "sha256": "c3557d7aa7eb2aa261d59b683df71aead7685adc50d6a93fc895df89fc9097ae",
+      "bytes": 234854,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=44"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 3,
+      "label": "Table II.4, p. 28",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-046.png"
+      },
+      "sha256": "914eb34f9bd63abbd921a9e1bb99bed790ea727158aab58f672670dd554ec6f7",
+      "bytes": 146176,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 3,
+      "label": "§IV.4.1.1, p. 71",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-089.png"
+      },
+      "sha256": "d233792a9e72e7cbec860ae12fb50c99997541c46bc29dd922d21f7f4cd8236c",
+      "bytes": 253289,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=89"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 8,
+      "label": "Sousa Fig. II.11, p. 25",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-043.png"
+      },
+      "sha256": "27e06ad4fc68cc0f89fd76ab3957fc056a70eb55b4fc481e3fe2df7f59fff883",
+      "bytes": 175501,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 8,
+      "label": "Pilot `root.r0`",
+      "source": {
+        "namespace": "work-source",
+        "path": "figures/pilot/gefitinib-forward.json"
+      },
+      "source_locator": "L35",
+      "sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107",
+      "bytes": 2823,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 15,
+      "label": "Fig. II.11, p. 25",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-043.png"
+      },
+      "sha256": "27e06ad4fc68cc0f89fd76ab3957fc056a70eb55b4fc481e3fe2df7f59fff883",
+      "bytes": 175501,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 15,
+      "label": "Fig. II.12, p. 26",
+      "source": {
+        "namespace": "work-source",
+        "path": "literature/sousa-source/page-044.png"
+      },
+      "sha256": "c3557d7aa7eb2aa261d59b683df71aead7685adc50d6a93fc895df89fc9097ae",
+      "bytes": 234854,
+      "replacement": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=44"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 28,
+      "label": "ASKCOS G2 rank 3",
+      "source": {
+        "namespace": "work-source",
+        "path": "askcos-pilot/20261130T174627Z/results.json"
+      },
+      "source_locator": "L79",
+      "sha256": "095e58c377a8373dcceea9263648b68c53421fdf1f47f99b4fa6a9245c65c689",
+      "bytes": 6694,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 28,
+      "label": "Parrot G2 top-1",
+      "source": {
+        "namespace": "work-source",
+        "path": "condition-pilot/20261130T171654Z/conditions.csv"
+      },
+      "source_locator": "L17",
+      "sha256": "3132eb5ac902a528e6a2572dc3b9ba443ac81e89aca725973884ab990ff13f83",
+      "bytes": 4059,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 32,
+      "label": "Site mapping",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/preparation.json"
+      },
+      "source_locator": "L42",
+      "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+      "bytes": 1336,
+      "replacement": "../mopac/preparation.json#L42"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 32,
+      "label": "Input and dielectric in output",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.out"
+      },
+      "source_locator": "L22",
+      "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+      "bytes": 25905,
+      "replacement": "../mopac/phenol-pka-results.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 32,
+      "label": "pKa result",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.out"
+      },
+      "source_locator": "L245",
+      "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+      "bytes": 25905,
+      "replacement": "../mopac/phenol-pka-results.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/gefitinib-selectivity-case.md",
+      "note_line": 32,
+      "label": "Run summary",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/summary.json"
+      },
+      "source_locator": "L43",
+      "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f",
+      "bytes": 7015,
+      "replacement": "../mopac/phenol-pka-results.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "literature/property-comparison.md",
+      "note_line": 3,
+      "label": "Local control",
+      "source": {
+        "namespace": "work-source",
+        "path": "epi-pilot/control-stdout.json"
+      },
+      "sha256": "76d39f73b562e44dc4b3f01f58468e1483dfdc0ca090bd2d4d527ade0c731fb9",
+      "bytes": 674,
+      "replacement": "../epi/control-result.json"
+    },
+    {
+      "note": "literature/property-comparison.md",
+      "note_line": 3,
+      "label": "Local route output",
+      "source": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/raw-output.json"
+      },
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+      "bytes": 8612,
+      "replacement": "../epi/raw-output.json"
+    },
+    {
+      "note": "literature/property-comparison.md",
+      "note_line": 3,
+      "label": "Protocol",
+      "source": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/protocol.json"
+      },
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+      "bytes": 331,
+      "replacement": "../epi/protocol.json"
+    },
+    {
+      "note": "literature/property-comparison.md",
+      "note_line": 18,
+      "label": "Route output",
+      "source": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/raw-output.json"
+      },
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5",
+      "bytes": 8612,
+      "replacement": "../epi/raw-output.json"
+    },
+    {
+      "note": "literature/property-comparison.md",
+      "note_line": 31,
+      "label": "Local run protocol",
+      "source": {
+        "namespace": "work-source",
+        "path": "epi-pilot/targets/protocol.json"
+      },
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44",
+      "bytes": 331,
+      "replacement": "../epi/protocol.json"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 3,
+      "label": "pKa output, row 249",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.out"
+      },
+      "source_locator": "L249",
+      "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e",
+      "bytes": 25905,
+      "replacement": "phenol-pka-results.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 3,
+      "label": "Preparation and site mapping",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/preparation.json"
+      },
+      "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a",
+      "bytes": 1336,
+      "replacement": "preparation.json"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 5,
+      "label": "Calculation summary",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/summary.json"
+      },
+      "sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f",
+      "bytes": 7015,
+      "replacement": "phenol-pka-results.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 5,
+      "label": "Release and method notes",
+      "source": {
+        "namespace": "work-source",
+        "path": "environment/mopac-feasibility.md"
+      },
+      "sha256": "a51cda09841a43e497a86eb8a950293644084f97dc13c32bf9bb537b16bc7abf",
+      "bytes": 4133,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 16,
+      "label": "Archive",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/prepared/phenol-pka.arc"
+      },
+      "sha256": "61f709cd2c8258f8a6fbba88c74e610b07b44ea62e566ebd356b5309b7f297a8",
+      "bytes": 4146,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 16,
+      "label": "Optimized SDF",
+      "source": {
+        "namespace": "work-source",
+        "path": "mopac-pilot/optimized.sdf"
+      },
+      "sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18",
+      "bytes": 2910,
+      "replacement": "optimized.sdf"
+    },
+    {
+      "note": "mopac/review.md",
+      "note_line": 18,
+      "label": "Parrot pilot review",
+      "source": {
+        "namespace": "work-source",
+        "path": "pilot-review.md"
+      },
+      "sha256": "9e1eb2e7e777b9ae0b47523113a30527b619a13d93d2a74a3dae2e8208a8cf4d",
+      "bytes": 4521,
+      "replacement": "../source-locators.json",
+      "locator_policy": "original_source_only"
+    }
+  ]
+}

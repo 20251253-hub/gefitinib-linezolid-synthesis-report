@@ -1,0 +1,13 @@
+{
+  "uspto_public_control": {
+    "dataset_identity": "Official yields_below_200622.tsv, random_split=test, grants_19 (zero-based data row 0)",
+    "evaluation_unit": "One saved checkpoint inference; label and prediction are yield percent, signed difference is percentage points. Not the DRFP/random-forest grouped holdout.",
+    "experiment_type": "one public held-out dataset control of checkpoint inference, separate from harness comparison",
+    "model_identity": "Yield-BERT (rxn4chemistry/rxn_yields), USPTO milligram random-test checkpoint",
+    "model_output_percent": 47.74,
+    "scope": "one public held-out control for local inference/conversion; not drug-step accuracy",
+    "signed_difference_percentage_points": -17.06,
+    "source": "uspto_control",
+    "test_label_percent": 64.8
+  }
+}

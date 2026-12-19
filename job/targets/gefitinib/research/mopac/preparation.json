@@ -1,0 +1,51 @@
+{
+  "status": "prepared_only_not_mopac_executed",
+  "source_step": "root.r0",
+  "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107",
+  "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+  "inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+  "rdkit_version": "2026.03.6",
+  "seed": 42,
+  "conformers_requested": 5,
+  "embedded": 5,
+  "mmff_results": [
+    {
+      "id": 0,
+      "not_converged": 0,
+      "energy_kcal_mol": 11.830180158021275
+    },
+    {
+      "id": 1,
+      "not_converged": 0,
+      "energy_kcal_mol": 2.6112234908141865
+    },
+    {
+      "id": 2,
+      "not_converged": 0,
+      "energy_kcal_mol": 2.8073827878797033
+    },
+    {
+      "id": 3,
+      "not_converged": 0,
+      "energy_kcal_mol": 2.611223491122775
+    },
+    {
+      "id": 4,
+      "not_converged": 0,
+      "energy_kcal_mol": 2.611223493366804
+    }
+  ],
+  "selected_conformer": 1,
+  "selected_mmff_energy_kcal_mol": 2.6112234908141865,
+  "formal_charge": 0,
+  "atom_count_with_hydrogens": 33,
+  "oh_sites": [
+    {
+      "oxygen_one_based": 22,
+      "hydrogen_one_based": [
+        33
+      ]
+    }
+  ],
+  "caution": "MMFF energy ranks this molecule conformers only, not reaction energetics. MOPAC pKa requires actual successful output and site mapping; not yet obtained."
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "smiles": "Nc1ccc(F)c(Cl)c1",
+    "inchikey": "YSEMCVGMNUUNRK-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "gefitinib",
+        "step": "root.r0.m1.r0",
+        "role": "reactant",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      }
+    ]
+  },
+  {
+    "smiles": "COc1cc2ncnc(Cl)c2cc1O",
+    "inchikey": "ZBOFUZBKDHGCAF-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "gefitinib",
+        "step": "root.r0.m1.r0",
+        "role": "reactant",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      }
+    ]
+  },
+  {
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+    "inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "gefitinib",
+        "step": "root.r0.m1.r0",
+        "role": "product",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      },
+      {
+        "target": "gefitinib",
+        "step": "root.r0",
+        "role": "reactant",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      }
+    ]
+  },
+  {
+    "smiles": "ClCCCN1CCOCC1",
+    "inchikey": "PIAZYBLGBSMNLX-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "gefitinib",
+        "step": "root.r0",
+        "role": "reactant",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      }
+    ]
+  },
+  {
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+    "inchikey": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "gefitinib",
+        "step": "root.r0",
+        "role": "product",
+        "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107"
+      }
+    ]
+  },
+  {
+    "smiles": "CC(=O)OC(C)=O",
+    "inchikey": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m0.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "NC[C@H]1CNC(=O)O1",
+    "inchikey": "HUHZAMBLEKHDBP-VKHMYHEASA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m0.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "CC(=O)NC[C@H]1CNC(=O)O1",
+    "inchikey": "RNJIQYVMKXWZBO-YFKPBYRVSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m0.r0",
+        "role": "product",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      },
+      {
+        "target": "linezolid",
+        "step": "root.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "C1COCCN1",
+    "inchikey": "YNAVUWVOSKDBBP-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m1.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "Fc1ccc(Br)cc1F",
+    "inchikey": "YMQPKONILWWJQG-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m1.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "Fc1cc(Br)ccc1N1CCOCC1",
+    "inchikey": "LJQJHWZLMLYPJV-UHFFFAOYSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0.m1.r0",
+        "role": "product",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      },
+      {
+        "target": "linezolid",
+        "step": "root.r0",
+        "role": "reactant",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  },
+  {
+    "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+    "uses": [
+      {
+        "target": "linezolid",
+        "step": "root.r0",
+        "role": "product",
+        "source_sha256": "6335ea5485795f54756a3ab9c2c590290bcbe5a2405c2768ad882168a7611588"
+      }
+    ]
+  }
+]

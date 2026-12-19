@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "target": {
+    "name": "gefitinib",
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  },
+  "runs": [
+    {
+      "run_id": "route",
+      "model": "AiZynthFinder",
+      "model_version": "4.4.1",
+      "status": "success",
+      "source": "raw/route/routes.json",
+      "sha256": "6885abf707dd653edb295fde6b51b14d5cc67609bc8fa25010f8f572935da716"
+    },
+    {
+      "run_id": "conditions",
+      "model": "Parrot",
+      "model_version": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+      "status": "success",
+      "source": "raw/condition/conditions.csv",
+      "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+    },
+    {
+      "run_id": "askcos",
+      "model": "ASKCOS v2 FP-small",
+      "model_version": "fp-small-20191118",
+      "status": "success",
+      "source": "raw/askcos/results.json",
+      "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+    },
+    {
+      "run_id": "yield",
+      "model": "Yield-BERT",
+      "model_version": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "status": "unsupported",
+      "source": "raw/yield/raw-predictions.json",
+      "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+    }
+  ],
+  "steps": [
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "reactants": [
+        "Nc1ccc(F)c(Cl)c1",
+        "COc1cc2ncnc(Cl)c2cc1O"
+      ],
+      "product": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+      "reaction_class": "0.0 Unrecognized"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "reactants": [
+        "ClCCCN1CCOCC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O"
+      ],
+      "product": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+      "reaction_class": "0.0 Unrecognized"
+    }
+  ],
+  "estimates": [
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 323.7584736227989,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/0/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 320.0688714265823,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/1/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 321.77440477609633,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0/candidates/2/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 360.2315801024437,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/0/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 358.48716770410533,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/1/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "askcos",
+      "quantity": "temperature",
+      "value": 357.9695944368839,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1/candidates/2/temperature",
+      "rationale": "ASKCOS predicted temperature for this candidate set.",
+      "unit": "K"
+    },
+    {
+      "step_id": "route-0.root.r0.m1.r0",
+      "run_id": "yield",
+      "quantity": "yield",
+      "value": null,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/0",
+      "rationale": "Exact-input exploratory diagnostics do not establish applicability."
+    },
+    {
+      "step_id": "route-0.root.r0",
+      "run_id": "yield",
+      "quantity": "yield",
+      "value": null,
+      "evidence_kind": "prediction",
+      "applicability": "unknown",
+      "source_locator": "#/1",
+      "rationale": "Exact-input exploratory diagnostics do not establish applicability."
+    }
+  ],
+  "failures": []
+}

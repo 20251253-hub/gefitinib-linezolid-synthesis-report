@@ -9,6 +9,18 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 ## Execution
 
+### 저장소만 받은 경우
+
+저장소 링크와 이 스킬만 주어졌다면 전용 도구 없이 아래 순서를 따른다. 준비된 입력은 저장소의 `job/`에 그대로 들어 있으므로 스크립트를 실행하지 않아도 된다. 추론 설정은 사용할 수 있는 가장 높은 값을 쓴다. 저장소의 제출 보고서는 `high`로 작성했다.
+
+1. `job/task.md`를 먼저 읽는다. 작성 범위, 두 표적, 그대로 옮겨야 하는 표 항목과 그 출처가 여기 있다.
+2. `job/report-facts/`의 정리된 근거를 읽는다. 표적 요약은 `gefitinib.json`과 `linezolid.json`에, 절별 근거는 `job/report-facts/research-sections/`에 있다. `research-facts.json`은 같은 내용을 한 파일로 모은 사본이므로 절별 파일과 둘 중 하나만 읽는다.
+3. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다.
+4. 원시 모델 출력이 필요하면 `job/targets/<표적>/context/raw/` 아래의 해당 파일만 연다. 전부 읽을 필요는 없다.
+5. 보고서는 Markdown 한 문서로 쓰고 아래의 보고서 내용과 형식 규칙을 모두 적용한다.
+
+이 경로에서는 해시 검증기와 작업 전용 읽기·쓰기 도구를 호출하지 않는다. 선언된 근거에 없는 값을 채워 넣지 않는 규칙, 문헌 실측값과 모델 출력과 해석을 구분하는 규칙은 그대로 지킨다.
+
 ### New target and diagnostic jobs
 
 Use [target input](../../references/target-input.md) and the [pipeline](../../references/pipeline.md) to preserve the original input, structure provenance, stereochemistry, and salt form. Leave ambiguous identity unresolved. Record actual settings, outputs, and failures using the [setup](../../references/model-setup.md), [model selection](../../references/models.md), [evidence schema](../../references/evidence-schema.md), and [yield runner](../../references/yield-runner.md). When preparing evidence, submit only inputs supported by the model. Write using an approved Solar connection at no additional cost. Verify model identity from the execution record.
@@ -116,6 +128,15 @@ Name the subject of each geometry operation from its records. When the declared 
 - 모델 적용 범위는 선언된 `check_scope`의 모델과 비교 범위를 따른다. 이 기록이 없으면 현재 표적 예측에 실제로 쓴 모델과 미확인 적용 범위를 밝힌다. 이 행에는 해당 표적 출력·적용 한계·후속 검증을 쓰고, 조건 절의 모델 능력이나 수율 절의 공개 평가 방법을 다시 요약하지 않는다. 각 조건 모델의 제공·미제공 항목과 각 공개 평가의 방법·성능·평가 단위는 해당 절에 그대로 제시한다. 필요한 경우 그 절을 가리킨다. 후속 검증은 선언된 비교에 맞게 같은 반응·생성물·수율 측정 종점의 실측값을 현재 탐색값과 비교하고 실험 조건은 검증 메타데이터로 기록하는 내용으로 쓴다.
 
 네 행의 표 바로 뒤에는 작성 모델과 재생성 방법을 다음 한 문장으로 적는다. “이 보고서는 Solar Pro 4가 작성했으며, 동일한 synthesis-report 스킬과 선언 입력으로 보고서 생성을 다시 실행할 수 있다.” 후속 확인은 확인할 기록 또는 측정·비교 대상과 해당 시료를 직접 제시한다.
+
+### 8. 참고문헌
+
+보고서의 마지막 절은 참고문헌이며 20쪽 상한에 포함된다. 본문과 표에는 짧은 표시(문헌 식별자와 위치)만 쓰고 전체 서지와 링크는 이 절에 한 번만 모은다. 같은 출처를 여러 번 인용해도 항목은 하나다. 참고문헌을 두는 목적은 본문에서 같은 서지 정보를 되풀이하지 않고 분량을 줄이는 데 있다.
+
+- `literature_crosswalk`, `required_method_sources`, `chemical_reference.model_repositories`에 선언된 출처만 싣는다. 선언에 없는 문헌을 새로 만들지 않는다.
+- 각 항목에 선언된 식별자 또는 제목, 선언된 링크, 해당 위치(실시예 번호, 표 번호, 쪽수 등)를 쓴다. 링크와 위치는 선언된 값을 그대로 옮긴다.
+- 경로·조건·수율 예측에 사용한 모델 저장소는 별도 묶음으로 싣고, 기록된 체크포인트 식별자나 가중치 해시가 있으면 함께 쓴다. 실제로 실행하지 않은 모델은 참고문헌에 올리지 않는다.
+- 문헌 실측값, 모델 출력, 계산값의 구분은 본문에서 유지하고 이 절에는 출처만 제시한다.
 
 ## Format and release checks
 

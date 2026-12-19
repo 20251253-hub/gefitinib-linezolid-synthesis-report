@@ -1,0 +1,119 @@
+{
+  "schema": "literature-recovery-transcription-v1",
+  "origin": "author-derived transcription checked against two original experimental paragraphs",
+  "checked_date": "2026-12-06",
+  "volume_note": "Per-operation totals are arithmetic sums of the specified portions. Null means the cited experiment does not report a quantity or does not establish a comparable total, as specified by the relevant status or reason.",
+  "comparison_limit": "The methods can be compared qualitatively at their reported scales. The isolated masses and yields and the partial operation volumes do not establish a comparative total or a quantitative ranking of purification burden.",
+  "experiments": {
+    "G2": {
+      "id": "gefitinib-compound-3",
+      "target": "gefitinib",
+      "source": {
+        "citation": "Petr Knesl, Dirk Röseling and Ulrich Jordis, Molecules 2006, 11(4), 286–297, DOI 10.3390/11040286",
+        "locator": "Experimental, compound 3, printed p. 296, PDF p. 11, paragraph from phenol 20 charge through toluene crystallization",
+        "pdf_url": "https://www.mdpi.org/molecules/papers/11040286.pdf#page=11",
+        "pdf_sha256": "f8124e2b370b21a25f12390ef08b5488c018af221df9ce3dca8697413fd62c2b",
+        "pdf_bytes": 67888,
+        "online_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/#:~:text=29.5%20g%2C%2076%25"
+      },
+      "reported_isolated_result": {
+        "mass_g": 29.5,
+        "yield_percent": 76,
+        "purity": {
+          "operator": ">",
+          "percent": 99,
+          "method": "HPLC",
+          "sample": "isolated product after toluene crystallization"
+        }
+      },
+      "reaction_solvent": {
+        "material": "DMF",
+        "volume_ml": 500,
+        "status": "reported"
+      },
+      "workup_liquids": [
+        {
+          "operation": "receive reaction mixture",
+          "material": "crushed ice/water",
+          "volume_ml": null,
+          "status": "unreported"
+        },
+        {
+          "operation": "extract reaction mixture",
+          "material": "ethyl acetate",
+          "portions": 4,
+          "ml_per_portion": 150,
+          "operation_total_ml": 600,
+          "status": "portions reported, operation total calculated"
+        },
+        {
+          "operation": "wash combined organic layers",
+          "material": "brine",
+          "portions": 2,
+          "ml_per_portion": 100,
+          "operation_total_ml": 200,
+          "status": "portions reported, operation total calculated"
+        }
+      ],
+      "final_purification": {
+        "method": "crystallization",
+        "solvent": "toluene",
+        "solvent_volume_ml": null,
+        "volume_status": "unreported"
+      },
+      "standardized_total_purification_solvent_ml": null,
+      "standardized_total_reason": "Crystallization solvent volume is unreported. A broader workup-plus-purification volume is also incomplete because the crushed ice/water quantity is unreported."
+    },
+    "L3": {
+      "id": "linezolid-cn102850288a-embodiment-1",
+      "target": "linezolid",
+      "source": {
+        "citation": "CN102850288A, published 2013-01-02",
+        "locator": "Embodiment 1 heading [0021] and experimental paragraph [0022], description p. 4/6, PDF p. 6",
+        "pdf_url": "https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6",
+        "pdf_sha256": "e12ddc72c42c6f5d3c2a70dee8c1b8f4214f53fbbbb5369df6e628ef6061c7d8",
+        "pdf_bytes": 274145,
+        "online_text_url": "https://patents.google.com/patent/CN102850288A/zh#:~:text=1.31g"
+      },
+      "reported_isolated_result": {
+        "mass_g": 1.31,
+        "yield_percent": 88,
+        "purity": null,
+        "purity_status": "No quantitative product purity in [0022]"
+      },
+      "reaction_solvent": {
+        "material": "1,4-dioxane",
+        "volume_ml": 10,
+        "role": "Solvent for the ligand solution added to the reaction",
+        "status": "reported"
+      },
+      "workup_liquids": [
+        {
+          "operation": "wash after diatomaceous-earth filtration",
+          "material": "dichloromethane",
+          "portions": 2,
+          "ml_per_portion": 50,
+          "operation_total_ml": 100,
+          "status": "portions reported, operation total calculated"
+        }
+      ],
+      "final_purification": {
+        "method": "silica-gel column chromatography",
+        "eluent_components_in_ratio_order": [
+          "ethyl acetate",
+          "petroleum ether"
+        ],
+        "petroleum_ether_boiling_range_c": [
+          60,
+          90
+        ],
+        "reported_eluent_ratio": "2:1",
+        "eluent_volume_ml": null,
+        "volume_status": "unreported"
+      },
+      "reaction_vessel_capacity_ml": 50,
+      "standardized_total_purification_solvent_ml": null,
+      "standardized_total_reason": "Column eluent volume is unreported. Its ratio gives composition, and the 50 mL vessel label gives flask capacity."
+    }
+  }
+}

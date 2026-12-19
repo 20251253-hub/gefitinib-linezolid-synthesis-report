@@ -1,0 +1,516 @@
+{
+"chemical_interpretation": {
+"G1": {
+"bond_displaced": "quinazoline C4–Cl",
+"bond_formed": "quinazoline C4–aniline N",
+"course_explanation": {
+"electron_pair_movement": "아닐린 N 비공유전자쌍 → 퀴나졸린 C4, C4=N3 π 전자쌍 → N3. N3 전자쌍이 C4=N3를 회복하고 C4–Cl 결합 전자쌍은 Cl로 이동한다. 탈양성자화 시 아닐린 N–H 결합 전자쌍은 N으로 돌아간다.",
+"evidence_level": "동일 기질의 실험 선례 · 교육용 화살표",
+"experimental_roles": "아닐린은 친핵체, 퀴나졸린 C4는 친전자 부위다. 이소프로판올은 반응 용매와 세척 용매다. 별도 염기나 촉매는 기재되지 않았다.",
+"formal_charge_scope": "교육용 구조에서 아닐린 N은 0 → +1 → 0, 고리 N3는 0 → −1 → 0이다. 이탈 Cl의 형식전하는 −1이다.",
+"limitations": "실험은 생성물 연결성을 뒷받침한다. 중간체, 양성자 수용체, 소단계 순서는 확인되지 않았다.",
+"primary_urls": [
+"https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=88"
+]
+},
+"retained": [
+"aniline-derived aryl Cl and F",
+"quinazoline C6 phenol"
+],
+"source": {
+"locator": "/selected_route/steps/0/reaction_smiles",
+"original_source": {
+"locator": "/selected_route/steps/0/reaction_smiles",
+"path": "targets/gefitinib/context/solar-context.json",
+"sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+},
+"path": "targets/gefitinib/context/solar-context.json",
+"sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+},
+"step_id": "gefitinib:route-0.root.r0.m1.r0",
+"transformation": "quinazoline_C4_anilino_substitution",
+"verification_record": {
+"locator": "/records/0",
+"path": "targets/gefitinib/research/chemistry/gefitinib-bond-changes.json",
+"sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1"
+}
+},
+"G2": {
+"bond_displaced": "terminal primary alkyl C–Cl",
+"bond_formed": "quinazoline C6 phenolic O–terminal alkyl C",
+"course_explanation": {
+"electron_pair_movement": "염기 O 비공유전자쌍 → 페놀의 H, O–H 결합 전자쌍 → 페놀 O. 페녹사이드 O 비공유전자쌍 → 말단 1차 탄소, C–Cl 결합 전자쌍 → Cl.",
+"evidence_level": "동일 기질의 실험 선례 · 문헌이 제안한 Williamson 기전",
+"experimental_roles": "페놀은 친핵체 전구체, 말단 알킬 클로라이드는 친전자체다. 실험에서 K₂CO₃는 염기, DMF는 극성 비양성자성 반응 용매다.",
+"formal_charge_scope": "제안 도식에서 페놀 O는 0 → −1 → 0이며 이탈 Cl의 형식전하는 −1이다.",
+"limitations": "Sousa 그림 II.11의 염기는 OH⁻로 그려졌고 실험에는 K₂CO₃가 기재됐다. 용액 속 이온 상태와 경쟁 O/N 알킬화의 순서는 확인되지 않았다.",
+"primary_urls": [
+"https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43",
+"https://www.mdpi.org/molecules/papers/11040286.pdf#page=11"
+]
+},
+"retained": [
+"quinazoline C4–anilino NH bond and the anilino N–H",
+"aniline-derived aryl Cl and F",
+"morpholine ring"
+],
+"source": {
+"locator": "/selected_route/steps/1/reaction_smiles",
+"original_source": {
+"locator": "/selected_route/steps/1/reaction_smiles",
+"path": "targets/gefitinib/context/solar-context.json",
+"sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+},
+"path": "targets/gefitinib/context/solar-context.json",
+"sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+},
+"step_id": "gefitinib:route-0.root.r0",
+"transformation": "phenolic_O_alkylation",
+"verification_record": {
+"locator": "/records/1",
+"path": "targets/gefitinib/research/chemistry/gefitinib-bond-changes.json",
+"sha256": "6a08dc8ba549a0ed3b836cd559543f0f94da2af7a9f936a5205e90335752e6b1"
+}
+},
+"L1": {
+"bond_formed": "N-C(=O) of the acetyl group",
+"course_explanation": {
+"electron_pair_movement": "곁사슬 아민 N 비공유전자쌍 → 아세트산 무수물의 카보닐 C, C=O π 전자쌍 → O. O 전자쌍이 C=O를 회복하고 아실 C–O 결합 전자쌍은 이탈하는 아세트산 이온의 O로 간다. 탈양성자화 시 N–H 결합 전자쌍은 N으로 돌아간다.",
+"evidence_level": "유사 기질의 실험 선례 · 교육용 화살표",
+"experimental_roles": "예 25에서 아세트산 무수물은 아세틸 공여체, NaOH는 pH 조절제다. 디클로로메탄은 유기상 및 추출 용매, 아세트산 에틸은 재결정 용매다.",
+"formal_charge_scope": "교육용 중간체에서 아민 N은 +1, 카보닐 O는 −1이다. 생성물의 아미드 N과 카보닐 O는 중성이며 고리 N–H는 유지된다.",
+"limitations": "예 25의 고리 N은 이미 아릴화돼 있다. 선택 L1의 두 N 사이 선택성, 반응 매질, 중간체와 양성자 전달 경로는 확인되지 않았다.",
+"primary_urls": [
+"https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=16"
+]
+},
+"reacting_atom": "side-chain primary amine N",
+"ring_NH": "retained in proposed product"
+},
+"L2": {
+"aryl_feed": "1-bromo-3,4-difluorobenzene",
+"bond_displaced": "The C-F bond at that same aryl carbon.",
+"bond_formed": "Morpholine N-aryl C at the carbon that bore F para to Br in the reactant.",
+"course_explanation": {
+"electron_pair_movement": "소단계의 전자쌍 이동은 미확인이다.",
+"evidence_level": "선택 경로의 구조 비교 · 카복실산 유사체 실험 선례",
+"experimental_roles": "예 16의 3,4-디플루오로벤조산 유사체에서 모르폴린은 N 공급원 및 반응 매질이다. 염산은 산성화, 물은 세척, 에탄올은 재결정에 쓰였다.",
+"formal_charge_scope": "선택 경로에서 모르폴린 N은 전후 모두 중성이며 N–H에서 H 없는 N으로 바뀐다. Br에 para인 F를 모르폴린 N이 대체하고, 남은 F는 Br에 meta, 모르폴린에 ortho다.",
+"limitations": "선택된 브로모아렌의 실험 성립 여부, 위치선택성, 전자쌍 이동 순서와 양성자 수용체는 확인되지 않았다.",
+"primary_urls": [
+"https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=14"
+]
+},
+"leaving_atom": "F para to Br",
+"product_position": {
+"retained_f_relative_to_morpholinyl": "ortho",
+"retained_f_relative_to_retained_br": "meta",
+"sources": [
+{
+"locator": "/selected_route/steps/1/product",
+"original_source": {
+"locator": "/selected_route/steps/1/product",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+},
+{
+"locator": "line 12",
+"original_source": {
+"locator": "line 12",
+"path": "report-facts/linezolid-patent-precedent.md",
+"sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+},
+"path": "targets/gefitinib/research/literature/linezolid-patent-precedent.md",
+"sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+}
+],
+"structure_scope": "L2_intermediate_product"
+},
+"retained": [
+"Br",
+"other F"
+],
+"source": {
+"locator": "/selected_route/steps/1/reaction_smiles",
+"original_source": {
+"locator": "/selected_route/steps/1/reaction_smiles",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+}
+},
+"L3": {
+"bond_formed": "oxazolidinone ring-N to aryl-C formerly bearing Br",
+"course_explanation": {
+"electron_pair_movement": "형식적 탈양성자화에서 염기 비공유전자쌍 → 고리 N–H의 H, N–H 결합 전자쌍 → 고리 N. 아릴 C–Br 결합 활성화와 C–N 결합 형성의 소단계 화살표는 미확인이다.",
+"evidence_level": "동일 기질의 실험 선례 · 형식전하 설명만 가능",
+"experimental_roles": "CuI는 구리 전구체, K₂CO₃는 염기, (±)-1,2-사이클로헥산다이아민은 리간드 성분이다. 1,4-다이옥세인은 반응 용매, N₂는 불활성 분위기다.",
+"formal_charge_scope": "고리 N은 출발물과 생성물에서 중성이다. 탈양성자화 도식의 N⁻와 이탈 Br⁻는 형식전하 표시이며 실제 자유 이온 상태는 확인되지 않았다.",
+"limitations": "특허는 생성물과 조건을 보고한다. 활성 구리 종, 산화수 변화 및 촉매 순환은 확인되지 않았다.",
+"primary_urls": [
+"https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6"
+]
+},
+"oxazolidinone_partner": "(5S) acetamidomethyl oxazolidinone; side-chain N is acetylated, ring N is NH before arylation",
+"product_class": "N-aryl oxazolidinone",
+"retained": [
+"aryl F",
+"C5 S stereochemistry"
+]
+},
+"candidate_precedent_comparison": {
+"comparison_boundaries": {
+"amount_comparison": "not_comparable_absent_fields_or_unknown_units",
+"duration_comparison": "not_comparable_candidate_time_not_output",
+"role_equivalence": "not_established_from_component_identity",
+"unknown_identity": "not_a_demonstrated_difference",
+"unlisted_scope": "compared_record_only"
+},
+"display_table": {
+"headers": [
+"단계·후보",
+"문헌·위치",
+"성분 대조",
+"온도 대조",
+"비교 한계"
+],
+"layout_contract": "candidate-precedent-table-only-v1",
+"literature_layout_contract": "literature-tables-only-v1",
+"rows": [
+{
+"pair_pointer": "/pairs/0",
+"precedent_pointer": "/literature_crosswalk/4",
+"table_cells": [
+"G2 · Parrot 1순위 · CSV line 17",
+"[원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/) Knesl et al. Molecules 2006 11(4), 286–297, compound 3, p 296",
+"공통 정체성: DMF, 탄산칼륨",
+"Parrot 미출력 / 문헌 80 °C / 비교 불가",
+"모델 슬롯만 · 실험 역할 미검증"
+]
+},
+{
+"pair_pointer": "/pairs/1",
+"precedent_pointer": "/literature_crosswalk/4",
+"table_cells": [
+"G2 · ASKCOS 1순위 · #/1/candidates/0",
+"[원문](https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/) Knesl et al. Molecules 2006 11(4), 286–297, compound 3, p 296",
+"공통 정체성: DMF, 탄산칼륨 / TBAI: 비교 문헌 기록에 대응 성분 없음",
+"예측 87.08 °C / 문헌 80 °C / 예측−문헌 +7.08 °C",
+"역할 미배정 · 실험 역할 비교 불가"
+]
+},
+{
+"pair_pointer": "/pairs/2",
+"precedent_pointer": "/literature_crosswalk/9",
+"table_cells": [
+"L3 · Parrot 1순위 · CSV line 32",
+"[원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6) CN102850288A Example 1 [0021–0022]",
+"공통 정체성: 1,4-다이옥세인, 탄산칼륨 / 다이아민: (1R,2R) 대 (±)-라세미체 / `I[Cu]I`: 정체성 미해결",
+"Parrot 미출력 / 문헌 110 °C / 비교 불가",
+"모델 슬롯만 · 실험 역할 미검증 / CuI 동일성 미확인"
+]
+},
+{
+"pair_pointer": "/pairs/3",
+"precedent_pointer": "/literature_crosswalk/9",
+"table_cells": [
+"L3 · ASKCOS 1순위 · #/2/candidates/0",
+"[원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6) CN102850288A Example 1 [0021–0022]",
+"공통 정체성: 1,4-다이옥세인 / 인산삼칼륨 대 탄산칼륨 / `[Cu]I`: CuI 표현 대응 / 문헌 다이아민: 후보 목록에 없음",
+"예측 92.81 °C / 문헌 110 °C / 예측−문헌 −17.19 °C",
+"역할 미배정 · 실험 역할 비교 불가"
+]
+}
+],
+"table_contract": "candidate-precedent-five-column-v1"
+},
+"evidence_kind": "author_derived_comparison",
+"identity_index": {
+"json_pointer": "/chemical_reference/condition_components",
+"lookup": "exact_token_check_required",
+"section": "chemical_reference/condition_components"
+},
+"model_fields": {
+"ASKCOS": {
+"amount": "present_units_unknown",
+"equivalents": "not_verified",
+"roles": "unassigned",
+"temperature": "predicted",
+"time": "not_output"
+},
+"Parrot": {
+"amount": "not_output",
+"equivalents": "not_output",
+"roles": "named_model_slots_only",
+"temperature": "not_output",
+"time": "not_output"
+}
+},
+"pairs": [
+{
+"candidate_ref": {
+"locator": "CSV line 17",
+"source_id": "g2_parrot"
+},
+"components": [
+{
+"identity_index": 5,
+"occurrence": "solvent1",
+"precedent_component": "dmf",
+"relationship": "same_named_identity",
+"token": "CN(C)C=O"
+},
+{
+"identity_index": 8,
+"occurrence": "reagent1",
+"precedent_component": "potassium_carbonate",
+"relationship": "same_named_identity",
+"token": "O=C([O-])[O-].[K+].[K+]"
+}
+],
+"model": "Parrot",
+"precedent_id": "knesl_3",
+"rank": 1,
+"step": "G2",
+"temperature_comparison": "not_comparable"
+},
+{
+"candidate_ref": {
+"locator": "/1/candidates/0",
+"source_id": "g2_askcos"
+},
+"components": [
+{
+"identity_index": 5,
+"occurrence": "/reagents/CN(C)C=O",
+"precedent_component": "dmf",
+"relationship": "same_named_identity",
+"token": "CN(C)C=O"
+},
+{
+"identity_index": 6,
+"occurrence": "/reagents/O=C(O[K])O[K]",
+"precedent_component": "potassium_carbonate",
+"relationship": "same_named_identity",
+"token": "O=C(O[K])O[K]"
+},
+{
+"identity_index": 4,
+"occurrence": "/reagents/CCCC[N+](CCCC)(CCCC)CCCC.[I-]",
+"relationship": "no_corresponding_component_in_compared_record",
+"token": "CCCC[N+](CCCC)(CCCC)CCCC.[I-]"
+}
+],
+"model": "ASKCOS",
+"precedent_id": "knesl_3",
+"rank": 1,
+"step": "G2",
+"temperature_comparison": {
+"difference_c": "7.08",
+"display_c": "87.08",
+"display_k": "360.23",
+"raw_k": 360.2315801024437,
+"status": "numeric_difference"
+}
+},
+{
+"candidate_ref": {
+"locator": "CSV line 32",
+"source_id": "l3_parrot"
+},
+"components": [
+{
+"identity_index": 16,
+"occurrence": "solvent1",
+"precedent_component": "dioxane",
+"relationship": "same_named_identity",
+"token": "C1COCCO1"
+},
+{
+"identity_index": 19,
+"occurrence": "catalyst1",
+"precedent_component": "copper_iodide",
+"relationship": "unresolved_identity",
+"token": "I[Cu]I"
+},
+{
+"identity_index": 20,
+"occurrence": "reagent1",
+"precedent_component": "cyclohexanediamine",
+"relationship": "same_family_different_stereochemical_specification",
+"token": "N[C@@H]1CCCC[C@H]1N"
+},
+{
+"identity_index": 8,
+"occurrence": "reagent2",
+"precedent_component": "potassium_carbonate",
+"relationship": "same_named_identity",
+"token": "O=C([O-])[O-].[K+].[K+]"
+}
+],
+"model": "Parrot",
+"precedent_id": "cn_example_1",
+"rank": 1,
+"step": "L3",
+"temperature_comparison": "not_comparable"
+},
+{
+"candidate_ref": {
+"locator": "/2/candidates/0",
+"source_id": "l3_askcos"
+},
+"components": [
+{
+"identity_index": 16,
+"occurrence": "/reagents/C1COCCO1",
+"precedent_component": "dioxane",
+"relationship": "same_named_identity",
+"token": "C1COCCO1"
+},
+{
+"identity_index": 17,
+"occurrence": "/reagents/O=P(O[K])(O[K])O[K]",
+"precedent_component": "potassium_carbonate",
+"relationship": "different_identity",
+"token": "O=P(O[K])(O[K])O[K]"
+},
+{
+"identity_index": 18,
+"occurrence": "/reagents/[Cu]I",
+"precedent_component": "copper_iodide",
+"relationship": "same_named_representation",
+"token": "[Cu]I"
+}
+],
+"model": "ASKCOS",
+"precedent_components_unlisted_in_candidate": [
+"cyclohexanediamine"
+],
+"precedent_id": "cn_example_1",
+"rank": 1,
+"step": "L3",
+"temperature_comparison": {
+"difference_c": "-17.19",
+"display_c": "92.81",
+"display_k": "365.96",
+"raw_k": 365.95601533055304,
+"status": "numeric_difference"
+}
+}
+],
+"precedents": {
+"cn_example_1": {
+"charge_scope": "amounts_not_normalized_in_this_projection",
+"components": {
+"copper_iodide": {
+"identity": "CuI"
+},
+"cyclohexanediamine": {
+"identity": "1,2-cyclohexanediamine",
+"stereochemical_specification": "racemate_reported"
+},
+"dioxane": {
+"identity": "1,4-dioxane",
+"reported_role": "solvent"
+},
+"potassium_carbonate": {
+"identity": "potassium carbonate"
+}
+},
+"crosswalk_pointer": "/literature_crosswalk/9",
+"form_scope": "exact_reported_substrate_pair_and_S_product",
+"reference": {
+"locator": "line 19, Example 1 [0021-0022]",
+"source_id": "l3_literature"
+},
+"temperature_c": 110,
+"time_h": 20
+},
+"knesl_3": {
+"charge_scope": {
+"electrophile_amount": "not_reported_in_cited_record",
+"phenol": "reported",
+"potassium_carbonate": "reported"
+},
+"components": {
+"dmf": {
+"identity": "DMF",
+"reported_role": "solvent"
+},
+"potassium_carbonate": {
+"identity": "potassium carbonate"
+}
+},
+"crosswalk_pointer": "/literature_crosswalk/4",
+"form_scope": "named_reactants_actual_electrophile_form_not_independently_verified",
+"reference": {
+"locator": "line 23, compound 3, p. 296",
+"source_id": "g2_literature"
+},
+"temperature_c": 80,
+"time_h": 12
+}
+},
+"schema": "candidate-precedent-comparison-v1",
+"sources": {
+"g2_askcos": {
+"path": "targets/gefitinib/context/raw/askcos/results.json",
+"sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+},
+"g2_literature": {
+"original_source": {
+"path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+"sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+},
+"path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+"sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+},
+"g2_parrot": {
+"path": "targets/gefitinib/context/raw/condition/conditions.csv",
+"sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+},
+"l3_askcos": {
+"path": "targets/linezolid/context/raw/askcos/results.json",
+"sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+},
+"l3_literature": {
+"original_source": {
+"path": "report-facts/linezolid-patent-precedent.md",
+"sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+},
+"path": "targets/gefitinib/research/literature/linezolid-patent-precedent.md",
+"sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+},
+"l3_parrot": {
+"path": "targets/linezolid/context/raw/condition/conditions.csv",
+"sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+}
+},
+"temperature_display": {
+"comparison_unit": "degC",
+"difference_basis": "display_prediction_c_minus_reported_precedent_c",
+"display_decimals": 2,
+"display_source": {
+"g2_locator": "/required_model_results/rows/1/askcos",
+"l3_locator": "/required_model_results/rows/4/askcos",
+"section": "required_model_results"
+},
+"kelvin_to_celsius_offset": 273.15,
+"raw_unit": "K",
+"rounding": "ROUND_HALF_UP",
+"rounding_basis": "convert_raw_then_round_each_unit"
+}
+},
+"gefitinib_ring_core": {
+"carbonyls_in_current_ring_core": 0,
+"korean": "퀴나졸린",
+"name": "quinazoline"
+},
+"source": "conditions"
+}
+}

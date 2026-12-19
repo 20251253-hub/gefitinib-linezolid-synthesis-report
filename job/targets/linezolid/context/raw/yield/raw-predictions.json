@@ -1,0 +1,47 @@
+[
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m0.r0",
+    "reaction_smiles": "CC(=O)OC(C)=O.NC[C@H]1CNC(=O)O1>>CC(=O)NC[C@H]1CNC(=O)O1",
+    "scenario_id": "route-reactants-and-products-only",
+    "applicability": "unknown",
+    "validated_yield_percent": null,
+    "token_count_with_special_tokens": 49,
+    "status": "exploratory",
+    "diagnostic": {
+      "normalized_prediction": 0.4236641824245453,
+      "unclipped_model_percent": 68.11863712542868,
+      "outside_0_to_100": false
+    }
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m1.r0",
+    "reaction_smiles": "C1COCCN1.Fc1ccc(Br)cc1F>>Fc1cc(Br)ccc1N1CCOCC1",
+    "scenario_id": "route-reactants-and-products-only",
+    "applicability": "unknown",
+    "validated_yield_percent": null,
+    "token_count_with_special_tokens": 45,
+    "status": "exploratory",
+    "diagnostic": {
+      "normalized_prediction": 0.22838522493839264,
+      "unclipped_model_percent": 62.91284412303016,
+      "outside_0_to_100": false
+    }
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0",
+    "reaction_smiles": "CC(=O)NC[C@H]1CNC(=O)O1.Fc1cc(Br)ccc1N1CCOCC1>>CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "scenario_id": "route-reactants-and-products-only",
+    "applicability": "unknown",
+    "validated_yield_percent": null,
+    "token_count_with_special_tokens": 85,
+    "status": "exploratory",
+    "diagnostic": {
+      "normalized_prediction": -0.20613417029380798,
+      "unclipped_model_percent": 51.32932249722148,
+      "outside_0_to_100": false
+    }
+  }
+]

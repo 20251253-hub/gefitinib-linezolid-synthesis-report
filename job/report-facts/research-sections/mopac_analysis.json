@@ -1,0 +1,12 @@
+{
+  "mopac_analysis": {
+    "final_gradient_norm": 0.94135,
+    "limits": "not a DMF equilibrium, N-H pKa, kinetic barrier or yield prediction",
+    "method": "single-conformer PM6 O-H pKa; aqueous COSMO epsilon78.4",
+    "pka": 8.167,
+    "site": "O22-H33",
+    "source": "mopac",
+    "step": "G2 phenolic intermediate",
+    "target": "gefitinib"
+  }
+}

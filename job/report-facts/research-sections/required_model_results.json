@@ -1,0 +1,293 @@
+{
+  "required_model_results": {
+    "capability_score_limit": "점수로 모델 간 순위나 반응 성공 확률을 판단할 수 없다.",
+    "csv_line_convention": "One-based physical file line including header; not a returned page offset.",
+    "json_pointer_convention": "Each target has its own zero-based array. Do not renumber across targets.",
+    "layout_contract": "condition-tables-only-v1",
+    "rows": [
+      {
+        "askcos": {
+          "amounts_omitted_reason": "Raw amount units are unknown.",
+          "component_smiles": [
+            "CC(C)O"
+          ],
+          "rank": 1,
+          "roles_unassigned": true,
+          "score": 0.38478509749536727,
+          "source": {
+            "bytes": 2778,
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          },
+          "source_locator": "#/0/candidates/0",
+          "temperature_c": 50.61,
+          "temperature_k": 323.76
+        },
+        "depends_on": [],
+        "parrot": {
+          "beam_score": "-0.49027",
+          "catalyst1": null,
+          "rank": 1,
+          "reagent1": null,
+          "reagent2": null,
+          "solvent1": "CC(C)O",
+          "solvent2": null,
+          "source": {
+            "bytes": 1547,
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          "source_csv_line": 2
+        },
+        "report_step": "G1",
+        "step_id": "gefitinib:route-0.root.r0.m1.r0",
+        "table_cells": {
+          "askcos": [
+            "G1",
+            "0.384785",
+            "`CC(C)O`",
+            "50.61 / 323.76",
+            "#/0/candidates/0"
+          ],
+          "parrot": [
+            "G1",
+            "-0.49027",
+            "solvent1: `CC(C)O`; solvent2: null",
+            "catalyst1: null; reagent1: null; reagent2: null",
+            "CSV line 2"
+          ]
+        },
+        "target": "gefitinib"
+      },
+      {
+        "askcos": {
+          "amounts_omitted_reason": "Raw amount units are unknown.",
+          "component_smiles": [
+            "CN(C)C=O",
+            "O=C(O[K])O[K]",
+            "CCCC[N+](CCCC)(CCCC)CCCC.[I-]"
+          ],
+          "rank": 1,
+          "roles_unassigned": true,
+          "score": 0.0844330559715876,
+          "source": {
+            "bytes": 2778,
+            "path": "targets/gefitinib/context/raw/askcos/results.json",
+            "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0"
+          },
+          "source_locator": "#/1/candidates/0",
+          "temperature_c": 87.08,
+          "temperature_k": 360.23
+        },
+        "depends_on": [
+          "G1"
+        ],
+        "parrot": {
+          "beam_score": "-0.67825",
+          "catalyst1": null,
+          "rank": 1,
+          "reagent1": "O=C([O-])[O-].[K+].[K+]",
+          "reagent2": null,
+          "solvent1": "CN(C)C=O",
+          "solvent2": null,
+          "source": {
+            "bytes": 1547,
+            "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+            "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289"
+          },
+          "source_csv_line": 17
+        },
+        "report_step": "G2",
+        "step_id": "gefitinib:route-0.root.r0",
+        "table_cells": {
+          "askcos": [
+            "G2",
+            "0.084433",
+            "`CN(C)C=O`; `O=C(O[K])O[K]`; `CCCC[N+](CCCC)(CCCC)CCCC.[I-]`",
+            "87.08 / 360.23",
+            "#/1/candidates/0"
+          ],
+          "parrot": [
+            "G2",
+            "-0.67825",
+            "solvent1: `CN(C)C=O`; solvent2: null",
+            "catalyst1: null; reagent1: `O=C([O-])[O-].[K+].[K+]`; reagent2: null",
+            "CSV line 17"
+          ]
+        },
+        "target": "gefitinib"
+      },
+      {
+        "askcos": {
+          "amounts_omitted_reason": "Raw amount units are unknown.",
+          "component_smiles": [
+            "c1ccncc1"
+          ],
+          "rank": 1,
+          "roles_unassigned": true,
+          "score": 0.08953845240261815,
+          "source": {
+            "bytes": 3963,
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          },
+          "source_locator": "#/0/candidates/0",
+          "temperature_c": 22.84,
+          "temperature_k": 295.99
+        },
+        "depends_on": [],
+        "parrot": {
+          "beam_score": "-2.69924",
+          "catalyst1": null,
+          "rank": 1,
+          "reagent1": "CCN(CC)CC",
+          "reagent2": null,
+          "solvent1": "ClCCl",
+          "solvent2": null,
+          "source": {
+            "bytes": 2583,
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          "source_csv_line": 2
+        },
+        "report_step": "L1",
+        "step_id": "linezolid:route-0.root.r0.m0.r0",
+        "table_cells": {
+          "askcos": [
+            "L1",
+            "0.089538",
+            "`c1ccncc1`",
+            "22.84 / 295.99",
+            "#/0/candidates/0"
+          ],
+          "parrot": [
+            "L1",
+            "-2.69924",
+            "solvent1: `ClCCl`; solvent2: null",
+            "catalyst1: null; reagent1: `CCN(CC)CC`; reagent2: null",
+            "CSV line 2"
+          ]
+        },
+        "target": "linezolid"
+      },
+      {
+        "askcos": {
+          "amounts_omitted_reason": "Raw amount units are unknown.",
+          "component_smiles": [
+            "CN(C)C=O",
+            "O",
+            "O=C(O[K])O[K]"
+          ],
+          "rank": 1,
+          "roles_unassigned": true,
+          "score": 0.009793153544331584,
+          "source": {
+            "bytes": 3963,
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          },
+          "source_locator": "#/1/candidates/0",
+          "temperature_c": 93.21,
+          "temperature_k": 366.36
+        },
+        "depends_on": [],
+        "parrot": {
+          "beam_score": "-2.57933",
+          "catalyst1": null,
+          "rank": 1,
+          "reagent1": "O=C([O-])[O-].[K+].[K+]",
+          "reagent2": null,
+          "solvent1": "CN(C)C=O",
+          "solvent2": null,
+          "source": {
+            "bytes": 2583,
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          "source_csv_line": 17
+        },
+        "report_step": "L2",
+        "step_id": "linezolid:route-0.root.r0.m1.r0",
+        "table_cells": {
+          "askcos": [
+            "L2",
+            "0.009793",
+            "`CN(C)C=O`; `O`; `O=C(O[K])O[K]`",
+            "93.21 / 366.36",
+            "#/1/candidates/0"
+          ],
+          "parrot": [
+            "L2",
+            "-2.57933",
+            "solvent1: `CN(C)C=O`; solvent2: null",
+            "catalyst1: null; reagent1: `O=C([O-])[O-].[K+].[K+]`; reagent2: null",
+            "CSV line 17"
+          ]
+        },
+        "target": "linezolid"
+      },
+      {
+        "askcos": {
+          "amounts_omitted_reason": "Raw amount units are unknown.",
+          "component_smiles": [
+            "C1COCCO1",
+            "O=P(O[K])(O[K])O[K]",
+            "[Cu]I"
+          ],
+          "rank": 1,
+          "roles_unassigned": true,
+          "score": 0.07343502918883536,
+          "source": {
+            "bytes": 3963,
+            "path": "targets/linezolid/context/raw/askcos/results.json",
+            "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde"
+          },
+          "source_locator": "#/2/candidates/0",
+          "temperature_c": 92.81,
+          "temperature_k": 365.96
+        },
+        "depends_on": [
+          "L1",
+          "L2"
+        ],
+        "parrot": {
+          "beam_score": "-1.65653",
+          "catalyst1": "I[Cu]I",
+          "rank": 1,
+          "reagent1": "N[C@@H]1CCCC[C@H]1N",
+          "reagent2": "O=C([O-])[O-].[K+].[K+]",
+          "solvent1": "C1COCCO1",
+          "solvent2": null,
+          "source": {
+            "bytes": 2583,
+            "path": "targets/linezolid/context/raw/condition/conditions.csv",
+            "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc"
+          },
+          "source_csv_line": 32
+        },
+        "report_step": "L3",
+        "step_id": "linezolid:route-0.root.r0",
+        "table_cells": {
+          "askcos": [
+            "L3",
+            "0.073435",
+            "`C1COCCO1`; `O=P(O[K])(O[K])O[K]`; `[Cu]I`",
+            "92.81 / 365.96",
+            "#/2/candidates/0"
+          ],
+          "parrot": [
+            "L3",
+            "-1.65653",
+            "solvent1: `C1COCCO1`; solvent2: null",
+            "catalyst1: `I[Cu]I`; reagent1: `N[C@@H]1CCCC[C@H]1N`; reagent2: `O=C([O-])[O-].[K+].[K+]`",
+            "CSV line 32"
+          ]
+        },
+        "target": "linezolid"
+      }
+    ],
+    "scope": "Current target-local rank-one records; preserve source paths and locators exactly.",
+    "table_contract": "rank-one-five-column-v1"
+  }
+}

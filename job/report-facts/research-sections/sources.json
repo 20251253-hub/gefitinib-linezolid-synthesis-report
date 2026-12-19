@@ -1,0 +1,140 @@
+{
+  "sources": {
+    "approach_geometry": {
+      "original_source": {
+        "path": "targets/gefitinib/research/010/README.md",
+        "sha256": "75c0130f84cfa332734acbbb0428af06e5f18e81c1f890c1cfd40d0e7c33751c"
+      },
+      "path": "targets/gefitinib/research/geometry/approach.md",
+      "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+    },
+    "cn": {
+      "original_source": {
+        "path": "report-facts/linezolid-patent-precedent.md",
+        "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+      },
+      "path": "targets/gefitinib/research/literature/linezolid-patent-precedent.md",
+      "sha256": "294d424af88570bbd5b996be32f851c2b3c56643080f6cbd1c2ec1aaa413678d"
+    },
+    "conditions": {
+      "original_source": {
+        "path": "targets/gefitinib/research/002/condition-property-review.md",
+        "sha256": "999f17cf16f23bd63d419b08428e5b6c3783da50f3f0ceb6f98c9a93c95d0cdb"
+      },
+      "path": "targets/gefitinib/research/literature/condition-property-review.md",
+      "sha256": "4ad6a2706f28fc0b41f5a8b01aca1d2e28ff9dd38b471ea86fe77a4619063d9e"
+    },
+    "current_gefitinib_yield": {
+      "path": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+      "sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+    },
+    "current_linezolid_yield": {
+      "path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+      "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+    },
+    "drfp": {
+      "original_source": {
+        "path": "targets/gefitinib/research/011/README.md",
+        "sha256": "ecbe42fc60b01b7aa9cc1660ecf1fee6a3b96f117e3f552b87f197babef429ed"
+      },
+      "path": "targets/gefitinib/research/controls/drfp-control.md",
+      "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f"
+    },
+    "ds_record": {
+      "original_source": {
+        "path": "targets/gefitinib/research/linked/025/native-image-export.json",
+        "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+      },
+      "path": "targets/gefitinib/research/geometry/native-image-export.json",
+      "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+    },
+    "epi_protocol": {
+      "original_source": {
+        "path": "targets/gefitinib/research/linked/010/protocol.json",
+        "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44"
+      },
+      "path": "targets/gefitinib/research/epi/protocol.json",
+      "sha256": "3f4f2ba71cd9d027517da5b873d83d695f8df95bbb65a21ac21bdde6d60e3e44"
+    },
+    "epi_raw": {
+      "original_source": {
+        "path": "targets/gefitinib/research/linked/009/raw-output.json",
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+      },
+      "path": "targets/gefitinib/research/epi/raw-output.json",
+      "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+    },
+    "gefitinib_context": {
+      "original_source": {
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+      },
+      "path": "targets/gefitinib/context/solar-context.json",
+      "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+    },
+    "linezolid_context": {
+      "original_source": {
+        "path": "targets/linezolid/context/solar-context.json",
+        "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+      },
+      "path": "targets/linezolid/context/solar-context.json",
+      "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+    },
+    "mopac": {
+      "original_source": {
+        "path": "targets/gefitinib/research/008/review.md",
+        "sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23"
+      },
+      "path": "targets/gefitinib/research/mopac/review.md",
+      "sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d"
+    },
+    "mopac_raw": {
+      "original_source": {
+        "path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+        "sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e"
+      },
+      "path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+      "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+    },
+    "order_probe": {
+      "original_source": {
+        "path": "targets/gefitinib/research/006/summary.json",
+        "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4"
+      },
+      "path": "targets/gefitinib/research/controls/yield-order-summary.json",
+      "sha256": "0623a65d0dc7e184220f36766db3444ecf3331da7ab014eb2b0531f75a4b99f4"
+    },
+    "properties": {
+      "original_source": {
+        "path": "targets/gefitinib/research/003/property-comparison.md",
+        "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979"
+      },
+      "path": "targets/gefitinib/research/literature/property-comparison.md",
+      "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5"
+    },
+    "routes": {
+      "original_source": {
+        "path": "targets/gefitinib/research/001/target-literature-review.md",
+        "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7"
+      },
+      "path": "targets/gefitinib/research/literature/target-literature-review.md",
+      "sha256": "4de4fff6a74a2a8437e851d99e742761db21ca15b48d51a2a1cdb77bc60e00e7"
+    },
+    "selectivity": {
+      "original_source": {
+        "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+        "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+      },
+      "path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+      "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+    },
+    "uspto_control": {
+      "original_source": {
+        "path": "targets/gefitinib/research/012/README.md",
+        "sha256": "1e3a47996c73ca51e5eff3d7261220170a93361a026c6d01f350d496b587231c"
+      },
+      "path": "targets/gefitinib/research/controls/uspto-control.md",
+      "sha256": "3d613fc39148f0eb2ee43cdfc2f4f113b97705848d52bbf1f1e62e42359ba876"
+    }
+  }
+}

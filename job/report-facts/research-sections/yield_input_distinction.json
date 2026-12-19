@@ -1,0 +1,618 @@
+{
+"yield_input_distinction": {
+"current_generic_percent": {
+"G1": 60.0879176007,
+"G2": 40.2162876159,
+"L1": 68.1186371254,
+"L2": 62.912844123,
+"L3": 51.3293224972
+},
+"current_matches_probe": {
+"G1": "reversed",
+"G2": "reversed",
+"L1": "original",
+"L2": "original",
+"L3": "original"
+},
+"current_sources": [
+"current_gefitinib_yield",
+"current_linezolid_yield"
+],
+"current_yield_display": {
+"headers": [
+"단계",
+"탐색값 %",
+"원시 실행 상태",
+"근거 상태",
+"단계 적용성",
+"검증 수율"
+],
+"rows": [
+[
+"G1",
+"60.09",
+"완료",
+"미지원",
+"미확인",
+"부재"
+],
+[
+"G2",
+"40.22",
+"완료",
+"미지원",
+"미확인",
+"부재"
+],
+[
+"L1",
+"68.12",
+"완료",
+"미지원",
+"미확인",
+"부재"
+],
+[
+"L2",
+"62.91",
+"완료",
+"미지원",
+"미확인",
+"부재"
+],
+[
+"L3",
+"51.33",
+"완료",
+"미지원",
+"미확인",
+"부재"
+]
+],
+"table_contract": "current-yield-rows-v1"
+},
+"current_yield_rows": [
+{
+"applicability": "unknown",
+"current_generic_percent": 60.0879176007,
+"report_step": "G1",
+"sources": {
+"raw_prediction": {
+"bytes": 1125,
+"locator": "#/0",
+"path": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+"sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+},
+"writer_facts": {
+"bytes": 14230,
+"locators": [
+"/run_statuses/yield",
+"/runs/3/status",
+"/steps/0/yield"
+],
+"path": "report-facts/gefitinib.json",
+"sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+}
+},
+"step_id": "gefitinib:route-0.root.r0.m1.r0",
+"target": "gefitinib",
+"validated_yield_percent": null,
+"yield_evidence": "unsupported",
+"yield_execution_status": "completed"
+},
+{
+"applicability": "unknown",
+"current_generic_percent": 40.2162876159,
+"report_step": "G2",
+"sources": {
+"raw_prediction": {
+"bytes": 1125,
+"locator": "#/1",
+"path": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+"sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+},
+"writer_facts": {
+"bytes": 14230,
+"locators": [
+"/run_statuses/yield",
+"/runs/3/status",
+"/steps/1/yield"
+],
+"path": "report-facts/gefitinib.json",
+"sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+}
+},
+"step_id": "gefitinib:route-0.root.r0",
+"target": "gefitinib",
+"validated_yield_percent": null,
+"yield_evidence": "unsupported",
+"yield_execution_status": "completed"
+},
+{
+"applicability": "unknown",
+"current_generic_percent": 68.1186371254,
+"report_step": "L1",
+"sources": {
+"raw_prediction": {
+"bytes": 1625,
+"locator": "#/0",
+"path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+"sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+},
+"writer_facts": {
+"bytes": 19510,
+"locators": [
+"/run_statuses/yield",
+"/runs/3/status",
+"/steps/0/yield"
+],
+"path": "report-facts/linezolid.json",
+"sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+}
+},
+"step_id": "linezolid:route-0.root.r0.m0.r0",
+"target": "linezolid",
+"validated_yield_percent": null,
+"yield_evidence": "unsupported",
+"yield_execution_status": "completed"
+},
+{
+"applicability": "unknown",
+"current_generic_percent": 62.912844123,
+"report_step": "L2",
+"sources": {
+"raw_prediction": {
+"bytes": 1625,
+"locator": "#/1",
+"path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+"sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+},
+"writer_facts": {
+"bytes": 19510,
+"locators": [
+"/run_statuses/yield",
+"/runs/3/status",
+"/steps/1/yield"
+],
+"path": "report-facts/linezolid.json",
+"sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+}
+},
+"step_id": "linezolid:route-0.root.r0.m1.r0",
+"target": "linezolid",
+"validated_yield_percent": null,
+"yield_evidence": "unsupported",
+"yield_execution_status": "completed"
+},
+{
+"applicability": "unknown",
+"current_generic_percent": 51.3293224972,
+"report_step": "L3",
+"sources": {
+"raw_prediction": {
+"bytes": 1625,
+"locator": "#/2",
+"path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+"sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+},
+"writer_facts": {
+"bytes": 19510,
+"locators": [
+"/run_statuses/yield",
+"/runs/3/status",
+"/steps/2/yield"
+],
+"path": "report-facts/linezolid.json",
+"sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+}
+},
+"step_id": "linezolid:route-0.root.r0",
+"target": "linezolid",
+"validated_yield_percent": null,
+"yield_evidence": "unsupported",
+"yield_execution_status": "completed"
+}
+],
+"current_yield_scope_display": {
+"headers": [
+"항목",
+"기록"
+],
+"heading": "현재 수율 입력과 출력 범위",
+"rows": [
+{
+"id": "submitted_form",
+"sources": [
+{
+"bytes": 385,
+"locator": "/0/reaction_smiles, /1/reaction_smiles",
+"path": "targets/gefitinib/context/raw/yield/input.json",
+"sha256": "a01c6ae9fcc4f5f20723d8ab45347d658b23825430af82c250ed73eca7563a9c"
+},
+{
+"bytes": 515,
+"locator": "/0/reaction_smiles, /1/reaction_smiles, /2/reaction_smiles",
+"path": "targets/linezolid/context/raw/yield/input.json",
+"sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+}
+],
+"table_cells": [
+"실제 입력",
+"반응물과 생성물을 모두 포함한 반응 SMILES."
+]
+},
+{
+"id": "order_and_metadata",
+"sources": [
+{
+"bytes": 2062,
+"locator": "/input, /scenario, /inputs/0/reaction_smiles, /inputs/1/reaction_smiles",
+"path": "targets/gefitinib/context/raw/yield/protocol.json",
+"sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+},
+{
+"bytes": 861,
+"locator": "/artifacts",
+"path": "targets/gefitinib/context/raw/yield/manifest.json",
+"sha256": "2f91d975ff28d387a493fdca194b2e346821bb2130c5bf31ae3d0ea5a7ce1049"
+},
+{
+"bytes": 2202,
+"locator": "/input, /scenario, /inputs/0/reaction_smiles, /inputs/1/reaction_smiles, /inputs/2/reaction_smiles",
+"path": "targets/linezolid/context/raw/yield/protocol.json",
+"sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692"
+},
+{
+"bytes": 861,
+"locator": "/artifacts",
+"path": "targets/linezolid/context/raw/yield/manifest.json",
+"sha256": "fff01150d18dcc2e7335ca751d92521e6a35c4d6c09dd0877396dec924b61a18"
+}
+],
+"table_cells": [
+"입력 순서·실험 정보",
+"제출된 성분 순서 그대로 채점. 실험 조건과 규모는 미기록. 순서 교환 대조는 별도 실행."
+]
+},
+{
+"id": "percent_scope",
+"sources": [
+{
+"bytes": 1125,
+"locator": "#/0, #/1",
+"path": "targets/gefitinib/context/raw/yield/raw-predictions.json",
+"sha256": "a25ca7849527422ac7138beeb4d918324fadecf6ce85d30a4385dabae2f7001c"
+},
+{
+"bytes": 1625,
+"locator": "#/0, #/1, #/2",
+"path": "targets/linezolid/context/raw/yield/raw-predictions.json",
+"sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+}
+],
+"table_cells": [
+"백분율 범위",
+"무차원 정규화 출력과 별개로, 절단하지 않은 환산 백분율에만 0–100% 범위를 적용. 기록된 범위 이탈: 없음."
+]
+}
+],
+"schema": "current-yield-scope-table-v2"
+},
+"drfp_control_display": {
+"headers": [
+"항목",
+"기록"
+],
+"heading": "DRFP 공개 그룹 홀드아웃 대조",
+"rows": [
+{
+"id": "model",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/model_identity",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"모델",
+"DRFP reaction fingerprints with RandomForestRegressor"
+]
+},
+{
+"id": "dataset",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/dataset_identity, /drfp_split/dataset_source_revision",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"데이터셋",
+"Public DRFP data/az/az_no_rdkit.csv at commit f3b713446a3c869d56d1f40ae4884e5ade796c83"
+]
+},
+{
+"id": "split",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/method/split, /drfp_split/method/group_key",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"분할·그룹화",
+"GroupShuffleSplit · n_splits=1 · test_size=0.3 · random_state=42. RDKit canonical product SMILES with atom-map labels removed and isomericSmiles=False, grouping stereoisomers/isotopic variants of the same connectivity together."
+]
+},
+{
+"id": "fit",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/evaluation_unit, /drfp_split/fit_policy",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"평가 단위·적합 정책",
+"생성물 연결성 단위 그룹 홀드아웃 1회. 원본 CSV의 훈련 행으로만 고정 적합 1회. 튜닝·홀드아웃 재적합·표적 예측 없음."
+]
+},
+{
+"id": "counts",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/train_rows, /drfp_split/holdout_rows, /drfp_split/holdout_product_groups",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"훈련·홀드아웃 수",
+"훈련 524행 · 홀드아웃 220행 (136개 생성물 그룹)."
+]
+},
+{
+"id": "metrics",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/mae_percentage_points, /drfp_split/mean_baseline_mae_percentage_points, /drfp_split/r_squared",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"오차·기준선",
+"MAE 24.7259 백분율포인트 · 훈련 평균 기준선 MAE 26.5276 백분율포인트 · R² 0.0191."
+]
+},
+{
+"id": "overlap",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/observed_overlap_scope",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"중복 비교 범위",
+"훈련·홀드아웃 간 생성물 그룹 중복 0 · 훈련·홀드아웃 간 정확한 반응 중복 0."
+]
+},
+{
+"id": "scope",
+"sources": [
+{
+"bytes": 4782,
+"locator": "/drfp_split/unverified, /drfp_split/fit_policy",
+"path": "report-facts/research-sections/drfp_split.json",
+"sha256": "f14a4f457cb75539bbd68658f39621d30efa9b91b1124596c37a095ba6d7d974"
+}
+],
+"table_cells": [
+"해석 범위",
+"유사 골격이나 출발 물질은 분할을 가로지를 수 있다. 표적 약물의 정확도는 검증되지 않았다."
+]
+}
+],
+"schema": "drfp-control-table-v2"
+},
+"execution_scope": {
+"combined_reaction_count": 5,
+"interpretation": "Execution completed and exploratory diagnostic rows are distinct from unsupported evidence and a missing validated yield. The combined count is not the count for each target.",
+"targets": {
+"gefitinib": {
+"applicability": "unknown",
+"raw_prediction_row_statuses": [
+"exploratory"
+],
+"selected_reaction_count": 2,
+"source_references": [
+{
+"locator": "/selected_route/reaction_count, /yield_run",
+"source_id": "gefitinib_context"
+},
+{
+"locator": "/0/status, /1/status",
+"source_id": "current_gefitinib_yield"
+}
+],
+"validated_yield_percent": null,
+"yield_execution_status": "completed"
+},
+"linezolid": {
+"applicability": "unknown",
+"raw_prediction_row_statuses": [
+"exploratory"
+],
+"selected_reaction_count": 3,
+"source_references": [
+{
+"locator": "/selected_route/reaction_count, /yield_run",
+"source_id": "linezolid_context"
+},
+{
+"locator": "/0/status, /1/status, /2/status",
+"source_id": "current_linezolid_yield"
+}
+],
+"validated_yield_percent": null,
+"yield_execution_status": "completed"
+}
+}
+},
+"interpretation": "Current G1/G2 match the separate probe reversed-order scenario, not its original-order scenario. These are exploratory values; validated_yield_percent remains null.",
+"order_probe_display": {
+"headers": [
+"단계",
+"원순서 수율 %",
+"역순서 수율 %",
+"현재값과 일치"
+],
+"rows": [
+[
+"G1",
+"62.21",
+"60.09",
+"역순서"
+],
+[
+"G2",
+"49.71",
+"40.22",
+"역순서"
+],
+[
+"L1",
+"68.12",
+"59.83",
+"원순서"
+],
+[
+"L2",
+"62.91",
+"58.83",
+"원순서"
+],
+[
+"L3",
+"51.33",
+"47.52",
+"원순서"
+]
+],
+"table_contract": "yield-order-probe-rows-v1"
+},
+"probe_original_percent": {
+"G1": 62.21,
+"G2": 49.71,
+"L1": 68.12,
+"L2": 62.91,
+"L3": 51.33
+},
+"probe_reversed_percent": {
+"G1": 60.09,
+"G2": 40.22,
+"L1": 59.83,
+"L2": 58.83,
+"L3": 47.52
+},
+"probe_source": "order_probe",
+"uspto_control_display": {
+"headers": [
+"항목",
+"기록"
+],
+"heading": "USPTO 공개 체크포인트 대조",
+"rows": [
+{
+"id": "model",
+"sources": [
+{
+"bytes": 802,
+"locator": "/uspto_public_control/model_identity",
+"path": "report-facts/research-sections/uspto_public_control.json",
+"sha256": "9948d6d5e1fa4d2fed528b2b657d23ca90802f5b570d679feb5afcf80615eb0d"
+}
+],
+"table_cells": [
+"모델",
+"Yield-BERT (rxn4chemistry/rxn_yields), USPTO milligram random-test checkpoint"
+]
+},
+{
+"id": "dataset_row",
+"sources": [
+{
+"bytes": 802,
+"locator": "/uspto_public_control/dataset_identity",
+"path": "report-facts/research-sections/uspto_public_control.json",
+"sha256": "9948d6d5e1fa4d2fed528b2b657d23ca90802f5b570d679feb5afcf80615eb0d"
+}
+],
+"table_cells": [
+"데이터셋·시험 행",
+"Official yields_below_200622.tsv, random_split=test, grants_19 (zero-based data row 0)"
+]
+},
+{
+"id": "evaluation_unit",
+"sources": [
+{
+"bytes": 802,
+"locator": "/uspto_public_control/evaluation_unit",
+"path": "report-facts/research-sections/uspto_public_control.json",
+"sha256": "9948d6d5e1fa4d2fed528b2b657d23ca90802f5b570d679feb5afcf80615eb0d"
+}
+],
+"table_cells": [
+"평가 단위",
+"저장된 체크포인트를 사용한 시험 행 1건의 추론."
+]
+},
+{
+"id": "values",
+"sources": [
+{
+"bytes": 802,
+"locator": "/uspto_public_control/test_label_percent, /uspto_public_control/model_output_percent, /uspto_public_control/signed_difference_percentage_points",
+"path": "report-facts/research-sections/uspto_public_control.json",
+"sha256": "9948d6d5e1fa4d2fed528b2b657d23ca90802f5b570d679feb5afcf80615eb0d"
+}
+],
+"table_cells": [
+"시험 라벨·예측·차이",
+"라벨 64.8% · 예측 47.74% · 예측−라벨 -17.06 백분율포인트."
+]
+},
+{
+"id": "scope",
+"sources": [
+{
+"bytes": 802,
+"locator": "/uspto_public_control/scope",
+"path": "report-facts/research-sections/uspto_public_control.json",
+"sha256": "9948d6d5e1fa4d2fed528b2b657d23ca90802f5b570d679feb5afcf80615eb0d"
+}
+],
+"table_cells": [
+"해석 범위",
+"공개 홀드아웃에서 추론과 환산을 확인한 단일 대조. 표적 단계의 정확도는 검증되지 않았다."
+]
+}
+],
+"schema": "uspto-control-table-v2"
+}
+}
+}

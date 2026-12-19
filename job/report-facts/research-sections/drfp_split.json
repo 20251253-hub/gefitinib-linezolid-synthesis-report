@@ -1,0 +1,100 @@
+{
+  "drfp_split": {
+    "dataset_identity": "Public DRFP data/az/az_no_rdkit.csv at commit f3b713446a3c869d56d1f40ae4884e5ade796c83",
+    "dataset_source_revision": {
+      "dataset_path_source": {
+        "locator": "line 3",
+        "path": "targets/gefitinib/research/controls/drfp-control.md",
+        "sha256": "f5b1afd24c6d6c76dc0ed1098d3646438b398afa3a0a54bf999194cb735cf73f"
+      },
+      "path_in_repository": "data/az/az_no_rdkit.csv",
+      "repository": "https://github.com/reymond-group/drfp",
+      "repository_commit": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+      "scope": "upstream dataset snapshot; random forest fitted locally on the training split",
+      "source": {
+        "locator": "/upstream_repository, /upstream_commit",
+        "original_source": {
+          "locator": "/upstream_repository, /upstream_commit",
+          "path": "targets/gefitinib/research/linked/029/protocol.json",
+          "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+        },
+        "path": "targets/gefitinib/research/controls/drfp-protocol.json",
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+      }
+    },
+    "evaluation_unit": "One fixed train/holdout fit grouped by canonical product connectivity, distinct from the one-row Yield-BERT USPTO control.",
+    "fit_policy": "One fixed fit on training rows only, no tuning, no holdout refit and no target predictions. Train from raw CSV, without loading prior model or result artifacts.",
+    "fit_policy_source": {
+      "locator": "/fit_policy",
+      "original_source": {
+        "locator": "/fit_policy",
+        "path": "targets/gefitinib/research/linked/029/protocol.json",
+        "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+      },
+      "path": "targets/gefitinib/research/controls/drfp-protocol.json",
+      "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+    },
+    "holdout_product_groups": 136,
+    "holdout_rows": 220,
+    "mae_percentage_points": 24.7259,
+    "mean_baseline_mae_percentage_points": 26.5276,
+    "method": {
+      "estimator": "random_forest",
+      "feature_representation": "DRFP",
+      "group_key": "RDKit canonical product SMILES with atom-map labels removed and isomericSmiles=False, grouping stereoisomers/isotopic variants of the same connectivity together.",
+      "sources": [
+        {
+          "locator": "/upstream_repository, /encoding, /random_forest, /split, /group_key",
+          "original_source": {
+            "locator": "/upstream_repository, /encoding, /random_forest, /split, /group_key",
+            "path": "targets/gefitinib/research/linked/029/protocol.json",
+            "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+          },
+          "path": "targets/gefitinib/research/controls/drfp-protocol.json",
+          "sha256": "b77fae01454fb8f0877797927df18d38955341137ea7f61ae09de1381042aa1a"
+        },
+        {
+          "locator": "/random_forest, /training_mean_baseline, /evaluation_rows",
+          "original_source": {
+            "locator": "/random_forest, /training_mean_baseline, /evaluation_rows",
+            "path": "targets/gefitinib/research/linked/032/metrics.json",
+            "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14"
+          },
+          "path": "targets/gefitinib/research/controls/drfp-metrics.json",
+          "sha256": "721cb6ff0351279211e58513fcedb08571bdb65c97e09e6a4d981b90beb8cd14"
+        }
+      ],
+      "split": {
+        "method": "GroupShuffleSplit",
+        "n_splits": 1,
+        "random_state": 42,
+        "test_size": 0.3
+      }
+    },
+    "model_identity": "DRFP reaction fingerprints with RandomForestRegressor",
+    "observed_canonical_product_overlap": 0,
+    "observed_exact_reaction_overlap": 0,
+    "observed_overlap_scope": {
+      "canonical_product_group_overlap": 0,
+      "compared_partitions": [
+        "training",
+        "holdout"
+      ],
+      "exact_reaction_overlap": 0,
+      "source": {
+        "locator": "/product_group_overlap, /exact_reaction_overlap",
+        "original_source": {
+          "locator": "/product_group_overlap, /exact_reaction_overlap",
+          "path": "targets/gefitinib/research/linked/037/split-summary.json",
+          "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11"
+        },
+        "path": "targets/gefitinib/research/controls/drfp-split-summary.json",
+        "sha256": "c1fa97f562898c67f1caf4933c4d3683a816bc61ff4e22201be2893f81088f11"
+      }
+    },
+    "r_squared": 0.0191,
+    "source": "drfp",
+    "train_rows": 524,
+    "unverified": "related scaffolds or starting materials may cross; no claim of target-drug accuracy"
+  }
+}

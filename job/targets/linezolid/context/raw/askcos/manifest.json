@@ -1,0 +1,141 @@
+{
+  "model": "ASKCOS v2 FP-small",
+  "checkpoint": "fp-small-20191118",
+  "fingerprint_length": 2048,
+  "radius": 3,
+  "versions": {
+    "tensorflow": "2.15.1",
+    "keras": "2.15.0",
+    "numpy": "1.26.4",
+    "rdkit": "2023.9.6"
+  },
+  "interface": "ReactionContextRecommenderFP.recommend",
+  "source_files": {
+    "app/common/schemas/__init__.py": {
+      "bytes": 48,
+      "sha256": "a3229a4df0c2e7432624f16446118cbfffa54ce94b7bd34bb98384a6114b9495"
+    },
+    "app/common/schemas/condition.py": {
+      "bytes": 535,
+      "sha256": "f7702113ebcac33311c07d6c028fc4cf5e96c827fbb9e7e08df6b5f3adb2935a"
+    },
+    "app/common/schemas/request.py": {
+      "bytes": 351,
+      "sha256": "56c6e94227228249d5ebcc4b25b24275fe8e79bacdf606c2bcbee9c3ed75aba3"
+    },
+    "app/common/services/recommender.py": {
+      "bytes": 1132,
+      "sha256": "23d09fd735a8f24e5dc7115459f614867a61fb96511a3711c736f562482055eb"
+    },
+    "app/common/utils/utils.py": {
+      "bytes": 149,
+      "sha256": "ca3673c8cdceb253bb5f06da230d9911383f25ed58d22fca40eb394f0b295950"
+    },
+    "app/main.py": {
+      "bytes": 371,
+      "sha256": "672e444217ebe9406158de536d0bf043f595f710ec0e7a86fffcb7cb143eef92"
+    },
+    "app/v1/__init__.py": {
+      "bytes": 61,
+      "sha256": "cbdc8344f5f61ffe43000d46448d32479e6c22df0e945f169bcb9f4822b99354"
+    },
+    "app/v1/api/deps.py": {
+      "bytes": 846,
+      "sha256": "e978f9f688338ed04f2b8f38d1c57968c010abca52ba3e0aad06215c1a090618"
+    },
+    "app/v1/api/endpoints.py": {
+      "bytes": 2860,
+      "sha256": "31804869e216a1d17c90a761b0edebfd766c8c2bf265ad7c923caf01c958db14"
+    },
+    "app/v1/schemas/conditions.py": {
+      "bytes": 154,
+      "sha256": "10e9d63285b47e19c2228939a9195bf3b10231bc9177d87e7839457b19bde108"
+    },
+    "app/v1/services/__init__.py": {
+      "bytes": 121,
+      "sha256": "cd9c4f49e5886f2502cff78aea517122be0a6e182bc7d79b421b9c61514ac99b"
+    },
+    "app/v1/services/config/__init__.py": {
+      "bytes": 69,
+      "sha256": "7ea722ba3b84bd6a654e3208b3738d5baf512d4ccba28328c8075589e2bcd438"
+    },
+    "app/v1/services/config/base.py": {
+      "bytes": 215,
+      "sha256": "b6c8aaebc48f2739b466877f64f08105fb18ebe2c29bf66649adc7d7633e47cf"
+    },
+    "app/v1/services/config/config.py": {
+      "bytes": 396,
+      "sha256": "9ba0c7f81d4c76c32478c9e9cc4dc988c547474745ec4c235d72032fa60b2991"
+    },
+    "app/v1/services/predictor.py": {
+      "bytes": 26691,
+      "sha256": "6f9c13ff0a447c4c4776a6314cf18860858a87228da0dd95b26684c3dc1345a0"
+    },
+    "app/v1/services/utils.py": {
+      "bytes": 4228,
+      "sha256": "eea1419d8c8995c119b403b07de956c042e966ebfc73245122636a180ce4d2bf"
+    },
+    "app/v2/api/deps.py": {
+      "bytes": 5725,
+      "sha256": "c86bf238f847c33649e2016fae419396d26d42ea80a932626dacf502fe32b028"
+    },
+    "app/v2/api/endpoints.py": {
+      "bytes": 1846,
+      "sha256": "46b8868995c55c082991c1a651438e49bbadfe82b33c74e4b8e82580cf5ed8bb"
+    },
+    "app/v2/schemas/conditions.py": {
+      "bytes": 215,
+      "sha256": "4f854ed9a436600f2db13e1288077975b546afd15502fb6a596700c1dc1fda87"
+    },
+    "app/v2/services/__init__.py": {
+      "bytes": 86,
+      "sha256": "ee29d4e11020a78edc2f63f219af080064e0d3de3425ed74dc88703d3151917b"
+    },
+    "app/v2/services/config/__init__.py": {
+      "bytes": 134,
+      "sha256": "86ee3c432dea7a5c69f11ec8ebba50d2e114201909472f15ef185f53f9943a06"
+    },
+    "app/v2/services/config/base.py": {
+      "bytes": 328,
+      "sha256": "6fd139b51ab20b30cb2fae9ca3af30a3b09b09040694adf12eb62056adfdaa50"
+    },
+    "app/v2/services/config/config.py": {
+      "bytes": 3457,
+      "sha256": "b587cf2bf1dbf8b4bbab5df0d85cfd4013916f546e7a7fc8594ad5d755981c87"
+    },
+    "app/v2/services/config/model.py": {
+      "bytes": 572,
+      "sha256": "0f2565877bca6d7d58147888a21ca2757b763c88695d5b6469e8a2419544b369"
+    },
+    "app/v2/services/preprocess_reagent_group.py": {
+      "bytes": 4317,
+      "sha256": "cba35330f740a929fabe66169760f10c00c4b9bc62915ef4b5721324c0f45423"
+    },
+    "app/v2/services/recommender.py": {
+      "bytes": 22921,
+      "sha256": "b96858f586cf2e8e6c8557c6ac2ffb81a5ed812b5b80dff611415a2c3aa96b39"
+    },
+    "app/v2/services/results_preprocess.py": {
+      "bytes": 1690,
+      "sha256": "f4e7412652d242e3d1f2f2e0e3d2283704c868345afe278a107581e2970e7095"
+    },
+    "app/v2/services/search.py": {
+      "bytes": 4314,
+      "sha256": "70957080b2b651adffbb51443cbfc235bb76abc9219094d7575a66787e7df44e"
+    },
+    "app/v2/services/utils/__init__.py": {
+      "bytes": 45,
+      "sha256": "e0fe6d635970771d9d324a48384129b20aa6283cd8a14abb60ad6ff351b7c6ae"
+    },
+    "app/v2/services/utils/graph.py": {
+      "bytes": 32101,
+      "sha256": "1c882f4dc48dc472139f9ad5af7f2adbab9fa666000f2d32f9c59742771c9ff0"
+    },
+    "app/v2/services/utils/smiles.py": {
+      "bytes": 744,
+      "sha256": "3b7e5f93a2cfd49798e9d3e81c4448bad0cfecb2fd840e13d8d60100629f73e0"
+    }
+  },
+  "temperature_unit": "K",
+  "amount_unit": "unverified"
+}

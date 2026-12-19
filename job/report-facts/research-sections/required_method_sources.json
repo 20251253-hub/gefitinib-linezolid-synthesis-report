@@ -1,0 +1,642 @@
+{
+ "required_method_sources": {
+  "auxiliary_method_display": {
+   "headers": [
+    "분석 역할",
+    "도구·버전",
+    "방법"
+   ],
+   "rows": [
+    {
+     "id": "mopac",
+     "sources": [
+      {
+       "locators": [
+        "/method/version",
+        "/pka/hamiltonian",
+        "/pka/solvent_model"
+       ],
+       "path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+       "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+      }
+     ],
+     "table_cells": [
+      "페놀 중간체 pKa 계산",
+      "MOPAC 23.2.5",
+      "PM6; aqueous COSMO"
+     ]
+    },
+    {
+     "id": "mopac_preparation",
+     "sources": [
+      {
+       "locators": [
+        "/rdkit_version",
+        "/selected_conformer",
+        "/mmff_results/1"
+       ],
+       "path": "targets/gefitinib/research/mopac/preparation.json",
+       "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a"
+      }
+     ],
+     "table_cells": [
+      "MOPAC 입력 배좌 준비",
+      "RDKit 2026.03.6",
+      "MMFF; selected conformer 1"
+     ]
+    },
+    {
+     "id": "epi",
+     "sources": [
+      {
+       "locators": [
+        "/target_physical_properties/method"
+       ],
+       "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+       "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+      }
+     ],
+     "table_cells": [
+      "물성 추정",
+      "EPI Suite CLI 1.1.0",
+      "mpbpvp"
+     ]
+    },
+    {
+     "id": "rdkit_geometry",
+     "sources": [
+      {
+       "locators": [
+        "/rdkit_version",
+        "/method",
+        "/records"
+       ],
+       "path": "targets/gefitinib/research/geometry/accessibility-probe.json",
+       "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+      },
+      {
+       "locators": [
+        "line 3"
+       ],
+       "path": "targets/gefitinib/research/geometry/approach.md",
+       "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+      }
+     ],
+     "table_cells": [
+      "접근 기하 좌표 준비",
+      "RDKit 2026.03.6",
+      "ETKDGv3; MMFF94; 독립 거리 프로브 계산: 배좌 5개 (ID 0, 1, 2, 3, 4)"
+     ]
+    },
+    {
+     "id": "renderer",
+     "sources": [
+      {
+       "locators": [
+        "/application",
+        "/geometry_operation"
+       ],
+       "path": "targets/gefitinib/research/geometry/native-image-export.json",
+       "sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+      }
+     ],
+     "table_cells": [
+      "배좌 그림 렌더링",
+      "BIOVIA Discovery Studio2025 Visualizer",
+      "No Clean Geometry, no coordinate edits; display style changes only"
+     ]
+    }
+   ],
+   "schema": "auxiliary-method-table-v1"
+  },
+  "condition_artifacts": [
+   {
+    "model": "Parrot",
+    "path": "targets/gefitinib/context/raw/condition/conditions.csv",
+    "sha256": "c683fbd63137ce7ea40e3ff92d30c088792957dfdf23b3ab39d730b751724289",
+    "target": "gefitinib"
+   },
+   {
+    "model": "ASKCOS v2 FP-small",
+    "path": "targets/gefitinib/context/raw/askcos/results.json",
+    "sha256": "9195abace2913402dbe4324a3a5615b809dacf8adaeddea928d0d318b214c2a0",
+    "target": "gefitinib"
+   },
+   {
+    "model": "Parrot",
+    "path": "targets/linezolid/context/raw/condition/conditions.csv",
+    "sha256": "d7127cb9e4666ed203b7ad37a032defe8a1d05852628c79efc8ab196035d2dbc",
+    "target": "linezolid"
+   },
+   {
+    "model": "ASKCOS v2 FP-small",
+    "path": "targets/linezolid/context/raw/askcos/results.json",
+    "sha256": "36d7eb605a2b7130365a1a6593bc601a57e041790f71a4866cda58a0b08b8fde",
+    "target": "linezolid"
+   }
+  ],
+  "measured_melting_points": [
+   {
+    "additional_dsc_conditions": "sealed aluminum pan, 10 °C/min, nitrogen",
+    "additional_dsc_locator": "paragraphs [0060]-[0061] and Figure 2a",
+    "additional_dsc_peak_c": 194.2,
+    "method": "Buchi melting-point apparatus",
+    "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+    "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+    "range_c": [
+     193,
+     195
+    ],
+    "solid_form": "anhydrous crystalline Form I",
+    "source": {
+     "locators": [
+      "/target_physical_properties/gefitinib/literature/melting_point"
+     ],
+     "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+     "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+    },
+    "target": "gefitinib"
+   },
+   {
+    "method": "unspecified",
+    "primary_locator": "US5688792A, Example 5, step 7",
+    "primary_url": "https://patents.google.com/patent/US5688792A/en",
+    "range_c": [
+     181.5,
+     182.5
+    ],
+    "sample_description": "off-white solid",
+    "solid_form": "unspecified",
+    "source": {
+     "locators": [
+      "/target_physical_properties/linezolid/literature/melting_point"
+     ],
+     "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+     "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+    },
+    "target": "linezolid"
+   }
+  ],
+  "measured_property_display": {
+   "headers": [
+    "물질",
+    "측정 항목",
+    "실측값·단위",
+    "형태·측정 조건",
+    "출처"
+   ],
+   "rows": [
+    [
+     "gefitinib",
+     "MP",
+     "193–195 °C",
+     "anhydrous crystalline Form I · Buchi melting-point apparatus",
+     "[원문](https://patents.google.com/patent/WO2015170345A1/en) WO2015170345A1, paragraphs [0060]-[0061]"
+    ],
+    [
+     "gefitinib",
+     "DSC 피크",
+     "194.2 °C",
+     "anhydrous crystalline Form I · DSC · sealed aluminum pan, 10 °C/min, nitrogen",
+     "[원문](https://patents.google.com/patent/WO2015170345A1/en) paragraphs [0060]-[0061] and Figure 2a"
+    ],
+    [
+     "linezolid",
+     "MP",
+     "181.5–182.5 °C",
+     "결정형 미지정 · 측정법 미지정 · off-white solid",
+     "[원문](https://patents.google.com/patent/US5688792A/en) US5688792A, Example 5, step 7"
+    ]
+   ],
+   "table_contract": "measured-target-property-rows-v1"
+  },
+  "methods": {
+   "epi": {
+    "equivalence": {
+     "reference_implementation": "EPA EPI Suite for Windows",
+     "reference_version": "4.11",
+     "source": {
+      "locator": "line 40",
+      "original_source": {
+       "locator": "line 40",
+       "path": "targets/gefitinib/research/003/property-comparison.md",
+       "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979"
+      },
+      "path": "targets/gefitinib/research/literature/property-comparison.md",
+      "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5"
+     },
+     "status": "unverified"
+    },
+    "module": "mpbpvp",
+    "source": {
+     "locators": [
+      "/target_physical_properties/method"
+     ],
+     "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+     "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+    },
+    "tool": "EPI Suite CLI",
+    "version": "1.1.0"
+   },
+   "mopac": {
+    "dielectric": 78.4,
+    "hamiltonian": "PM6",
+    "input_structure": {
+     "inchikey": "JLVTVCRXFMLUIF-UHFFFAOYSA-N",
+     "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+     "source": {
+      "locators": [
+       "/structure/smiles",
+       "/structure/inchikey"
+      ],
+      "path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+      "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+     }
+    },
+    "partial_charge_unit": "e",
+    "preparation": {
+     "embedded": 5,
+     "method": "MMFF",
+     "selected_conformer": 1,
+     "source": {
+      "locators": [
+       "/rdkit_version",
+       "/embedded",
+       "/selected_conformer",
+       "/mmff_results/1"
+      ],
+      "path": "targets/gefitinib/research/mopac/preparation.json",
+      "sha256": "96d33ba57ee511a0c9c51a703f83a790222ce01f64290a702f3b03408f42134a"
+     },
+     "tool": "RDKit",
+     "version": "2026.03.6"
+    },
+    "solvent_model": "aqueous COSMO",
+    "source": {
+     "locators": [
+      "/method/version",
+      "/pka/hamiltonian",
+      "/pka/solvent_model",
+      "/pka/dielectric",
+      "/partial_charges/units"
+     ],
+     "path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+     "sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+    },
+    "tool": "MOPAC",
+    "version": "23.2.5"
+   },
+   "rdkit_geometry": {
+    "input_structure": {
+     "inchikey": "PIAZYBLGBSMNLX-UHFFFAOYSA-N",
+     "smiles": "ClCCCN1CCOCC1",
+     "source": {
+      "locators": [
+       "/smiles",
+       "/inchikey"
+      ],
+      "path": "targets/gefitinib/research/geometry/accessibility-probe.json",
+      "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+     }
+    },
+    "method": "ETKDGv3 conformer generation, seed 42; MMFF94 optimization, maximum 1,000 optimization iterations per conformer; isolated neutral free base. Actual iteration counts were not recorded.",
+    "method_source": {
+     "locators": [
+      "line 3"
+     ],
+     "path": "targets/gefitinib/research/geometry/approach.md",
+     "sha256": "8cfa6a53494ad32e52576e27c8f52503bf2e028dcbd8a3c67c7d8df14906487f"
+    },
+    "recorded_raw_method": "ETKDGv3 seed42; MMFF94 1000 iterations; isolated neutral free base",
+    "source": {
+     "locators": [
+      "/rdkit_version",
+      "/method"
+     ],
+     "path": "targets/gefitinib/research/geometry/accessibility-probe.json",
+     "sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+    },
+    "tool": "RDKit",
+    "version": "2026.03.6"
+   }
+  },
+  "models": [
+   {
+    "model": "AiZynthFinder",
+    "recorded_versions": [
+     {
+      "source": {
+       "locators": [
+        "/runs/0/model_version"
+       ],
+       "path": "report-facts/gefitinib.json",
+       "sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+      },
+      "target": "gefitinib",
+      "value": "4.4.1"
+     },
+     {
+      "source": {
+       "locators": [
+        "/runs/0/model_version"
+       ],
+       "path": "report-facts/linezolid.json",
+       "sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+      },
+      "target": "linezolid",
+      "value": "4.4.1"
+     }
+    ],
+    "repository_sources": [
+     {
+      "locators": [
+       "line 7"
+      ],
+      "path": "targets/gefitinib/references/models.md",
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+     }
+    ],
+    "url": "https://github.com/MolecularAI/aizynthfinder"
+   },
+   {
+    "checkpoint_identity": {
+     "source": {
+      "locator": "/checkpoint_files/pytorch_model.bin",
+      "original_source": {
+       "locator": "/checkpoint_files/pytorch_model.bin",
+       "path": "targets/gefitinib/context/raw/condition/manifest.json",
+       "sha256": "12f9ee66d292b3903b38003287a5e8afe0204485353b7e3df852f0c0a1c4e57a"
+      },
+      "path": "targets/gefitinib/context/raw/condition/manifest.json",
+      "sha256": "26f17a06235840e7d1d58a2e7719a8589c21b313e86824e37049e03ddb4c0566"
+     },
+     "weight_file": "pytorch_model.bin",
+     "weight_file_sha256": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+    },
+    "model": "Parrot",
+    "recorded_versions": [
+     {
+      "source": {
+       "locators": [
+        "/runs/1/model_version"
+       ],
+       "path": "report-facts/gefitinib.json",
+       "sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+      },
+      "target": "gefitinib",
+      "value": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+     },
+     {
+      "source": {
+       "locators": [
+        "/runs/1/model_version"
+       ],
+       "path": "report-facts/linezolid.json",
+       "sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+      },
+      "target": "linezolid",
+      "value": "checkpoint-sha256:f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816"
+     }
+    ],
+    "repository_sources": [
+     {
+      "locators": [
+       "line 10"
+      ],
+      "path": "targets/gefitinib/references/models.md",
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+     }
+    ],
+    "url": "https://github.com/wangxr0526/Parrot"
+   },
+   {
+    "checkpoint_identity": {
+     "checkpoint_id": "fp-small-20191118",
+     "source": {
+      "locator": "/checkpoint",
+      "path": "targets/gefitinib/context/raw/askcos/protocol.json",
+      "sha256": "c3a895aea3d563499ca244acb74175ff6f2f998cf4fc88c68584ddd27f6465fc"
+     }
+    },
+    "model": "ASKCOS v2 context recommender",
+    "recorded_versions": [
+     {
+      "source": {
+       "locators": [
+        "/runs/2/model_version"
+       ],
+       "path": "report-facts/gefitinib.json",
+       "sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+      },
+      "target": "gefitinib",
+      "value": "fp-small-20191118"
+     },
+     {
+      "source": {
+       "locators": [
+        "/runs/2/model_version"
+       ],
+       "path": "report-facts/linezolid.json",
+       "sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+      },
+      "target": "linezolid",
+      "value": "fp-small-20191118"
+     }
+    ],
+    "repository_sources": [
+     {
+      "locators": [
+       "line 9"
+      ],
+      "path": "targets/gefitinib/references/models.md",
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+     }
+    ],
+    "url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender"
+   },
+   {
+    "checkpoint_identity": {
+     "checkpoint_directory": "uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2",
+     "checkpoint_repository_revision": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+     "source": {
+      "locator": "/model, /revision, /checkpoint_files/pytorch_model.bin/sha256",
+      "path": "targets/gefitinib/context/raw/yield/protocol.json",
+      "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+     },
+     "weight_file": "pytorch_model.bin",
+     "weight_file_sha256": "09b0e7d29dfc6745c4b44dd818f8947dbe2ce83dd82dbf14f1bf65b2bab13f1f"
+    },
+    "model": "Yield-BERT (rxn_yields checkpoint)",
+    "recorded_versions": [
+     {
+      "source": {
+       "locators": [
+        "/runs/3/model_version"
+       ],
+       "path": "report-facts/gefitinib.json",
+       "sha256": "4dc7bff235a84baaa9a18217d0d20862ee15b84e46f46c5a03937698a8c44fb5"
+      },
+      "target": "gefitinib",
+      "value": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+     },
+     {
+      "source": {
+       "locators": [
+        "/runs/3/model_version"
+       ],
+       "path": "report-facts/linezolid.json",
+       "sha256": "01338ff90c6238955f54bafef8431e451481fb59b832a891e7258597fa7492bd"
+      },
+      "target": "linezolid",
+      "value": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+     }
+    ],
+    "repository_sources": [
+     {
+      "locators": [
+       "line 11"
+      ],
+      "path": "targets/gefitinib/references/models.md",
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+     }
+    ],
+    "url": "https://github.com/rxn4chemistry/rxn_yields"
+   },
+   {
+    "model": "DRFP",
+    "recorded_versions": [
+     {
+      "source": {
+       "locators": [
+        "/versions/drfp"
+       ],
+       "path": "targets/gefitinib/research/controls/drfp-versions.json",
+       "sha256": "1e36c16ed1a3aaf014edfb59b9b9136560764212f558b7de498f9c5f00c5b275"
+      },
+      "value": "0.3.7"
+     }
+    ],
+    "repository_sources": [
+     {
+      "locators": [
+       "line 12"
+      ],
+      "path": "targets/gefitinib/references/models.md",
+      "sha256": "de89aa700d84d8fa4a36c50332e342316f1bdc489a057a714782a32416681b73"
+     }
+    ],
+    "url": "https://github.com/reymond-group/drfp"
+   }
+  ],
+  "schema_version": 1,
+  "target_identity_display": {
+   "headers": [
+    "표적",
+    "이성질체 SMILES",
+    "InChIKey",
+    "기록된 입체화학",
+    "입력 구조 형태"
+   ],
+   "rows": [
+    {
+     "sources": {
+      "form": {
+       "locators": [
+        "/target_physical_properties/gefitinib/inchikey",
+        "/target_physical_properties/gefitinib/estimated_structure_form"
+       ],
+       "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+       "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+      },
+      "identity": {
+       "locators": [
+        "/target/name",
+        "/target/validated/canonical_isomeric_smiles",
+        "/target/validated/inchi_key"
+       ],
+       "path": "targets/gefitinib/context/solar-context.json",
+       "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+      },
+      "stereochemistry": {
+       "locators": [
+        "/target/inchikey",
+        "/target/chiral_centers"
+       ],
+       "path": "targets/gefitinib/figures/manifest.json",
+       "sha256": "5e2080f29a86574f23b589dec406d4d6cb2e9d34d7f1f94c8636ba74e39c49e8"
+      }
+     },
+     "table_cells": [
+      "gefitinib",
+      "`COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1`",
+      "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "기록된 원자 입체중심 없음",
+      "neutral free base"
+     ],
+     "target": "gefitinib"
+    },
+    {
+     "sources": {
+      "form": {
+       "locators": [
+        "/target_physical_properties/linezolid/inchikey",
+        "/target_physical_properties/linezolid/estimated_structure_form"
+       ],
+       "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+       "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+      },
+      "identity": {
+       "locators": [
+        "/target/name",
+        "/target/validated/canonical_isomeric_smiles",
+        "/target/validated/inchi_key"
+       ],
+       "path": "targets/linezolid/context/solar-context.json",
+       "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+      },
+      "stereochemistry": {
+       "locators": [
+        "/target/inchikey",
+        "/target/chiral_centers"
+       ],
+       "path": "targets/linezolid/figures/manifest.json",
+       "sha256": "664ed80bb512d9af4a3b913f6e0c5bd59de7df8080b62e5792314443334e483f"
+      }
+     },
+     "table_cells": [
+      "linezolid",
+      "`CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1`",
+      "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "원자 인덱스 5: S",
+      "neutral (S) API"
+     ],
+     "target": "linezolid"
+    }
+   ]
+  },
+  "yield_checkpoint_display": {
+   "sources": [
+    {
+     "locators": [
+      "/model",
+      "/revision"
+     ],
+     "path": "targets/gefitinib/context/raw/yield/protocol.json",
+     "sha256": "8eb26d712ccc377434e6aabb738a60496d25dd41622aba0f196ca09fcd5a12d5"
+    },
+    {
+     "locators": [
+      "/model",
+      "/revision"
+     ],
+     "path": "targets/linezolid/context/raw/yield/protocol.json",
+     "sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692"
+    }
+   ],
+   "table_cells": [
+    "Yield-BERT",
+    "체크포인트 디렉터리 uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2 · 저장소 리비전 d9e6b87ce1b881978490d68bfc00021e3b48127a"
+   ]
+  }
+ }
+}

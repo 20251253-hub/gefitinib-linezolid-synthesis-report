@@ -1,0 +1,31 @@
+{
+  "chemical_reference": {
+    "target_aryl_identity": {
+      "aryl_f_relative_to_n3_attachment": "meta",
+      "aryl_morpholinyl_relative_to_n3_attachment": "para",
+      "br_present": false,
+      "c5_stereochemistry": "S",
+      "c5_substituent": "acetamidomethyl",
+      "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "n3_attached_aryl": "3-fluoro-4-(morpholin-4-yl)phenyl",
+      "sources": [
+        {
+          "locator": "/target/validated",
+          "original_source": {
+            "locator": "/target/validated",
+            "path": "targets/linezolid/context/solar-context.json",
+            "sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+          },
+          "path": "targets/linezolid/context/solar-context.json",
+          "sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+        },
+        {
+          "locator": "entire SDF; molecular graph and CIP assignment",
+          "path": "targets/linezolid/figures/target.sdf",
+          "sha256": "7d804daf5c3421ea94046d20f05220b405f1fbeb1d459f654c6abf8979c03b9a"
+        }
+      ],
+      "target": "linezolid"
+    }
+  }
+}

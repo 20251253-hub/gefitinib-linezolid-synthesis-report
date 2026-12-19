@@ -1,0 +1,32 @@
+{
+  "checkpoint_sha256": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+  "config_sha256": "0fccbcda54d89e258d71417333b3126440d9d4976735abeacb3e9d6008a329a7",
+  "runner_sha256": "b8a33cb85b410557c9fd648d81bf6a429834f4eea4214164ed1f62cf232585b7",
+  "versions": {
+    "torch": "1.13.1",
+    "transformers": "4.18.0",
+    "simpletransformers": "0.63.6"
+  },
+  "temperature_supported": false,
+  "beam": {
+    "0": 2,
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1
+  },
+  "cpu_threads": 2,
+  "checkpoint_files": {
+    "config.json": "8c5bf2b88086ae435cfb6fe276eaf1802bdd46fe97da18310abcd85f94101091",
+    "eval_results.txt": "1f1c8baa075c53cf305b60b5a29f67d4ce77f4e12da8a867c506ce9efca287fa",
+    "model_args.json": "274677187cb6646af7ab980d68c09312525d1162b06d4bd5ac52e8818a7a7ef0",
+    "optimizer.pt": "e259d29135890c5869ea2f2b655c061f66e539e0ca66bf25694fb17a2e40587e",
+    "pytorch_model.bin": "f226fcea2f9bbb510e9a2053991f50374fd3a2427391bdc0b4c7e0b59974f816",
+    "scheduler.pt": "0df15d3207daf024d61bef8856535b611d33344ee3e41ecf0a35db87d96d9d57",
+    "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+    "tokenizer_config.json": "bf72b6c92f7c94460222457a6b71d9ac3fff17b12c7675745ba1db1785e369f1",
+    "training_args.bin": "ddb104b6cd2026e44aafae778376709ad416f40a565d0e11a2061fe40c231f65",
+    "vocab.txt": "376446c56a4b09c80fd716aacd3e191320e405e3b463863ab7e28af9bf252b45"
+  },
+  "label_mapping_sha256": "aa8c4327b7a3729039cdba40e58ed51243a430f9f10aea67a2be552c0ce899f4"
+}

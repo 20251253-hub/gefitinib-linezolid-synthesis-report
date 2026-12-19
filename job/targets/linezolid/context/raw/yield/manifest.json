@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "started_at_utc": "2026-11-30T18:19:48.276958+00:00",
+  "timeout_seconds": 240,
+  "runner": {
+    "bytes": 14356,
+    "sha256": "ccec3eacab611542f4f5326f310a537f62ac17d42627db89a7df6055859de6be"
+  },
+  "input_rows": 3,
+  "worker_return_code": 0,
+  "exploratory_rows": 3,
+  "failure_records": [],
+  "finished_at_utc": "2026-11-30T18:20:02.358412+00:00",
+  "elapsed_seconds": 14.066,
+  "artifacts": {
+    "input.json": {
+      "bytes": 515,
+      "sha256": "469d15216e7f90a58bc705ccfe565657584177247c7232f9fa7984a6f859f595"
+    },
+    "protocol.json": {
+      "bytes": 2202,
+      "sha256": "5b3f943aedba56edf072bd28651183887adbf0c33ffff0b807a8143348cc2692"
+    },
+    "raw-predictions.json": {
+      "bytes": 1625,
+      "sha256": "b0c953209da8a7f008a551cb5c80eeac32269a99d073d869e00ab4d0fed4da4f"
+    }
+  }
+}

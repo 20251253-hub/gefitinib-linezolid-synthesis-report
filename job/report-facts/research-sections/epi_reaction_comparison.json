@@ -1,0 +1,147 @@
+{
+  "epi_reaction_comparison": {
+    "comparison": {
+      "case_id": "gefitinib-G2-knesl-compound-3-melting-point",
+      "comparison_result": {
+        "gap_derivation": "measured_range_endpoints_c_minus_reported_reaction_temperature_c",
+        "measured_mp_minus_reaction_temperature_range_c": [
+          113,
+          115
+        ],
+        "reaction_temperature_vs_epi_mp": "below_estimate",
+        "reaction_temperature_vs_measured_mp": "below_full_measured_range"
+      },
+      "product": {
+        "canonical_isomeric_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "inchi_key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+        "name": "gefitinib",
+        "references": [
+          {
+            "locator": "/selected_route/steps/1/product",
+            "source_id": "gefitinib_context"
+          },
+          {
+            "locator": "/selected_route/steps/1/step_id",
+            "source_id": "gefitinib_context"
+          },
+          {
+            "locator": "/target/validated",
+            "source_id": "gefitinib_context"
+          },
+          {
+            "locator": "line 23",
+            "source_id": "g2_literature"
+          }
+        ],
+        "role": "product_of_comparison_reaction",
+        "route_step_id": "route-0.root.r0"
+      },
+      "pure_product_properties": {
+        "epi_estimated_melting_point": {
+          "input_basis": "neutral free-base SMILES; crystal form unspecified",
+          "module": "mpbpvp",
+          "references": [
+            {
+              "locator": "/results/4/parameters/smiles",
+              "source_id": "epi_raw"
+            },
+            {
+              "locator": "/results/4/meltingPoint/selectedValue",
+              "source_id": "epi_raw"
+            },
+            {
+              "locator": "/target_physical_properties/method",
+              "source_id": "property_facts"
+            }
+          ],
+          "temperature_c": 238.6974639892578,
+          "tool": "EPI Suite CLI",
+          "value_type": "ESTIMATED",
+          "version": "1.1.0"
+        },
+        "measured_melting_point": {
+          "method": "Büchi melting-point apparatus",
+          "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+          "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+          "range_c": [
+            193,
+            195
+          ],
+          "reference": {
+            "locator": "/target_physical_properties/gefitinib/literature/melting_point",
+            "source_id": "property_facts"
+          },
+          "sample_form": "anhydrous crystalline Form I"
+        }
+      },
+      "reaction": {
+        "primary_locator": "p. 296, compound 3",
+        "primary_url": "https://www.mdpi.org/molecules/papers/11040286.pdf#page=11",
+        "reference": {
+          "locator": "line 23",
+          "source_id": "g2_literature"
+        },
+        "relationship_to_selected_step": "same_substrate_pair_and_bond_formation",
+        "solvent": "DMF",
+        "source_record": "Knesl, Röseling and Jordis, Molecules 2006, compound 3",
+        "temperature_c": 80,
+        "temperature_kind": "reported_literature_reaction_temperature"
+      },
+      "report_step": "G2",
+      "scope_limits": {
+        "form_I_in_reaction_established": false,
+        "isolated_product_crystal_form": "not_established_by_pinned_reaction_record",
+        "mixture_volatility_or_loss": "undetermined",
+        "permitted_use": "pre_experiment_phase_behavior_check",
+        "product_concentration_at_reaction_temperature": "not_established_by_pinned_reaction_record",
+        "property_basis": "pure gefitinib",
+        "reaction_medium": "DMF reaction mixture",
+        "reaction_pressure": "not_established_by_pinned_reaction_record",
+        "reference": {
+          "locator": "/target_physical_properties/interpretation_limits",
+          "source_id": "property_facts"
+        },
+        "same_experiment": false,
+        "solution_phase_solubility_or_precipitation": "undetermined"
+      }
+    },
+    "schema": "epi-reaction-comparison-facts-v1",
+    "scope": {
+      "case_count": 1,
+      "comparison_type": "reported_reaction_temperature_vs_pure_product_melting_point",
+      "experimental_validation": false,
+      "join_basis": "same_molecular_identity",
+      "provenance_class": "maintainer_derived_comparison"
+    },
+    "sources": {
+      "epi_raw": {
+        "original_source": {
+          "path": "targets/gefitinib/research/linked/009/raw-output.json",
+          "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+        },
+        "path": "targets/gefitinib/research/epi/raw-output.json",
+        "sha256": "279e6ab9b6941c0e2331ed289aca432672fa53adbdd0e0d6e60ee744a2f282a5"
+      },
+      "g2_literature": {
+        "original_source": {
+          "path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+          "sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+        },
+        "path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+        "sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+      },
+      "gefitinib_context": {
+        "original_source": {
+          "path": "targets/gefitinib/context/solar-context.json",
+          "sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+        },
+        "path": "targets/gefitinib/context/solar-context.json",
+        "sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+      },
+      "property_facts": {
+        "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+        "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+      }
+    }
+  }
+}

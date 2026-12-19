@@ -1,0 +1,143 @@
+{
+  "target_physical_properties": {
+    "estimates_display": {
+      "headers": [
+        "물질",
+        "MP °C",
+        "정상 BP °C",
+        "25°C 증기압 mmHg"
+      ],
+      "rows": [
+        [
+          "gefitinib",
+          "238.70",
+          "555.87",
+          "5.05e-12"
+        ],
+        [
+          "linezolid",
+          "221.70",
+          "519.49",
+          "6.92e-11"
+        ]
+      ],
+      "table_contract": "target-epi-property-rows-v4",
+      "verification_statements": [
+        "검토한 근거에서 gefitinib의 정상 끓는점과 25 °C 증기압 실측값은 확인되지 않았다.",
+        "검토한 근거에서 linezolid의 정상 끓는점과 25 °C 증기압 실측값은 확인되지 않았다.",
+        "Windows EPA EPI Suite v4.11과의 동등성은 미검증이다.",
+        "gefitinib의 녹는점과 DSC 피크에 보고된 결정형은 모두 anhydrous crystalline Form I이다. 두 측정의 시료 또는 배치가 동일했는지는 검토한 근거에서 확인되지 않았다.",
+        "두 표적 모두 추정 녹는점과 실측 녹는점 차이의 원인은 확인되지 않았다.",
+        "SMILES만으로 얻은 추정값은 결정형을 지정하지 않는다."
+      ]
+    },
+    "gefitinib": {
+      "epi_estimates": {
+        "locator": "/results/4",
+        "melting_point_c": 238.6974639892578,
+        "normal_boiling_point_c": 555.8720703125,
+        "source": "epi_raw",
+        "vapor_pressure_mmhg_at_25_c": 5.05224028937576e-12
+      },
+      "estimated_structure_form": "neutral free base",
+      "inchikey": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "literature": {
+        "melting_point": {
+          "additional_dsc_conditions": "sealed aluminum pan, 10 °C/min, nitrogen",
+          "additional_dsc_locator": "paragraphs [0060]-[0061] and Figure 2a",
+          "additional_dsc_peak_c": 194.2,
+          "locator": "line 22",
+          "method": "Buchi melting-point apparatus",
+          "mp_dsc_source_relationship": {
+            "batch_identity": "not_verified",
+            "physical_specimen_identity": "not_verified",
+            "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061] and Figure 2a",
+            "shared_reported_solid_form": "anhydrous crystalline Form I",
+            "source": {
+              "bytes": 4324,
+              "locator": "/target_physical_properties/gefitinib/literature/melting_point",
+              "path": "targets/gefitinib/research/epi/target-physical-facts.json",
+              "sha256": "fb9f548915d10709e7d349997188c63edde36e0176f29f80042d7e42b94a7b50"
+            }
+          },
+          "primary_locator": "WO2015170345A1, paragraphs [0060]-[0061]",
+          "primary_url": "https://patents.google.com/patent/WO2015170345A1/en",
+          "range_c": [
+            193,
+            195
+          ],
+          "solid_form": "anhydrous crystalline Form I",
+          "source": "properties"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "interpretation_limits": {
+      "api_bp_and_vp": "Screening estimates with unverified measured counterparts.",
+      "desktop_parity": "Windows EPA EPI Suite v4.11 equivalence is unverified.",
+      "mp_bp_vp_scope": "Pure-substance properties alone do not establish solution precipitation, actual boiling before decomposition, or reaction performance.",
+      "prediction_measurement_gap_cause": {
+        "crystal_form_causal_attribution": "not_established",
+        "scope": "both target melting-point estimate versus measurement comparisons",
+        "status": "unresolved"
+      },
+      "solid_form": "The SMILES-only estimate does not specify a crystal form."
+    },
+    "linezolid": {
+      "epi_estimates": {
+        "locator": "/results/11",
+        "melting_point_c": 221.7044677734375,
+        "normal_boiling_point_c": 519.493896484375,
+        "source": "epi_raw",
+        "vapor_pressure_mmhg_at_25_c": 6.921313969292317e-11
+      },
+      "estimated_structure_form": "neutral (S) API",
+      "inchikey": "TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+      "literature": {
+        "melting_point": {
+          "locator": "line 23",
+          "method": "unspecified",
+          "primary_locator": "US5688792A, Example 5, step 7",
+          "primary_url": "https://patents.google.com/patent/US5688792A/en",
+          "range_c": [
+            181.5,
+            182.5
+          ],
+          "sample_description": "off-white solid",
+          "solid_form": "unspecified",
+          "source": "properties"
+        },
+        "normal_boiling_point_status": "unverified",
+        "vapor_pressure_at_25_c_status": "unverified"
+      }
+    },
+    "method": {
+      "equivalence": {
+        "reference_implementation": "EPA EPI Suite for Windows",
+        "reference_version": "4.11",
+        "source": {
+          "locator": "line 40",
+          "original_source": {
+            "locator": "line 40",
+            "path": "targets/gefitinib/research/003/property-comparison.md",
+            "sha256": "6d39712c84723c79c6dab3e27339c2f757cd1ecfce0d3bbb0c786ddb4a9b0979"
+          },
+          "path": "targets/gefitinib/research/literature/property-comparison.md",
+          "sha256": "4285ae24becf927f311992c78cc9c1784238018ec103392d166d271e856dbeb5"
+        },
+        "status": "unverified"
+      },
+      "input": "SMILES only",
+      "module": "mpbpvp",
+      "normal_boiling_point": true,
+      "source": "epi_protocol",
+      "tool": "EPI Suite CLI",
+      "value_type": "ESTIMATED",
+      "vapor_pressure_temperature_c": 25,
+      "version": "1.1.0",
+      "version_locator": "line 3",
+      "version_source": "properties"
+    }
+  }
+}

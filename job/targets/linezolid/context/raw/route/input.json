@@ -1,0 +1,14 @@
+{
+  "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+  "name": "linezolid",
+  "seed": 42,
+  "external_timeout_seconds": 180,
+  "search": {
+    "algorithm": "mcts",
+    "iteration_limit": 100,
+    "time_limit": 60,
+    "max_transforms": 6,
+    "return_first": false,
+    "exclude_target_from_stock": true
+  }
+}

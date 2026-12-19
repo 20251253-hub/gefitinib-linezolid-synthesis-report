@@ -1,0 +1,26 @@
+{
+  "additional_analysis_figures": [
+    {
+      "display": "CPK",
+      "image": "targets/gefitinib/research/geometry/electrophile-cpk-export.png",
+      "role": "electrophile",
+      "same_geometry_as_other_display": true,
+      "shared_conformer_id": 4,
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "ds_record",
+      "step": "G2",
+      "target": "gefitinib"
+    },
+    {
+      "display": "Stick",
+      "image": "targets/gefitinib/research/geometry/electrophile-stick-export.png",
+      "role": "electrophile",
+      "same_geometry_as_other_display": true,
+      "shared_conformer_id": 4,
+      "smiles": "ClCCCN1CCOCC1",
+      "source": "ds_record",
+      "step": "G2",
+      "target": "gefitinib"
+    }
+  ]
+}

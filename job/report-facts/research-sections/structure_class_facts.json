@@ -1,0 +1,456 @@
+{
+"structure_class_facts": {
+"course_sources_display": {
+"headers": [
+"단계",
+"근거 수준",
+"원문",
+"문헌 실험의 역할"
+],
+"heading": "단계별 설명의 근거",
+"rows": [
+{
+"id": "G1",
+"sources": [
+{
+"bytes": 18512,
+"locator": "/chemical_interpretation/G1/course_explanation/evidence_level, /chemical_interpretation/G1/course_explanation/primary_urls, /chemical_interpretation/G1/course_explanation/experimental_roles",
+"path": "report-facts/research-sections/chemical_interpretation.json",
+"sha256": "00b5a8b0c2e0a8a25cc1bc334218a43298b79bc4726a5d0069888684254d6778"
+}
+],
+"table_cells": [
+"G1",
+"동일 기질의 실험 선례 · 교육용 화살표",
+"[원문](https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=88)",
+"아닐린은 친핵체, 퀴나졸린 C4는 친전자 부위다. 이소프로판올은 반응 용매와 세척 용매다. 별도 염기나 촉매는 기재되지 않았다."
+]
+},
+{
+"id": "G2",
+"sources": [
+{
+"bytes": 18512,
+"locator": "/chemical_interpretation/G2/course_explanation/evidence_level, /chemical_interpretation/G2/course_explanation/primary_urls, /chemical_interpretation/G2/course_explanation/experimental_roles",
+"path": "report-facts/research-sections/chemical_interpretation.json",
+"sha256": "00b5a8b0c2e0a8a25cc1bc334218a43298b79bc4726a5d0069888684254d6778"
+}
+],
+"table_cells": [
+"G2",
+"동일 기질의 실험 선례 · 문헌이 제안한 Williamson 기전",
+"[Sousa 그림 II.11 (제안 도식)](https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=43) · [Knesl (별도 실험)](https://www.mdpi.org/molecules/papers/11040286.pdf#page=11)",
+"페놀은 친핵체 전구체, 말단 알킬 클로라이드는 친전자체다. 실험에서 K₂CO₃는 염기, DMF는 극성 비양성자성 반응 용매다."
+]
+},
+{
+"id": "L1",
+"sources": [
+{
+"bytes": 18512,
+"locator": "/chemical_interpretation/L1/course_explanation/evidence_level, /chemical_interpretation/L1/course_explanation/primary_urls, /chemical_interpretation/L1/course_explanation/experimental_roles",
+"path": "report-facts/research-sections/chemical_interpretation.json",
+"sha256": "00b5a8b0c2e0a8a25cc1bc334218a43298b79bc4726a5d0069888684254d6778"
+}
+],
+"table_cells": [
+"L1",
+"유사 기질의 실험 선례 · 교육용 화살표",
+"[원문](https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=16)",
+"예 25에서 아세트산 무수물은 아세틸 공여체, NaOH는 pH 조절제다. 디클로로메탄은 유기상 및 추출 용매, 아세트산 에틸은 재결정 용매다."
+]
+},
+{
+"id": "L2",
+"sources": [
+{
+"bytes": 18512,
+"locator": "/chemical_interpretation/L2/course_explanation/evidence_level, /chemical_interpretation/L2/course_explanation/primary_urls, /chemical_interpretation/L2/course_explanation/experimental_roles",
+"path": "report-facts/research-sections/chemical_interpretation.json",
+"sha256": "00b5a8b0c2e0a8a25cc1bc334218a43298b79bc4726a5d0069888684254d6778"
+}
+],
+"table_cells": [
+"L2",
+"선택 경로의 구조 비교 · 카복실산 유사체 실험 선례",
+"[원문](https://patentimages.storage.googleapis.com/f5/f9/b4/5d9ba99f875c5e/EP2899185B1.pdf#page=14)",
+"예 16의 3,4-디플루오로벤조산 유사체에서 모르폴린은 N 공급원 및 반응 매질이다. 염산은 산성화, 물은 세척, 에탄올은 재결정에 쓰였다."
+]
+},
+{
+"id": "L3",
+"sources": [
+{
+"bytes": 18512,
+"locator": "/chemical_interpretation/L3/course_explanation/evidence_level, /chemical_interpretation/L3/course_explanation/primary_urls, /chemical_interpretation/L3/course_explanation/experimental_roles",
+"path": "report-facts/research-sections/chemical_interpretation.json",
+"sha256": "00b5a8b0c2e0a8a25cc1bc334218a43298b79bc4726a5d0069888684254d6778"
+}
+],
+"table_cells": [
+"L3",
+"동일 기질의 실험 선례 · 형식전하 설명만 가능",
+"[원문](https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6)",
+"CuI는 구리 전구체, K₂CO₃는 염기, (±)-1,2-사이클로헥산다이아민은 리간드 성분이다. 1,4-다이옥세인은 반응 용매, N₂는 불활성 분위기다."
+]
+}
+],
+"schema": "course-sources-table-v2"
+},
+"derivation_scope": "Author-derived structural classifications and evidence distinctions from the saved cases. Core anchors identify verified structures; PM6 charges, conformer data and literature comparisons are separate evidence.",
+"geometry_provenance": {
+"ds_application": "BIOVIA Discovery Studio2025 Visualizer",
+"ds_application_source": {
+"locator": "/application",
+"original_source": {
+"locator": "/application",
+"path": "targets/gefitinib/research/linked/025/native-image-export.json",
+"sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+},
+"path": "targets/gefitinib/research/geometry/native-image-export.json",
+"sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+},
+"ds_coordinate_edits": false,
+"ds_export_styles": [
+"CPK",
+"Stick"
+],
+"ds_rendered_smiles": "ClCCCN1CCOCC1",
+"ds_shared_conformer_id": 4,
+"mopac_geometry_method": "PM6",
+"mopac_optimized_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+"rdkit_geometry_preparation": "ETKDGv3/MMFF94",
+"same_molecule": false,
+"sources": [
+{
+"locator": "/source_sha256, /geometry_operation, /images",
+"original_source": {
+"locator": "/source_sha256, /geometry_operation, /images",
+"path": "targets/gefitinib/research/linked/025/native-image-export.json",
+"sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+},
+"path": "targets/gefitinib/research/geometry/native-image-export.json",
+"sha256": "21a785c621c9bb222b9a5f5074a97bdde447dbb4a61a7c97853b45a48ecbb6d6"
+},
+{
+"locator": "/method, /selected_conformer, /records",
+"original_source": {
+"locator": "/method, /selected_conformer, /records",
+"path": "targets/gefitinib/research/linked/022/accessibility-probe.json",
+"sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+},
+"path": "targets/gefitinib/research/geometry/accessibility-probe.json",
+"sha256": "152769170aed76ae8f580f8c8500a2830da117595f7462c9af798a33391e22a5"
+},
+{
+"locator": "whole SDF; selected conformer 4",
+"original_source": {
+"locator": "whole SDF; selected conformer 4",
+"path": "targets/gefitinib/research/linked/021/electrophile-3d.sdf",
+"sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e"
+},
+"path": "targets/gefitinib/research/geometry/electrophile-3d.sdf",
+"sha256": "4393b419f93b087f3fdd544d83d2c7e7fe5ef5640d81c32bdf1a8e42f969b23e"
+},
+{
+"locator": "whole SDF; MOPAC phenol intermediate",
+"original_source": {
+"locator": "whole SDF; MOPAC phenol intermediate",
+"path": "targets/gefitinib/research/linked/020/optimized.sdf",
+"sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18"
+},
+"path": "targets/gefitinib/research/mopac/optimized.sdf",
+"sha256": "0f44c174c935fa5dd12f87f1741d8cea8c8eb3730253944a5bee7af1bc39aa18"
+}
+]
+},
+"mopac_charge_attribution": {
+"charge_kind": "ordinary PM6 net atomic partial charges",
+"charge_table": "NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS",
+"charges": [
+{
+"site": "O22",
+"sources": [
+{
+"locator": "/partial_charges/atoms/21",
+"original_source": {
+"locator": "/partial_charges/atoms/21",
+"path": "targets/gefitinib/research/linked/019/summary.json",
+"sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f"
+},
+"path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+"sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+},
+{
+"locator": "/source_lines_one_based/395",
+"original_source": {
+"locator": "line 395",
+"path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+"sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e"
+},
+"path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+"sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+}
+],
+"value_e": -0.448498
+},
+{
+"site": "H33",
+"sources": [
+{
+"locator": "/partial_charges/atoms/32",
+"original_source": {
+"locator": "/partial_charges/atoms/32",
+"path": "targets/gefitinib/research/linked/019/summary.json",
+"sha256": "cb84850defcf8c4fb55fc12a0bfc75751523c34d049e35eb799894bc08bf412f"
+},
+"path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+"sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+},
+{
+"locator": "/source_lines_one_based/406",
+"original_source": {
+"locator": "line 406",
+"path": "targets/gefitinib/research/linked/018/phenol-pka.out",
+"sha256": "a170a5b1ae685b51d44dea4a29b91b49f388137af2ef31707403c34137baef6e"
+},
+"path": "targets/gefitinib/research/mopac/phenol-pka-results.json",
+"sha256": "47b45186f8f84103826b9dd7caea75d629201394cc35d2400a7484c9545b0ec7"
+}
+],
+"value_e": 0.340732
+}
+],
+"molecule": "phenolic intermediate",
+"pka_routine_charge_kind": "recomputed using its own parameters",
+"smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1O",
+"sources": [
+{
+"locator": "lines 11-14; net charges and pKa charge distinction",
+"original_source": {
+"locator": "lines 11-14; net charges and pKa charge distinction",
+"path": "targets/gefitinib/research/008/review.md",
+"sha256": "d68e4dad3c4b83ebb8fb04ba431c6b43567a2e69174edd99c4851826a1716f23"
+},
+"path": "targets/gefitinib/research/mopac/review.md",
+"sha256": "481884e5aa63dbce256e5a7ce62cfe53a6fc9ca8a3ba47502c47c4b829ca228d"
+}
+],
+"step": "G2"
+},
+"project_selection": {
+"criteria": [
+{
+"criterion": "Accessible primary experimental evidence for both targets",
+"evidence": [
+{
+"fact_pointer": "/literature_crosswalk/4",
+"locator": "Knesl et al. Molecules2006 11(4),286–297,compound3,p296",
+"step": "G2",
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6148630/"
+},
+{
+"fact_pointer": "/literature_crosswalk/9",
+"locator": "CN102850288A Example1 [0021–0022]",
+"step": "L3",
+"url": "https://patentimages.storage.googleapis.com/72/ba/9e/d50f5f780aff4d/CN102850288A.pdf#page=6"
+}
+]
+},
+{
+"criterion": "Different verified bond changes provide contrasting cases for model comparison",
+"evidence": [
+{
+"fact_pointer": "/chemical_interpretation/G2/bond_formed",
+"step": "G2",
+"value": "quinazoline C6 phenolic O–terminal alkyl C"
+},
+{
+"fact_pointer": "/chemical_interpretation/L3/bond_formed",
+"step": "L3",
+"value": "oxazolidinone ring-N to aryl-C formerly bearing Br"
+}
+]
+}
+],
+"evidence_pointer_base": "aggregate research-facts.json",
+"kind": "project_author_derived",
+"limits": [
+"This is the project design rationale, not a conclusion reported by the cited authors.",
+"Source coverage differs by step; analogous or combined-step evidence remains separately labeled.",
+"The selection does not establish model accuracy, unusualness, or experimental feasibility."
+],
+"purpose": "A small paired-drug case study comparing route, condition and yield model applicability and limitations.",
+"targets": [
+"gefitinib",
+"linezolid"
+]
+},
+"rdkit_validation_version": "2026.03.6",
+"schema": "writer-structure-class-facts-v1",
+"source_bundle": "Original combined-job source locator namespace for portable assembly",
+"sousa_entry_comparison": {
+"differing_factors": [
+"solvent",
+"reported thermal condition",
+"phenol charge scale",
+"electrophile loading",
+"workup"
+],
+"entry_1": {
+"electrophile_equiv": 1.5,
+"phenol_charge_mmol": 0.063,
+"solvent": "DMF",
+"thermal_condition": "80 °C",
+"workup": "c.c.p. (preparative layer chromatography)"
+},
+"entry_5": {
+"electrophile_equiv": 1.1,
+"phenol_charge_mmol": 0.34,
+"solvent": "tert-butanol",
+"thermal_condition": "reflux",
+"workup": "B"
+},
+"original_literature_proof": {
+"kind": "excluded thesis page image from original review",
+"locator": "Table II.4 entries 1 and 5 and footnote a",
+"public_evidence": "Primary URL and verified author summary above",
+"sha256": "914eb34f9bd63abbd921a9e1bb99bed790ea727158aab58f672670dd554ec6f7"
+},
+"primary_url": "https://run.unl.pt/server/api/core/bitstreams/209c642a-9375-40b2-9f1b-87eac07d5b3a/content#page=46",
+"shared": {
+"base": "K2CO3",
+"base_equiv": 2,
+"reactant_pair": "phenol 21 and electrophile 22",
+"reaction_time_h": 24
+},
+"single_variable_causal_effect_established": false,
+"sources": [
+{
+"locator": "lines 13 and 21; reported conditions",
+"original_source": {
+"locator": "lines 13 and 21; reported conditions",
+"path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+"sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+},
+"path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+"sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+}
+],
+"study_locator": "Sousa Table II.4, printed p. 28, entries 1 and 5"
+},
+"structure_classes": [
+{
+"electrophile_class": "saturated primary alkyl chloride",
+"name": "4-(3-chloropropyl)morpholine (free base)",
+"reacting_carbon": {
+"carbon_neighbor_count": 1,
+"chlorine_bond": "single",
+"chlorine_neighbor_count": 1,
+"element": "C",
+"heavy_atom_neighbor_count": 2,
+"hydrogen_count": 2
+},
+"smiles": "ClCCCN1CCOCC1",
+"sources": [
+{
+"locator": "/selected_route/steps/1/reactants/0",
+"original_source": {
+"locator": "/selected_route/steps/1/reactants/0",
+"path": "targets/gefitinib/context/solar-context.json",
+"sha256": "377af10f71ae58b5dec8f21639edc32bcccfd05b11a1c65a4df496de3f9349fc"
+},
+"path": "targets/gefitinib/context/solar-context.json",
+"prior_evidence": {
+"locator": "/steps/1/reaction_smiles",
+"sha256": "60b899eb40fcdd50bee52d9b6053ff70827d8066feeb19ba9c621cbaf942bd7c",
+"source_identifier": "report-facts/gefitinib.json"
+},
+"sha256": "c4194e2fd83098a9e68c96ba3d23f1d93e6b92c2b1a3ac231cbf6febba96db96"
+},
+{
+"locator": "line 8, compound 22",
+"original_source": {
+"locator": "line 8, compound 22",
+"path": "targets/gefitinib/research/004/gefitinib-selectivity-case.md",
+"sha256": "d54a5adaefc8922bd8bdbde3a2fd18d4a142faf40b16751305e6f1ae1c0301b6"
+},
+"path": "targets/gefitinib/research/literature/gefitinib-selectivity-case.md",
+"sha256": "f2e6a755fd7612d12c1183ce6c6d7b61d07103ff42cfc07fee0ace6bdd806d49"
+}
+],
+"step": "G2"
+},
+{
+"ring_carbamate_n_hydrogen_count": 0,
+"side_chain_acetamide_n_hydrogen_count": 1,
+"side_chain_amide_class": "secondary amide",
+"side_chain_fragment": "-CH2-NH-C(=O)-CH3",
+"smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+"sources": [
+{
+"locator": "/target/validated/canonical_isomeric_smiles",
+"original_source": {
+"locator": "/target/validated/canonical_isomeric_smiles",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"prior_evidence": {
+"locator": "/steps/2/reaction_smiles; product",
+"sha256": "dadad542564684413a63438675634b034adeb4f46396109afb2937a824c47289",
+"source_identifier": "report-facts/linezolid.json"
+},
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+},
+{
+"locator": "/selected_route/steps/2/product",
+"original_source": {
+"locator": "/selected_route/steps/2/product",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+}
+],
+"target": "linezolid"
+},
+{
+"product_aryl_Br_count": 1,
+"product_aryl_F_count": 1,
+"product_name": "4-(4-bromo-2-fluorophenyl)morpholine",
+"product_smiles": "Fc1cc(Br)ccc1N1CCOCC1",
+"replaced_feed_substituent": "F para to Br",
+"sources": [
+{
+"locator": "/selected_route/steps/1/reaction_smiles",
+"original_source": {
+"locator": "/selected_route/steps/1/reaction_smiles",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"prior_evidence": {
+"locator": "/steps/1/reaction_smiles",
+"sha256": "dadad542564684413a63438675634b034adeb4f46396109afb2937a824c47289",
+"source_identifier": "report-facts/linezolid.json"
+},
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+},
+{
+"locator": "/selected_route/steps/1/product",
+"original_source": {
+"locator": "/selected_route/steps/1/product",
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "458d85c25c5b61965684f52e5e7392a0bcc20a3158dff42a8c1229d2d16b5ed8"
+},
+"path": "targets/linezolid/context/solar-context.json",
+"sha256": "e715472217c6e9423db8cda5575ed8e94f9d06e4697302a6de49a91284b5b84c"
+}
+],
+"step": "L2"
+}
+]
+}
+}

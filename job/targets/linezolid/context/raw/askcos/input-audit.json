@@ -1,0 +1,23 @@
+[
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m0.r0",
+    "reaction_smiles": "CC(=O)OC(C)=O.NC[C@H]1CNC(=O)O1>>CC(=O)NC[C@H]1CNC(=O)O1",
+    "reactant_atoms": 15,
+    "reactant_count": 2
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0.m1.r0",
+    "reaction_smiles": "C1COCCN1.Fc1ccc(Br)cc1F>>Fc1cc(Br)ccc1N1CCOCC1",
+    "reactant_atoms": 15,
+    "reactant_count": 2
+  },
+  {
+    "target": "linezolid",
+    "step_id": "route-0.root.r0",
+    "reaction_smiles": "CC(=O)NC[C@H]1CNC(=O)O1.Fc1cc(Br)ccc1N1CCOCC1>>CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "reactant_atoms": 25,
+    "reactant_count": 2
+  }
+]

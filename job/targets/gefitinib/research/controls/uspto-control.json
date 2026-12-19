@@ -1,0 +1,113 @@
+{
+  "schema": "uspto-saved-control-v1",
+  "model": {
+    "repository": "rxn4chemistry/rxn_yields",
+    "commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "path": "trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2",
+    "checkpoint": {
+      "url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_milligram_random_test_epochs_2_pretrained/checkpoint-30204-epoch-2/pytorch_model.bin",
+      "git_blob_sha1": "719e9f8005295723fba1647cb87334ffaa734d77",
+      "size_bytes": 26749031,
+      "sha256": "09b0e7d29dfc6745c4b44dd818f8947dbe2ce83dd82dbf14f1bf65b2bab13f1f",
+      "transfer": {
+        "http_status": 200,
+        "date": "Mon, 30 Nov 2026 17:57:36 GMT",
+        "content_range": null,
+        "response_host": "raw.githubusercontent.com",
+        "retrieved_at_utc": "2026-11-30T17:57:39.266697+00:00"
+      }
+    }
+  },
+  "preprocessing_url": "https://rxn4chemistry.github.io/rxn_yields/uspto_data_exploration/",
+  "training_code_url": "https://raw.githubusercontent.com/rxn4chemistry/rxn_yields/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+  "normalization": {
+    "fraction_mean": 0.5682449635048635,
+    "fraction_sample_std": 0.2665823839605277,
+    "ddof": 1,
+    "rows": 241632,
+    "training_matches_component_order_normalized": {
+      "gefitinib:root.r0.m1.r0": 0,
+      "gefitinib:root.r0": 0,
+      "linezolid:root.r0.m0.r0": 0,
+      "linezolid:root.r0.m1.r0": 0,
+      "linezolid:root.r0": 0,
+      "grants_19": 0
+    },
+    "source": {
+      "url": "https://ibm.ent.box.com/index.php?rm=box_download_shared_file&shared_name=p08w6nysh4ua0nqie04qnspe0unri0ll&file_id=f_683197754004",
+      "http_status": 200,
+      "date": "Mon, 30 Nov 2026 17:57:44 GMT",
+      "content_range": null,
+      "response_host": "public.boxcloud.com",
+      "retrieved_at_utc": "2026-11-30T17:57:48.727976+00:00",
+      "size_bytes": 42758932,
+      "sha256": "b9209e815d69d2bd20bf64974fa4f0b7eb5fca5404bcfae509938a4d76ee434c"
+    }
+  },
+  "max_seq_length": 300,
+  "scale_formula": "100 * (z * fraction_sample_std + fraction_mean); no clipping",
+  "seed": 42,
+  "control_selection": "First complete random_split=test row in the first 262144 bytes of official yields_below_200622.tsv. Construct rxn exactly as in official preprocessing.",
+  "sources": {
+    "official-control-source.json": {
+      "sha256": "69cd3847ceac0980c9fdc1f491f9ad4e9f5125396c6b0dc983d10f9882a09dca",
+      "bytes": 532,
+      "record": {
+        "url": "https://ibm.ent.box.com/index.php?rm=box_download_shared_file&shared_name=p08w6nysh4ua0nqie04qnspe0unri0ll&file_id=f_682297724762",
+        "request_headers": {
+          "Range": "bytes=0-262143"
+        },
+        "http_status": 206,
+        "date": "Mon, 30 Nov 2026 17:57:43 GMT",
+        "content_range": "bytes 0-262143/181079897",
+        "response_host": "public.boxcloud.com",
+        "retrieved_at_utc": "2026-11-30T17:57:43.702629+00:00",
+        "size_bytes": 262144,
+        "sha256": "1cbfe560c678bc0fd3bd437b1085644d1afaa0837bccbe8560d9023795d5f7c6"
+      }
+    },
+    "official-control-row.json": {
+      "sha256": "11d504d2318e4ac27e6a15afb6d260b5837f7e9430857b2c47cf14ef3d44ec94",
+      "bytes": 899,
+      "record": {
+        "zero_based_data_row": 0,
+        "source_row": {
+          "": "grants_19",
+          "tokenized_reactants_inputs": "C C O S ( = O ) ( = O ) O C C . C N ( C ) C = O . [H-] ~ [Na+] . c 1 c n c 2 [nH] c n c 2 c 1",
+          "tokenized_products_inputs": "C C n 1 c n c 2 n c c c c 2 1",
+          "products": "CCn1cnc2ncccc21",
+          "has_fragments": "False",
+          "products_largest_fragment": "CCn1cnc2ncccc21",
+          "is_in_reactants": "False",
+          "tokenized_largest_fragments_inputs": "C C n 1 c n c 2 n c c c c 2 1",
+          "mass_norm_above": "",
+          "mass_norm_below": "0.39999999999999997",
+          "calc_yield_above": "",
+          "calc_yield_below": "64.8",
+          "year": "2008",
+          "sources": "['US08182718B2_0460', 'US20080105851A1_0414', 'US20080106781A1_0513', 'US09011734B2_0465', 'US08431045B2_0464', 'US07538931B2_0562', 'US20080100902A1_0409']",
+          "random_split": "test",
+          "time_split": "train"
+        }
+      }
+    },
+    "predictions.json": {
+      "sha256": "83a2650e56e1f0ce7c0b7f761968049e266ac39c1bcf1967ee23792450f8244a",
+      "bytes": 2952,
+      "record": {
+        "kind": "official_random_test_control",
+        "id": "grants_19",
+        "zero_based_source_row": 0,
+        "reaction_smiles": "CCOS(=O)(=O)OCC.CN(C)C=O.[H-]~[Na+].c1cnc2[nH]cnc2c1>>CCn1cnc2ncccc21",
+        "dataset_yield_percent": 64.8,
+        "random_split": "test",
+        "token_count_with_special_tokens": 60,
+        "status": "completed",
+        "normalized_prediction": -0.34075912833213806,
+        "unclipped_model_percent": 47.74045827177707,
+        "outside_0_to_100": false,
+        "signed_error_percentage_points": -17.059541728222925
+      }
+    }
+  }
+}

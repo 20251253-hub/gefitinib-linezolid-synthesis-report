@@ -1,5 +1,6 @@
 * text=auto eol=lf
 report/** -text
+job/** -text
 *.zip binary
 *.png binary
 *.jpg binary

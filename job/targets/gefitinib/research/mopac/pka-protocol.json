@@ -1,0 +1,7 @@
+{
+  "keywords": "PM6 pKa CHARGE=0",
+  "timeout_seconds": 180,
+  "OMP_NUM_THREADS": 2,
+  "site_hydrogen_one_based": 33,
+  "status": "attempting"
+}

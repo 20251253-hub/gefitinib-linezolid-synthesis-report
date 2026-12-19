@@ -1,0 +1,435 @@
+{
+  "source_step": "root.r0",
+  "source_sha256": "0076dda2fc132aacf778582b41dccf564ac8b8bf0a156591ba16ed7f1f9e0107",
+  "smiles": "ClCCCN1CCOCC1",
+  "inchikey": "PIAZYBLGBSMNLX-UHFFFAOYSA-N",
+  "rdkit_version": "2026.03.6",
+  "method": "ETKDGv3 seed42; MMFF94 1000 iterations; isolated neutral free base",
+  "reactive_carbon_one_based": 2,
+  "leaving_chlorine_one_based": 1,
+  "selected_conformer": 4,
+  "records": [
+    {
+      "conformer": 0,
+      "mmff_not_converged": 0,
+      "mmff_energy_kcal_mol": 64.30281300828015,
+      "c_cl_length_angstrom": 1.778104946942664,
+      "probes": [
+        {
+          "distance_from_reactive_c_angstrom": 2.5,
+          "point_xyz_angstrom": [
+            1.8849322450086947,
+            -2.8817020164606717,
+            0.7593553076876897
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.379365163729073
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.364941008960851
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.734613055571514
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.0,
+          "point_xyz_angstrom": [
+            1.6195269528977971,
+            -3.3048925987616196,
+            0.7376813147165331
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.7978808660654666
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.712922674619615
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.7882810450189703
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.5,
+          "point_xyz_angstrom": [
+            1.3541216607868996,
+            -3.7280831810625674,
+            0.7160073217453764
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 3.2395827044579386
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.905740887111541
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 4.0925250862545095
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conformer": 1,
+      "mmff_not_converged": 0,
+      "mmff_energy_kcal_mol": 66.09275328578461,
+      "c_cl_length_angstrom": 1.7783516933698487,
+      "probes": [
+        {
+          "distance_from_reactive_c_angstrom": 2.5,
+          "point_xyz_angstrom": [
+            2.0713658723185406,
+            1.888549559078789,
+            -2.023629601825882
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.388767142900329
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.3548043943151002
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.8040010008762075
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.0,
+          "point_xyz_angstrom": [
+            1.8498011786956763,
+            2.2594922768769976,
+            -2.2752455525370494
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.8074088881648174
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.702357587682374
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.8550596948561653
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.5,
+          "point_xyz_angstrom": [
+            1.6282364850728117,
+            2.6304349946752064,
+            -2.526861503248217
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 3.2491354031024056
+            },
+            {
+              "atom_one_based": 6,
+              "element": "C",
+              "distance_angstrom": 3.968947831244677
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 4.081689710159579
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conformer": 2,
+      "mmff_not_converged": 0,
+      "mmff_energy_kcal_mol": 62.9305957043543,
+      "c_cl_length_angstrom": 1.779169842261383,
+      "probes": [
+        {
+          "distance_from_reactive_c_angstrom": 2.5,
+          "point_xyz_angstrom": [
+            2.8199125468770148,
+            -2.8987865634841024,
+            0.07195933325327439
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.3709962996152107
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.012989252819803
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 4.281170698410964
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.0,
+          "point_xyz_angstrom": [
+            2.775888874913167,
+            -3.396359074880188,
+            0.09394824431798116
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.78922427985577
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.326410828400323
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 4.642650439191162
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.5,
+          "point_xyz_angstrom": [
+            2.7318652029493187,
+            -3.893931586276274,
+            0.11593715538268795
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 3.2307771068095765
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.6812924036254193
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 5.027920410280095
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conformer": 3,
+      "mmff_not_converged": 0,
+      "mmff_energy_kcal_mol": 64.12975273170429,
+      "c_cl_length_angstrom": 1.7788418894562166,
+      "probes": [
+        {
+          "distance_from_reactive_c_angstrom": 2.5,
+          "point_xyz_angstrom": [
+            1.6403201177596514,
+            -1.752167112130979,
+            0.20796120436887833
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 1.4901092325589391
+            },
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.4287478562537137
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 2.778840700091874
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.0,
+          "point_xyz_angstrom": [
+            1.2872045377684906,
+            -2.104812135859962,
+            0.2387974558708245
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 1.7036480238174494
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 2.7983119863330366
+            },
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.848629998089701
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.5,
+          "point_xyz_angstrom": [
+            0.9340889577773295,
+            -2.457457159588944,
+            0.26963370737277065
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 2.020991749898254
+            },
+            {
+              "atom_one_based": 10,
+              "element": "C",
+              "distance_angstrom": 2.8134721386706114
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 2.905020535077711
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conformer": 4,
+      "mmff_not_converged": 0,
+      "mmff_energy_kcal_mol": 55.955463311161864,
+      "c_cl_length_angstrom": 1.7789387857743262,
+      "probes": [
+        {
+          "distance_from_reactive_c_angstrom": 2.5,
+          "point_xyz_angstrom": [
+            2.599398509455049,
+            -1.5514763698936538,
+            -2.4893787417349755
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.3897998248518375
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.382860270661235
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 4.00795400515901
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.0,
+          "point_xyz_angstrom": [
+            2.4240522691186683,
+            -1.7995132601464836,
+            -2.8865328643040384
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 2.8085934838343345
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 3.732872952842572
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 4.2204878127956755
+            }
+          ]
+        },
+        {
+          "distance_from_reactive_c_angstrom": 3.5,
+          "point_xyz_angstrom": [
+            2.248706028782288,
+            -2.0475501503993137,
+            -3.283686986873101
+          ],
+          "nearest_other_heavy_atoms": [
+            {
+              "atom_one_based": 3,
+              "element": "C",
+              "distance_angstrom": 3.250423281975979
+            },
+            {
+              "atom_one_based": 4,
+              "element": "C",
+              "distance_angstrom": 4.11399287229682
+            },
+            {
+              "atom_one_based": 5,
+              "element": "N",
+              "distance_angstrom": 4.478988663576132
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Geometric points are not optimized reaction complexes or transition states.",
+    "No full nucleophile, solvent, counterions or electronic barriers included.",
+    "Five embedded conformers are not an exhaustive or Boltzmann-weighted ensemble.",
+    "Distances computed from SDF coordinates, not measured in Discovery Studio.",
+    "Do not translate these distances into yield or reaction rate."
+  ]
+}
