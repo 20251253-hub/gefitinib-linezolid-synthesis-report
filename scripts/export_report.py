@@ -1,4 +1,4 @@
-"""Export supplied Markdown to DOCX and optionally a page-checked Word PDF."""
+﻿"""Export supplied Markdown to DOCX and optionally a page-checked Word PDF."""
 
 import argparse
 import hashlib
@@ -6,6 +6,7 @@ from io import BytesIO
 import json
 from pathlib import Path, PureWindowsPath
 import re
+from statistics import median
 import subprocess
 import tempfile
 from urllib.parse import urlsplit
@@ -29,6 +30,8 @@ SOLAR_MODELS = {
 }
 FONT = "Malgun Gothic"
 MAX_PAGES = 20
+FIGURE_WIDTH_FRACTION = 0.8
+FIGURE_MAX_HEIGHT = Mm(52)
 DESTINATION = r"<[^<>\r\n]+>|(?:[^()\s<>]|\([^()\s<>]*\))+"
 LINK = rf"\[(?P<label>[^\[\]]+)\]\((?P<destination>{DESTINATION})\)"
 IMAGE = re.compile(r"!\[(?P<alt>[^\[\]]*)\]\((?P<path>" + DESTINATION + r")\)")
@@ -285,6 +288,32 @@ def separator(line):
     return cells if cells and all(re.fullmatch(r":?-{3,}:?", cell) for cell in cells) else []
 
 
+def display_span(text):
+    """Roughly how wide a cell prints. CJK glyphs take about two Latin widths."""
+    return sum(2 if ord(character) > 0x2E7F else 1 for character in text.strip())
+
+
+def content_weights(rows, columns):
+    """Width weights from what each column actually holds.
+
+    Equal columns put a one-word step label beside a paragraph and waste the
+    page. Long cells wrap, so widen with the square root of their span rather
+    than in proportion to it, and keep a floor so short columns stay readable.
+    """
+    seen = [[] for _ in range(columns)]
+    for _, values in rows:
+        for index, value in enumerate(values[:columns]):
+            seen[index].append(display_span(value))
+    # Size on the median cell, not the longest or the mean: a column that reads
+    # "원문" in every row but one stays narrow and lets that row wrap. Damp with
+    # a fractional power so a paragraph column does not swallow the page, and
+    # keep a floor so a one-word column still fits its header.
+    spans = [max(median(column) if column else 1, 1.0) for column in seen]
+    weights = [span ** 0.65 for span in spans]
+    floor = max(weights) * 0.18
+    return [max(weight, floor) for weight in weights]
+
+
 def add_table(document, section, rows, alignments):
     columns = len(alignments)
     table = document.add_table(rows=len(rows), cols=columns)
@@ -310,8 +339,8 @@ def add_table(document, section, rows, alignments):
         ("단계", "점수", "역할 미확정 성분", "온도 °c/k", "출처"): [7, 13, 35, 25, 20],
         ("단계", "원문·위치", "기질 관계", "조건", "결과·측정 범위"): [7, 23, 23, 23, 24],
     }
-    weights = profiles.get(headers, [1] * columns)
-    widths = [available * weight // sum(weights) for weight in weights]
+    weights = profiles.get(headers) or content_weights(rows, columns)
+    widths = [int(available * weight // sum(weights)) for weight in weights]
     widths[-1] += available - sum(widths)
     for index, column in enumerate(table.columns):
         column.width = Twips(widths[index])
@@ -354,8 +383,14 @@ def add_image(document, section, match, base, location, image_hashes=None):
         raise ExportError(f"{location}: cannot read image {match['path']}") from error
     require(image.content_type in ("image/png", "image/jpeg") and image.width > 0 and image.height > 0,
             f"{location}: expected a PNG or JPEG with positive dimensions")
-    scale = min(1, (section.page_width - section.left_margin - section.right_margin) / image.width,
-                (section.page_height - section.top_margin - section.bottom_margin - Mm(15)) / image.height)
+    # A structure figure at full text width crowds out the page it explains.
+    # Reaction schemes are wide and short, target structures nearly square, so
+    # cap both dimensions: width keeps schemes legible, height keeps a single
+    # molecule from taking half a page.
+    text_width = section.page_width - section.left_margin - section.right_margin
+    body_height = section.page_height - section.top_margin - section.bottom_margin - Mm(15)
+    scale = min(1, text_width * FIGURE_WIDTH_FRACTION / image.width,
+                min(FIGURE_MAX_HEIGHT, body_height) / image.height)
     paragraph = document.add_paragraph()
     paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
     paragraph.paragraph_format.keep_with_next = True

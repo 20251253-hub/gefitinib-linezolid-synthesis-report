@@ -431,7 +431,11 @@ class ReportExportTests(unittest.TestCase):
         self.assertGreater(sizes[0][3], sizes[0][2])
         self.assertGreater(sizes[1][2], sizes[1][3])
         self.assertTrue(all(widths[0] < min(widths[1:]) for widths in sizes[:3]))
-        self.assertTrue(all(max(widths) - min(widths) <= 4 for widths in sizes[3:]))
+        # Tables the profiles do not name are sized from what their cells hold,
+        # so a step label no longer claims as much width as a long value.
+        for widths in sizes[3:]:
+            self.assertGreater(widths[1], widths[0])
+            self.assertGreater(max(widths) - min(widths), 4)
         for table in doc.tables:
             self.assertEqual([cell.text for cell in table.rows[1].cells], ["G1", "0.384785", "CCO", "value", "source"])
 
