@@ -100,7 +100,7 @@
     },
     "job-manifest.json": {
       "bytes": 11336,
-      "sha256": "9446d7fc0d8ec80d8a7ed60d4c9361666d71f3dd2cd6adbf62ba1887e02c826a"
+      "sha256": "7ebd22c2f8e989149bac71d0128d181f84ba6a4861512693d6677a222d7c0ca0"
     }
   },
   "steps": [
