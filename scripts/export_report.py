@@ -198,8 +198,23 @@ def destination(token):
     return token[1:-1] if token.startswith("<") else token
 
 
+# The skill has the writer address every figure by its public raw URL, so the
+# report renders on the repository page where there are no local files. The
+# same bytes sit in the job folder the export reads, so resolve that address
+# back to its file instead of refusing it. Only the job prefix is accepted,
+# and the file still has to exist under the report's own folder.
+RAW_IMAGE = re.compile(r"https://raw\.githubusercontent\.com/[^/]+/[^/]+/[^/]+/job/(?P<path>.+)")
+
+
+def image_target(token):
+    """The report-relative file an image address names."""
+    name = destination(token)
+    match = RAW_IMAGE.fullmatch(name)
+    return match["path"] if match else name
+
+
 def report_image_paths(text):
-    return tuple(dict.fromkeys(destination(match["path"]) for line in text.splitlines()
+    return tuple(dict.fromkeys(image_target(match["path"]) for line in text.splitlines()
                                if (match := IMAGE.fullmatch(line.strip()))))
 
 
@@ -374,7 +389,7 @@ def add_table(document, section, rows, alignments):
 
 
 def add_image(document, section, match, base, location, image_hashes=None):
-    name = destination(match["path"])
+    name = image_target(match["path"])
     try:
         path = local_path(name, base, "Image")
     except FileNotFoundError as error:

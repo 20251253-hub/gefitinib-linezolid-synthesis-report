@@ -101,6 +101,35 @@ class ReportExportTests(unittest.TestCase):
         self.assertNotIn("DRAFT", section.header.paragraphs[0].text)
         self.assertIn('w:instr=" PAGE "', section.footer.paragraphs[0]._p.xml)
 
+    def test_raw_github_image_address_resolves_to_the_job_file(self):
+        """The writer addresses figures by raw URL so they render on the
+        repository page. The export reads the same bytes from the job."""
+        figures = self.base / "targets" / "gefitinib" / "figures"
+        figures.mkdir(parents=True)
+        (figures / "target.png").write_bytes(PNG)
+        address = ("https://raw.githubusercontent.com/owner/repo/main/job/"
+                   "targets/gefitinib/figures/target.png")
+        self.markdown.write_text(f"![표적 구조]({address})\n", encoding="utf-8")
+        self.assertEqual(self.invoke("--draft").returncode, 0)
+        self.assertEqual(len(Document(self.output).inline_shapes), 1)
+
+    def test_bound_export_binds_the_resolved_job_path_not_the_url(self):
+        figures = self.base / "targets" / "gefitinib" / "figures"
+        figures.mkdir(parents=True)
+        (figures / "target.png").write_bytes(PNG)
+        relative = "targets/gefitinib/figures/target.png"
+        address = f"https://raw.githubusercontent.com/owner/repo/main/job/{relative}"
+        self.markdown.write_text(f"![표적 구조]({address})\n", encoding="utf-8")
+        self.record["schema"] = "solar-writer-generation-v1"
+        self.record["markdown_sha256"] = hashlib.sha256(self.markdown.read_bytes()).hexdigest()
+        self.record["image_sha256"] = {relative: hashlib.sha256(PNG).hexdigest()}
+        self.assertEqual(self.final().returncode, 0)
+        self.assertEqual(len(Document(self.output).inline_shapes), 1)
+
+    def test_image_address_outside_the_job_prefix_is_still_refused(self):
+        self.markdown.write_text("![표적](https://example.org/figure.png)\n", encoding="utf-8")
+        self.assert_refused(self.invoke("--draft"), "Image must be a local file path")
+
     def test_only_image_immediately_after_table_gets_space_before(self):
         table = "| Item | Value |\n| --- | --- |\n| A | B |"
         text = (
