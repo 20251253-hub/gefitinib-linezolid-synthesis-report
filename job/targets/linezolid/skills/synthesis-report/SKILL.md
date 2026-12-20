@@ -15,6 +15,10 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 **결과물은 Markdown 보고서 하나다.** 파일을 쓸 수 있으면 작업 폴더에 `report.md`로 저장하고, 쓸 수 없으면 보고서 전문을 답변에 담는다. DOCX·PDF·HTML로 바꾸지 않고, 문서 생성 스킬이나 변환 스크립트를 쓰지 않으며, 그런 코드를 작성하지도 않는다. 저장소의 `scripts/`는 근거를 만든 기록이므로 이 작업에서 실행하지 않는다.
 
+**표적 이름은 게피티닙과 리네졸리드다.** 이 두 표기만 쓴다. 한 글자라도 다르게 적지 않는다. 게피니핅, 게피티납, 리네졸리들 같은 표기는 오기다. 보고서를 끝내기 전 두 이름을 찾아 모두 올바른지 확인한다.
+
+**첫 줄은 보고서 제목이다.** `# ` 한 개로 제목을 쓰고, 여덟 개 절 제목은 `## `로, 그 아래 소절은 `### `로 쓴다. 제목 없이 절부터 시작하지 않는다.
+
 **되묻지 않는다.** 표적은 게피티닙과 리네졸리드로 고정되어 있고 필요한 근거는 모두 저장소에 있다. 출력 형식, 상세 수준, 분량, 어느 방향으로 쓸지를 묻거나 선택지를 제시하고 답을 기다리지 않는다. 바로 작성한다.
 
 **먼저 저장소를 복제한다.** `git`을 쓸 수 있으면 작업 폴더에서 `git clone --depth 1 <저장소 링크> repo`를 한 번 실행하고, 그다음부터는 `repo/` 안의 경로를 그대로 연다. 명령은 한 줄로 그대로 실행한다. `cd`와 `&&`로 잇지 않는다. Windows PowerShell에서는 `&&`가 동작하지 않아 복제가 실패한다. 한 번의 복제가 파일을 스무 번 넘게 따로 받는 것보다 빠르고, 경로를 짐작해 404가 나는 일도 없다. 복제가 실패했거나 `git`을 쓸 수 없을 때만 아래의 링크 방식으로 내려받는다.
@@ -36,7 +40,13 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 1. `job/job-manifest.json`을 먼저 읽는다. `files` 키에 읽을 수 있는 모든 파일의 정확한 경로가 들어 있다. 이후 경로는 짐작하지 말고 이 목록에 있는 것만 쓴다. 404가 나면 비슷한 이름을 만들어 다시 시도하지 말고 이 목록에서 올바른 경로를 확인한다.
 2. `job/task.md`를 읽는다. 작성 범위, 두 표적, 그대로 옮겨야 하는 표 항목과 그 출처가 여기 있다.
-3. `job/report-facts/`의 정리된 근거를 읽는다. 표적 요약은 `gefitinib.json`과 `linezolid.json`에, 절별 근거는 `job/report-facts/research-sections/`에 있다. `research-facts.json`은 같은 내용을 한 파일로 모은 사본이므로 절별 파일과 둘 중 하나만 읽는다.
+3. **절별 근거를 읽는다. 이 단계를 건너뛰면 보고서를 쓸 수 없다.** `gefitinib.json`과 `linezolid.json`은 표적 요약일 뿐이고, 보고서 본문에 들어갈 값은 거기 없다. 두 파일만 읽고 작성에 들어가지 않는다. `job/report-facts/research-facts.json` 한 파일에 절별 근거가 모두 모여 있으므로 그 파일을 읽는다. 그 파일을 못 읽었을 때만 `job/report-facts/research-sections/`의 개별 파일을 읽는다. 적어도 아래는 반드시 확보한다.
+   - `required_model_results.json` (조건 후보), `required_method_sources.json` (방법·출처), `route_dependencies.json` (경로와 그림 설명)
+   - `literature_crosswalk.json` (문헌 대조), `yield_input_distinction.json` (수율 상태), `uspto_public_control.json`과 `drfp_split.json` (공개 평가 대조)
+   - `harness_comparison.json` (하네스 비교), `mopac_analysis.json`, `target_physical_properties.json`, `epi_reaction_comparison.json`, `approach_geometry.json`, `additional_analysis_figures.json` (추가 분석과 보조 그림)
+   - `chemical_interpretation.json` (단계별 해석), `structure_class_facts.json`, `source_bibliography.json` (참고문헌)
+
+   표에 넣을 값은 이 파일들의 `table_cells`와 `rows`에서 가져온다. **스킬이나 작업 지시에 적힌 열 이름 설명을 값으로 쓰지 않는다.** `실측값·단위`, `EPI 추정값`, `선언된 출처` 같은 말이 표 안에 들어가 있으면 근거를 읽지 않은 것이다. 그 절을 다시 작성한다.
 4. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다. 두 파일 모두 `image` 값에 그림의 정확한 경로가 적혀 있다. 그 값을 글자 그대로 옮기고 이름을 줄이거나 바꾸거나 알아보기 쉬운 이름으로 다시 짓지 않는다. 링크로 받아 작업한다면 `https://raw.githubusercontent.com/20251253-hub/gefitinib-linezolid-synthesis-report/main/job/` 뒤에 `image` 값을 그대로 이어 붙인 주소를 쓴다. `main/` 다음의 `job/`을 빠뜨리면 그림 주소가 전부 깨진다.
 5. 원시 모델 출력이 필요하면 `job/targets/<표적>/context/raw/` 아래의 해당 파일만 연다. 전부 읽을 필요는 없다.
 6. 읽기가 실패하면 넘어가지 않는다. 같은 파일을 다시 시도하고, 도구 오류면 다른 방법으로 같은 경로를 연다. 끝내 못 읽은 선언 파일이 있으면 그 절을 비워 두지 말고 어떤 파일을 왜 읽지 못했는지 보고서에 밝힌다. 읽지 못한 근거를 기억이나 추측으로 채우지 않는다.
@@ -61,9 +71,12 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 7. **서식** — `---` 같은 수평선, 코드 블록, 중첩 목록, 각주를 쓰지 않았는지 확인한다. 한 줄이라도 남아 있으면 지운다. 표마다 머리글 아래에 구분줄이 있는지, 행 사이에 빈 줄이 끼어 있지 않은지, 열 개수가 모든 행에서 같은지 확인한다.
 8. **분량** — 20쪽을 넘을 것 같으면 되풀이된 설명과 과제에 필요 없는 배경을 줄인다. 표, 구조 그림, 참고문헌은 줄이지 않는다.
 
-내보내기 직전에 아래 여덟 줄을 하나씩 본문에서 찾아 확인한다. 기억으로 답하지 말고 해당 위치를 실제로 짚는다. 하나라도 아니면 고친 뒤에만 내보낸다. 지금까지 실패한 작성은 대부분 이 여덟 가지 중 하나만 빠뜨렸고, 매번 다른 항목이었다.
+내보내기 직전에 아래를 하나씩 본문에서 찾아 확인한다. 기억으로 답하지 말고 해당 위치를 실제로 짚는다. 하나라도 아니면 고친 뒤에만 내보낸다. 지금까지 실패한 작성은 대부분 이 중 하나만 빠뜨렸고, 매번 다른 항목이었다.
 
-- 선언된 표적 그림, 단계 그림, 보조 분석 그림이 모두 본문에 삽입되어 있다
+- 표적 그림 둘, 단계 그림 다섯, 보조 분석 그림 둘이 모두 본문에 삽입되어 있다. 보조 분석 그림은 `additional_analysis_figures.json`에 선언된 것이며 기하 분석 절에 들어간다
+- 표 안에 `실측값·단위`, `EPI 추정값`, `선언된 출처` 같은 열 설명이 값으로 들어가 있지 않다. 모든 칸이 근거에서 가져온 실제 값이다
+- 표적 이름이 게피티닙과 리네졸리드로 정확히 적혀 있다
+- 첫 줄이 `# `로 시작하는 보고서 제목이고 여덟 절은 `## `로 되어 있다
 - 그림 주소가 아홉 개 모두 `https://raw.githubusercontent.com/`로 시작하고 `main/job/targets/`를 포함한다. 상대 경로로 적힌 것이 하나도 없다
 - `report.md`가 복제한 저장소 폴더 밖에 있다
 - 하네스 비교 소절이 있다
