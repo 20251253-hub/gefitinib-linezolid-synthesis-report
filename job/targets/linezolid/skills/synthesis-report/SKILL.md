@@ -28,7 +28,7 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 1. `job/job-manifest.json`을 먼저 읽는다. `files` 키에 읽을 수 있는 모든 파일의 정확한 경로가 들어 있다. 이후 경로는 짐작하지 말고 이 목록에 있는 것만 쓴다. 404가 나면 비슷한 이름을 만들어 다시 시도하지 말고 이 목록에서 올바른 경로를 확인한다.
 2. `job/task.md`를 읽는다. 작성 범위, 두 표적, 그대로 옮겨야 하는 표 항목과 그 출처가 여기 있다.
 3. `job/report-facts/`의 정리된 근거를 읽는다. 표적 요약은 `gefitinib.json`과 `linezolid.json`에, 절별 근거는 `job/report-facts/research-sections/`에 있다. `research-facts.json`은 같은 내용을 한 파일로 모은 사본이므로 절별 파일과 둘 중 하나만 읽는다.
-4. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다.
+4. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다. 두 파일 모두 `image` 값에 그림의 정확한 경로가 적혀 있다. 그 값을 글자 그대로 옮기고 이름을 줄이거나 바꾸거나 알아보기 쉬운 이름으로 다시 짓지 않는다. 선언된 경로는 `job/`이 빠진 형태이므로 앞에 `job/`을 붙여서 쓴다.
 5. 원시 모델 출력이 필요하면 `job/targets/<표적>/context/raw/` 아래의 해당 파일만 연다. 전부 읽을 필요는 없다.
 6. 읽기가 실패하면 넘어가지 않는다. 같은 파일을 다시 시도하고, 도구 오류면 다른 방법으로 같은 경로를 연다. 끝내 못 읽은 선언 파일이 있으면 그 절을 비워 두지 말고 어떤 파일을 왜 읽지 못했는지 보고서에 밝힌다. 읽지 못한 근거를 기억이나 추측으로 채우지 않는다.
 7. 보고서 초안을 Markdown 한 문서로 쓰고 아래의 보고서 내용과 형식 규칙을 모두 적용한다.
@@ -47,7 +47,7 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 5. **누락** — 아래가 모두 있는지 절을 짚어 확인한다. 빠진 항목이 있으면 해당 근거를 다시 읽고 채운다. 근거를 못 읽어 채울 수 없으면 그 사실을 적는다.
    - 물질 선택 이유, 단계별 경로·조건·수율, 모델의 한계와 실패·미지원 사례, 참고문헌
    - 선언되어 있으면 빠뜨리지 않는 추가 분석: 하네스 비교(`harness_comparison`), MOPAC 양자 계산(`mopac_analysis`, `optional_mopac_partial_charges`), EPI 물성 추정과 실측 대조(`target_physical_properties`, `epi_reaction_comparison`), 3차원 접근 기하(`approach_geometry`)와 그 그림, 공개 평가 대조(`uspto_public_control`, `drfp_split`)
-6. **그림** — 선언된 표적·단계 그림이 각 절에 `![설명](경로)` 형태로 한 번씩 들어갔는지 확인한다. 파일명만 나열한 목록이나 경로를 본문에 적은 문장은 삽입을 대신하지 않는다. 그림 줄마다 그림이 하나뿐인지, 앞뒤에 빈 줄이 있는지, 경로가 그 파일을 읽은 방식과 같은 형태인지 확인한다.
+6. **그림** — 선언된 표적·단계 그림이 각 절에 `![설명](경로)` 형태로 한 번씩 들어갔는지 확인한다. 파일명만 나열한 목록이나 경로를 본문에 적은 문장은 삽입을 대신하지 않는다. 그림 줄마다 그림이 하나뿐인지, 앞뒤에 빈 줄이 있는지, 경로가 그 파일을 읽은 방식과 같은 형태인지 확인한다. 그림 파일명은 선언 파일의 `image` 값과 글자 단위로 같아야 한다. 기억으로 적지 말고 선언 파일을 다시 열어 대조한다.
 7. **서식** — `---` 같은 수평선, 코드 블록, 중첩 목록, 각주를 쓰지 않았는지 확인한다. 표는 열 구분이 모든 행에서 같아야 한다. 한 줄이라도 남아 있으면 지운다.
 8. **분량** — 20쪽을 넘을 것 같으면 되풀이된 설명과 과제에 필요 없는 배경을 줄인다. 표, 구조 그림, 참고문헌은 줄이지 않는다.
 
