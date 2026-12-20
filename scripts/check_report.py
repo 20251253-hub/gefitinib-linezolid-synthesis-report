@@ -106,6 +106,7 @@ ASSESSMENT_CLOSING_CONTRACT = "assessment-table-single-sentence-v1"
 ASSESSMENT_HEADERS = ("보조 항목", "추가한 이유", "근거와 판단의 한계", "합성 전 확인사항")
 ASSESSMENT_CRITERIA = {"selectivity", "route_efficiency", "purification_burden", "model_applicability"}
 ASSESSMENT_CLOSING_ERROR = "Finish the report with the declared four-row assessment table and one closing sentence."
+REFERENCES_HEADING = "참고문헌"
 MAX_ASSESSMENT_CLOSING_ISSUES = 20
 METHOD_SECTION = "report-facts/research-sections/required_method_sources.json"
 MEASURED_PROPERTY_CONTRACT = "measured-target-property-rows-v1"
@@ -1596,7 +1597,16 @@ def assessment_closing_diagnostic(root, lines):
                 end = following[1][0] if len(following) > 1 else len(lines)
                 if not single_closing_sentence(" ".join(lines[first:end])):
                     issues.append({"code": "closing_sentence", "line": first + 1})
-                issues.extend({"code": "extra_closing_block", "line": i + 1} for i, _ in following[1:])
+                # The report closes on the assessment table and its one
+                # sentence. A references section may follow: the course asks
+                # for the sources, and a report lists them last. Everything
+                # else trailing is still the padding this check exists to
+                # catch, such as an appended self-review section.
+                references = next((i for i, _, text in headings
+                                   if i > first and text.strip() == REFERENCES_HEADING), None)
+                issues.extend({"code": "extra_closing_block", "line": i + 1}
+                              for i, _ in following[1:]
+                              if references is None or i < references)
     if issues:
         return "assessment_closing_issues", ASSESSMENT_CLOSING_ERROR, issues[:MAX_ASSESSMENT_CLOSING_ISSUES]
     return None

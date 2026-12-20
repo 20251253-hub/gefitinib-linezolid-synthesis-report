@@ -40,6 +40,8 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 **주소는 언제나 `[제목](주소)` 형태로 쓴다.** 이것은 그림을 제외한 모든 주소에 해당한다. `https://`로 시작하는 주소를 글 속에 그대로 두지 않고, 백틱으로 감싸지도 않는다. 표의 출처 칸도 같다. `| ... | https://github.com/MolecularAI/aizynthfinder |`이 아니라 `| ... | [AiZynthFinder](https://github.com/MolecularAI/aizynthfinder) |`로 쓴다. 참고문헌 줄도 같다. `1. Knesl 외, Molecules 2006, 11(4), 286–297. https://...`이 아니라 `1. [Knesl 외, Molecules 2006, 11(4), 286–297](https://...)`로 쓴다. 맨 주소가 하나라도 남아 있으면 검사가 그 줄 번호를 돌려주며 실패한다.
 
+**링크 제목 안에는 대괄호를 쓰지 않는다.** 특허 단락 번호가 `[0021-0022]`처럼 대괄호로 적혀 있어도 제목에 그대로 옮기면 링크가 깨진다. 대괄호를 없애거나 소괄호로 바꾼다. `[CN102850288A Example 1 [0021-0022]](주소)`가 아니라 `[CN102850288A Example 1, 단락 0021-0022](주소)`로 쓴다.
+
 1. `job/job-manifest.json`을 먼저 읽는다. `files` 키에 읽을 수 있는 모든 파일의 정확한 경로가 들어 있다. 이후 경로는 짐작하지 말고 이 목록에 있는 것만 쓴다. 404가 나면 비슷한 이름을 만들어 다시 시도하지 말고 이 목록에서 올바른 경로를 확인한다.
 2. `job/task.md`를 읽는다. 작성 범위, 두 표적, 그대로 옮겨야 하는 표 항목과 그 출처가 여기 있다.
 3. **절별 근거를 읽는다. 이 단계를 건너뛰면 보고서를 쓸 수 없다.** `gefitinib.json`과 `linezolid.json`은 표적 요약일 뿐이고, 보고서 본문에 들어갈 값은 거기 없다. 두 파일만 읽고 작성에 들어가지 않는다. `job/report-facts/research-facts.json` 한 파일에 절별 근거가 모두 모여 있으므로 그 파일을 읽는다. 그 파일을 못 읽었을 때만 `job/report-facts/research-sections/`의 개별 파일을 읽는다. 적어도 아래는 반드시 확보한다.
@@ -47,6 +49,7 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
    - `literature_crosswalk.json` (문헌 대조), `yield_input_distinction.json` (수율 상태), `uspto_public_control.json`과 `drfp_split.json` (공개 평가 대조)
    - `harness_comparison.json` (하네스 비교), `mopac_analysis.json`, `target_physical_properties.json`, `epi_reaction_comparison.json`, `approach_geometry.json`, `additional_analysis_figures.json` (추가 분석과 보조 그림)
    - `chemical_interpretation.json` (단계별 해석), `structure_class_facts.json`, `source_bibliography.json` (참고문헌)
+   - `supplementary_assessment.json` (종합 평가를 닫는 표). 이 파일을 반드시 읽는다. 보고서의 마지막 표는 열 이름이 `보조 항목 | 추가한 이유 | 근거와 판단의 한계 | 합성 전 확인사항`이고 선택성, 경로 효율성, 정제 부담, 모델 적용 범위를 한 행씩 담은 네 행짜리다. 열 이름을 바꾸거나 `평가 항목 | 요약` 같은 자기 표로 대신하면 검사가 실패한다
 
    표에 넣을 값은 이 파일들의 `table_cells`와 `rows`에서 가져온다. **스킬이나 작업 지시에 적힌 열 이름 설명을 값으로 쓰지 않는다.** `실측값·단위`, `EPI 추정값`, `선언된 출처` 같은 말이 표 안에 들어가 있으면 근거를 읽지 않은 것이다. 그 절을 다시 작성한다.
 4. 구조 그림은 `job/targets/<표적>/figures/`에 있고 목록과 경로는 같은 폴더의 `manifest.json`에 있다. 보조 분석 그림은 `job/report-facts/research-sections/additional_analysis_figures.json`에 선언된 것만 쓴다. 두 파일 모두 `image` 값에 그림의 정확한 경로가 적혀 있다. 그 값을 글자 그대로 옮기고 이름을 줄이거나 바꾸거나 알아보기 쉬운 이름으로 다시 짓지 않는다. 링크로 받아 작업한다면 `https://raw.githubusercontent.com/20251253-hub/gefitinib-linezolid-synthesis-report/main/job/` 뒤에 `image` 값을 그대로 이어 붙인 주소를 쓴다. `main/` 다음의 `job/`을 빠뜨리면 그림 주소가 전부 깨진다.
@@ -84,7 +87,8 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 - 추가 분석 아래에 하네스 비교, MOPAC, 물성, 반응 온도 비교, 기하 분석이 각각 `### ` 제목으로 있다. 굵은 글씨 줄로 대신한 곳이 없다
 - 공개 평가 대조(USPTO, DRFP)가 있다
 - 마지막 절이 참고문헌이고 선언된 출처가 들어 있다. 그 뒤에 자체 검토 절이 붙어 있지 않다
-- 그림을 뺀 모든 주소가 `[제목](주소)` 형태다. 표의 출처 칸과 참고문헌 줄에 맨 `https://`가 하나도 남아 있지 않다
+- 그림을 뺀 모든 주소가 `[제목](주소)` 형태다. 표의 출처 칸과 참고문헌 줄에 맨 `https://`가 하나도 남아 있지 않다. 링크 제목 안에 대괄호가 없다
+- 종합 평가를 닫는 표의 열 이름이 `보조 항목 | 추가한 이유 | 근거와 판단의 한계 | 합성 전 확인사항`이고 네 행이다. 그 바로 아래에 닫는 문장이 한 줄 있다
 - 표마다 머리글 아래 구분줄이 있고 행 사이에 빈 줄이 없다
 - 수평선, 코드 블록, 중첩 목록, 각주가 하나도 없다
 

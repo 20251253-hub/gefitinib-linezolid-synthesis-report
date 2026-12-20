@@ -720,6 +720,14 @@ class CheckReportTests(unittest.TestCase):
                 self.markdown.write_text(base + closer, encoding="utf-8")
                 code, result = self.invoke()
                 self.assertEqual(code, 0, result)
+        for trailing in (
+            "\n## 참고문헌\n\n- [A source](https://example.org/a)\n",
+            "\n## 참고문헌\n\n1. [A source](https://example.org/a)\n2. [Another](https://example.org/b)\n",
+        ):
+            with self.subTest(references=trailing.splitlines()[1]):
+                self.markdown.write_text(base + close + trailing, encoding="utf-8")
+                code, result = self.invoke()
+                self.assertEqual(code, 0, result)
         for draft, expected in (
             (base + recap, "closing_sentence"),
             (base + "One sentence. Another sentence.\n", "closing_sentence"),
@@ -741,6 +749,11 @@ class CheckReportTests(unittest.TestCase):
             (base + close + "\n- Later list\n", "extra_closing_block"),
             (base + close + "\n![Structure](<figure 1.png>)\n", "extra_closing_block"),
             (base + close + "\n| Extra |\n| --- |\n| Row |\n", "extra_closing_block"),
+            # A references section is allowed last, but only itself: padding
+            # placed before it is still caught.
+            (base + close + "\nLater paragraph.\n\n## 참고문헌\n\n- [A source](https://example.org/a)\n",
+             "extra_closing_block"),
+            (base + close + "\n## 부록\n\n- [A source](https://example.org/a)\n", "extra_closing_block"),
         ):
             with self.subTest(expected=expected):
                 self.markdown.write_text(draft, encoding="utf-8")
