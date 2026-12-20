@@ -15,7 +15,7 @@ Solar Pro 4가 `skills/synthesis-report/SKILL.md`를 읽고 저장된 예측 근
 
 ## 제출 보고서
 
-- [보고서 PDF](report/report.pdf) · [DOCX](report/report.docx) — 18쪽, 구조 그림 9개
+- [보고서 PDF](report/report.pdf) · [DOCX](report/report.docx) — 15쪽, 구조 그림 9개
 - [작성 기록 요약](report/authorship-summary.json) · [묶음 해시](report/submission-manifest.json)
 - [작성 당시 소스 스냅샷](report/source-snapshot.zip) · [파일별 해시](report/source-manifest.json)
 

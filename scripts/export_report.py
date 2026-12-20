@@ -159,6 +159,11 @@ def configure_document(document, draft):
     for name in ["Normal", "Header", "Footer", *(f"Heading {i}" for i in range(1, 7))]:
         style = styles[name]
         style.font.name = FONT
+        # Word's built-in Heading 4 and lower are italic, which made the
+        # fourth-level titles in the properties section lean while every
+        # other heading stood upright.
+        if name.startswith("Heading"):
+            style.font.italic = False
         properties = style.element.get_or_add_rPr()
         fonts = properties.rFonts
         for attr in ("asciiTheme", "hAnsiTheme", "eastAsiaTheme", "cstheme"):
@@ -304,11 +309,16 @@ def content_weights(rows, columns):
     for _, values in rows:
         for index, value in enumerate(values[:columns]):
             seen[index].append(display_span(value))
-    # Size on the median cell, not the longest or the mean: a column that reads
-    # "원문" in every row but one stays narrow and lets that row wrap. Damp with
-    # a fractional power so a paragraph column does not swallow the page, and
-    # keep a floor so a one-word column still fits its header.
-    spans = [max(median(column) if column else 1, 1.0) for column in seen]
+    # Weigh the median against the longest cell. The median alone kept a label
+    # column wide while the column beside it, holding "64.8" in most rows and a
+    # full sentence in two, was squeezed into a ribbon. The longest alone lets
+    # one outlier swallow the page. Damp the result with a fractional power so a
+    # paragraph column stays in bounds, and keep a floor so a one-word column
+    # still fits its header.
+    spans = [
+        max((median(column) + max(column)) / 2 if column else 1, 1.0)
+        for column in seen
+    ]
     weights = [span ** 0.65 for span in spans]
     floor = max(weights) * 0.18
     return [max(weight, floor) for weight in weights]
