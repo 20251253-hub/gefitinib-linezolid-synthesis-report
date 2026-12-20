@@ -21,6 +21,10 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 **저장소 밖을 찾지 않는다.** 웹 검색을 하지 않고 선언된 근거만 쓴다. README만 읽고 작성하지 않으며, 저장소의 기존 보고서(`report/`)는 과거 제출본이므로 입력으로 삼지 않는다. 준비된 입력은 저장소의 `job/`에 그대로 들어 있으므로 스크립트를 실행하지 않아도 된다. 추론 설정은 사용할 수 있는 가장 높은 값을 쓴다. 저장소의 제출 보고서는 `high`로 작성했다.
 
+**그림은 한 줄에 하나씩 넣는다.** `![설명](경로)`를 그 줄에 혼자 두고 앞뒤에 빈 줄을 둔다. 한 줄에 두 개를 붙이지 않는다. 경로는 그 파일을 읽은 방식과 같게 쓴다. 저장소를 복제해 로컬 경로로 읽었으면 그 상대 경로를, 링크로 받았으면 그 그림의 raw URL 전체를 쓴다. 빈 폴더에서 작업하면서 상대 경로를 적으면 읽는 사람에게 그림이 보이지 않는다. 그림 바로 아래 줄에 무엇을 보여 주는 그림인지와 출처를 한 문장으로 적는다.
+
+**쓰지 않는 서식.** 수평선(`---`), 코드 블록(백틱 세 개), 중첩 목록, 각주, 별표 하나로 감싸는 기울임을 쓰지 않는다. 절을 나눌 때는 수평선 대신 제목을 쓴다. 표는 모든 행의 열 개수가 같아야 하고 열은 여섯 개를 넘지 않는다.
+
 1. `job/job-manifest.json`을 먼저 읽는다. `files` 키에 읽을 수 있는 모든 파일의 정확한 경로가 들어 있다. 이후 경로는 짐작하지 말고 이 목록에 있는 것만 쓴다. 404가 나면 비슷한 이름을 만들어 다시 시도하지 말고 이 목록에서 올바른 경로를 확인한다.
 2. `job/task.md`를 읽는다. 작성 범위, 두 표적, 그대로 옮겨야 하는 표 항목과 그 출처가 여기 있다.
 3. `job/report-facts/`의 정리된 근거를 읽는다. 표적 요약은 `gefitinib.json`과 `linezolid.json`에, 절별 근거는 `job/report-facts/research-sections/`에 있다. `research-facts.json`은 같은 내용을 한 파일로 모은 사본이므로 절별 파일과 둘 중 하나만 읽는다.
@@ -36,15 +40,15 @@ Deliver a natural Korean report authored by Solar Pro 4, a DOCX and PDF of at mo
 
 도구로 검사하든 하지 않든, 초안을 다 쓴 뒤 처음부터 끝까지 다시 읽고 아래를 고친 다음에만 최종본을 내보낸다. 검토를 했다는 사실, 점검 과정, 고친 내역은 보고서에 쓰지 않는다.
 
-1. **한국어** — 한국어 문장 안에 남은 영어 단어를 옮긴다. 검증된 영문 화학명, 정확한 기술 식별자, 원문 전사 셀은 그대로 둔다. 조사가 빠져 읽히지 않는 문장, 같은 말을 되풀이하는 문장, 주어와 서술어가 맞지 않는 문장을 고친다. 영어 문장을 직역한 어순을 자연스러운 한국어 어순으로 바꾼다.
+1. **한국어** — 한국어 문장 안에 남은 영어 단어를 옮긴다. 검증된 영문 화학명, 정확한 기술 식별자, 원문 전사 셀은 그대로 둔다. 조사가 빠져 읽히지 않는 문장, 같은 말을 되풀이하는 문장, 주어와 서술어가 맞지 않는 문장을 고친다. 영어 문장을 직역한 어순을 자연스러운 한국어 어순으로 바꾼다. 뜻이 통하지 않는 문장, 근거에 없는 기호나 토큰이 섞인 줄, 앞뒤 문맥과 이어지지 않는 토막은 고치지 말고 지운다. 한 문단이라도 이런 줄이 남아 있으면 보고서 전체의 신뢰를 잃는다.
 2. **반복** — 같은 표현이 절마다 되풀이되면 묶거나 다른 말로 쓴다. 미확인·미검증 같은 상태 표시는 그 상태를 처음 설명하는 곳에서 한 번 풀어 쓰고 이후에는 짧게 적는다.
 3. **표** — 표마다 열별 길이를 본다. 한 열만 문단이고 나머지 열이 라벨·링크처럼 짧으면 그 열을 빼서 표 아래 설명으로 옮기고 표에는 길이가 비슷한 열만 남긴다. 한 칸이 한 문장을 넘어도 같게 처리한다. 값이 여러 줄로 나란히 비교되지 않으면 표를 쓰지 않는다. "아래 표는 ~" 같은 예고 문장을 지운다.
 4. **숫자와 출처** — 보고서의 모든 수치, 식별자, 링크, 위치를 선언된 근거에서 다시 확인한다. 근거에서 찾지 못한 값과 출처는 지운다.
 5. **누락** — 아래가 모두 있는지 절을 짚어 확인한다. 빠진 항목이 있으면 해당 근거를 다시 읽고 채운다. 근거를 못 읽어 채울 수 없으면 그 사실을 적는다.
    - 물질 선택 이유, 단계별 경로·조건·수율, 모델의 한계와 실패·미지원 사례, 참고문헌
    - 선언되어 있으면 빠뜨리지 않는 추가 분석: 하네스 비교(`harness_comparison`), MOPAC 양자 계산(`mopac_analysis`, `optional_mopac_partial_charges`), EPI 물성 추정과 실측 대조(`target_physical_properties`, `epi_reaction_comparison`), 3차원 접근 기하(`approach_geometry`)와 그 그림, 공개 평가 대조(`uspto_public_control`, `drfp_split`)
-6. **그림** — 선언된 표적·단계 그림이 각 절에 `![설명](경로)` 형태로 한 번씩 들어갔는지 확인한다. 파일명만 나열한 목록이나 경로를 본문에 적은 문장은 삽입을 대신하지 않는다.
-7. **내보내기 가능 여부** — `---` 같은 수평선, 코드 블록, 중첩 목록, 각주를 쓰지 않았는지 확인한다. 표는 열 구분이 모든 행에서 같아야 한다. 이 규칙을 어기면 DOCX·PDF 변환이 거부된다.
+6. **그림** — 선언된 표적·단계 그림이 각 절에 `![설명](경로)` 형태로 한 번씩 들어갔는지 확인한다. 파일명만 나열한 목록이나 경로를 본문에 적은 문장은 삽입을 대신하지 않는다. 그림 줄마다 그림이 하나뿐인지, 앞뒤에 빈 줄이 있는지, 경로가 그 파일을 읽은 방식과 같은 형태인지 확인한다.
+7. **서식** — `---` 같은 수평선, 코드 블록, 중첩 목록, 각주를 쓰지 않았는지 확인한다. 표는 열 구분이 모든 행에서 같아야 한다. 한 줄이라도 남아 있으면 지운다.
 8. **분량** — 20쪽을 넘을 것 같으면 되풀이된 설명과 과제에 필요 없는 배경을 줄인다. 표, 구조 그림, 참고문헌은 줄이지 않는다.
 
 ### New target and diagnostic jobs
@@ -178,6 +182,6 @@ eluent는 용리액, acetic anhydride는 아세트산 무수물로 쓴다.
 
 Use two decimal places for ordinary properties and exploratory yields and three significant figures in scientific notation for very small vapor pressures. Literal contracts and original inequalities and precision take priority.
 
-Supported Markdown is headings, paragraphs, simple lists, `**bold**`, contiguous tables of at most six columns, HTTP(S) links, inline code, and standalone images. Embed every declared target and route-step PNG or JPEG exactly once in its relevant section using `![description](exact-relative-image-path)` on its own line, followed by a plain-text subject and source caption. Select auxiliary figures only when they materially support an assignment question and fit the page limit; omit the rest. A path in prose alone does not embed a figure. For a figure attribution, use the declared record that actually links the image. If citing a locator, confirm it exists in that record. Use neutral reaction-image alt text naming the step. Caption each reaction figure with the step label and declared image source only; omit full reaction strings and component-order lists from the caption. Preserve those details in the evidence and keep exact chemical strings required by transcription tables. Keep full reaction SMILES in the evidence. Explain verified bond changes in the route text. Where the evidence leaves the change unresolved, describe the step's dependency and refer to its reaction figure. Auxiliary figure captions may identify the displayed conformer and style. Keep links and images active, code inline, equations on one line in inline code, and prose multiplication as ×. Avoid code blocks, nested lists, reference footnotes, standalone rules, and single-asterisk italics.
+Supported Markdown is headings, paragraphs, simple lists, `**bold**`, contiguous tables of at most six columns, HTTP(S) links, inline code, and standalone images. Embed every declared target and route-step PNG or JPEG exactly once in its relevant section using `![description](path)` alone on its own line, followed by a plain-text subject and source caption. Write the path the way the file was read: the exact relative path when the repository is local, the file's full raw URL when the files were fetched over links. Select auxiliary figures only when they materially support an assignment question and fit the page limit; omit the rest. A path in prose alone does not embed a figure. For a figure attribution, use the declared record that actually links the image. If citing a locator, confirm it exists in that record. Use neutral reaction-image alt text naming the step. Caption each reaction figure with the step label and declared image source only; omit full reaction strings and component-order lists from the caption. Preserve those details in the evidence and keep exact chemical strings required by transcription tables. Keep full reaction SMILES in the evidence. Explain verified bond changes in the route text. Where the evidence leaves the change unresolved, describe the step's dependency and refer to its reaction figure. Auxiliary figure captions may identify the displayed conformer and style. Keep links and images active, code inline, equations on one line in inline code, and prose multiplication as ×. Avoid code blocks, nested lists, reference footnotes, standalone rules, and single-asterisk italics.
 
 Verify document coverage, citations, literal cells, final check and byte-exact replay, the DOCX/PDF page limit, and each page's readability. Separately verify molecule, step, source, and measurement scope against the evidence, including bond changes, yields/probes, precedent relationships, properties/method attribution, and closing judgments. Keep failure, unrun, unsupported, and unresolved states distinct, and distinguish confirmed from inferred causes. Formatting and replay success do not establish scientific acceptance.

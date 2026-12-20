@@ -2,11 +2,11 @@
   "files": {
     "report-facts/gefitinib.json": {
       "bytes": 14230,
-      "sha256": "c84851eac8040c8972dcb1c8e5398dc072a28101608cb2b84f7934d6e5f31794"
+      "sha256": "15a7917aca9dfaa6d8d03ae9ecd8714197931dbd8919afcdc0f940242b8d94b5"
     },
     "report-facts/linezolid.json": {
       "bytes": 19510,
-      "sha256": "4e054f8ce3cd3a7d66e64afb0202902cd691ab1d9433ce6de7bed4db9e33b9c6"
+      "sha256": "3a244eb64cb932234f35002779fc285875f81ec270ba1667d0678c4ef584e41f"
     },
     "report-facts/literature-table-source.md": {
       "bytes": 3054,
@@ -14,7 +14,7 @@
     },
     "report-facts/research-facts.json": {
       "bytes": 222876,
-      "sha256": "0b890fb2174d369faa995e33ece80882b425dabdd5b0dd1d5db49a1273ab71f5"
+      "sha256": "2e9fd2247b9ff3aea681c56f88d1c39e9292c58e3066ab9c6307b9b9e53cad54"
     },
     "report-facts/research-sections/additional_analysis_figures.json": {
       "bytes": 720,
@@ -94,7 +94,7 @@
     },
     "report-facts/research-sections/required_method_sources.json": {
       "bytes": 19219,
-      "sha256": "15d122ae0a5c68a6a025d17ea7efdc27a10a86c2200887871fef3b73f9d98045"
+      "sha256": "165dde690710ff745b47ce8b70bcd28c0228d8126094ac15971480302704acb3"
     },
     "report-facts/research-sections/required_model_results.json": {
       "bytes": 9445,
@@ -102,7 +102,7 @@
     },
     "report-facts/research-sections/route_dependencies.json": {
       "bytes": 15014,
-      "sha256": "e914a30649fd8ac4cdcb795c8c96ef57bf5c00173890b47a5ab7557d605f81ba"
+      "sha256": "758cc2da6bd544abc5ac1cd43ebdec3d42b309e3799d660017fe9f4942061c32"
     },
     "report-facts/research-sections/route_timing_seconds.json": {
       "bytes": 176,
@@ -146,7 +146,7 @@
     },
     "report-facts/research-sections/yield_input_distinction.json": {
       "bytes": 14500,
-      "sha256": "adb38f4fef829907edb1d742545dca5bf1965613c794acee8c8ef2513a41b9a7"
+      "sha256": "9aeb25165539d34118318d2e85af3f3ed679d1139f7f474f4535458d87993d18"
     },
     "report-facts/research-sections/yield_status_layers.json": {
       "bytes": 298,
@@ -154,7 +154,7 @@
     },
     "report-facts/structure-features.json": {
       "bytes": 3770,
-      "sha256": "e5ebac15a569120f04bbf5331517e1a4feab0b9cb5d86ab6f955383173ac52a0"
+      "sha256": "f9fa9cd31e12921c5da30e0b5e2fc3efdfe7eff5f5e333957de1779946744606"
     },
     "targets/gefitinib/context/evidence.json": {
       "bytes": 4842,
@@ -278,7 +278,7 @@
     },
     "targets/gefitinib/job-manifest.json": {
       "bytes": 17978,
-      "sha256": "f08b7526b2d79588bbf261cecc57efea4ae0c0c2283e513eb80099cf5ec76e2c"
+      "sha256": "9e7ac1323d42947056fe3c87877d4a1a3f23648eca6356c1352e5dd28355b5e8"
     },
     "targets/gefitinib/references/aizynth-replay-pins.txt": {
       "bytes": 3418,
@@ -597,8 +597,8 @@
       "sha256": "6b278b94dfb78d93ffd70ae23183a2ef187683a191ffe8b58289446b50633c21"
     },
     "targets/gefitinib/skills/synthesis-report/SKILL.md": {
-      "bytes": 60012,
-      "sha256": "988f10569440824817b390ce4939962da986e23b5f84452f1ed8425ddfcfc875"
+      "bytes": 61405,
+      "sha256": "239603ad0571bbcfa0c2f7b3c9069a4b9fb7996d17e84c285cd167229e2df200"
     },
     "targets/gefitinib/task.md": {
       "bytes": 16356,
@@ -730,7 +730,7 @@
     },
     "targets/linezolid/job-manifest.json": {
       "bytes": 11336,
-      "sha256": "9e6f5f367ebbe5e9e1b90a568a1eade315b395ec8ef609b575c3d32d93e602bc"
+      "sha256": "28c23926550e268c6937c772afb92eeb3d1339bbab068a67d14c1c1c79b298b0"
     },
     "targets/linezolid/references/aizynth-replay-pins.txt": {
       "bytes": 3418,
@@ -881,8 +881,8 @@
       "sha256": "de1dde0a7d500e6c3a936d7e94a7100caeeb3e6b79d6dc9d196667dc26a6773f"
     },
     "targets/linezolid/skills/synthesis-report/SKILL.md": {
-      "bytes": 60012,
-      "sha256": "988f10569440824817b390ce4939962da986e23b5f84452f1ed8425ddfcfc875"
+      "bytes": 61405,
+      "sha256": "239603ad0571bbcfa0c2f7b3c9069a4b9fb7996d17e84c285cd167229e2df200"
     },
     "targets/linezolid/task.md": {
       "bytes": 21187,
